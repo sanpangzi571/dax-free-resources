@@ -1,6 +1,62 @@
 {
-  "lastRefreshedAt": "2026-11-28T01:32:28.395Z",
+  "lastRefreshedAt": "2026-11-29T01:31:02.777Z",
   "news": [
+    {
+      "createdAt": 1795915862777,
+      "id": 202,
+      "kind": "new",
+      "projectSlug": "simplechain-testnet",
+      "text": "新收录：SimpleChain 测试网积分，详情页已附保姆级教程与任务清单。"
+    },
+    {
+      "createdAt": 1795915862777,
+      "id": 201,
+      "kind": "new",
+      "projectSlug": "simplechain-testnet",
+      "text": "新收录：SimpleChain 测试网积分（RWA Layer 1），Task Hub 每日签到、社交与链上任务赚积分，零成本参与。"
+    },
+    {
+      "createdAt": 1795915862777,
+      "id": 200,
+      "kind": "deadline",
+      "projectSlug": "aura-protocol",
+      "text": "Aura Token Quest 支线赛明日 11 月 30 日 14:00 UTC 截止。"
+    },
+    {
+      "createdAt": 1795915862777,
+      "id": 199,
+      "kind": "deadline",
+      "projectSlug": "genius-airdrop",
+      "text": "Genius 11 月空投 12 月 1 日 04:59 UTC（11 月 30 日 23:59 EST）截止。"
+    },
+    {
+      "createdAt": 1795915862777,
+      "id": 198,
+      "kind": "deadline",
+      "projectSlug": "incentiv",
+      "text": "Incentiv Epoch 0 明日 11 月 30 日 10:00 UTC 关闭，未见延期公告。"
+    },
+    {
+      "createdAt": 1795915862777,
+      "id": 197,
+      "kind": "deadline",
+      "projectSlug": "ondo-perps-points",
+      "text": "Ondo Perps Points Season 1 明日 11 月 30 日 23:59 UTC 快照，12 月初开放领取（3 周窗口，逾期作废）。"
+    },
+    {
+      "createdAt": 1795915862777,
+      "id": 196,
+      "kind": "update",
+      "projectSlug": "extended-xten",
+      "text": "Extended XTEN 分发今日启动，TGE 定于 11 月 30 日，现货 15:00 UTC 开盘；签署条款窗口至 12 月 31 日。"
+    },
+    {
+      "createdAt": 1795915862777,
+      "id": 195,
+      "kind": "ended",
+      "projectSlug": "doppler-finance",
+      "text": "Doppler Finance XDP Genesis 领取已于 11 月 28 日 12:00 UTC 关闭，未领额度作废，无延期公告。"
+    },
     {
       "createdAt": 1795829548395,
       "id": 194,
@@ -364,149 +420,9 @@
       "kind": "new",
       "projectSlug": "ondo-perps-points",
       "text": "新收录：Ondo Perps Points Season 1，详情页已附保姆级教程与任务清单。"
-    },
-    {
-      "createdAt": 1795397377916,
-      "id": 142,
-      "kind": "new",
-      "projectSlug": "midnight-night-glacier",
-      "text": "新收录：Midnight NIGHT Glacier Drop 解冻领取，解冻期 12 月 4 日结束，随后约 90 天宽限期，仅限此前已领取用户。"
-    },
-    {
-      "createdAt": 1795397377916,
-      "id": 141,
-      "kind": "new",
-      "projectSlug": "decentralized-intelligence",
-      "text": "新收录：Decentralized Intelligence 每日签到，累计 30 天获 Genesis NFT 白名单资格（仅付 BNB gas，未确认空投）。"
-    },
-    {
-      "createdAt": 1795397377916,
-      "id": 140,
-      "kind": "new",
-      "projectSlug": "ondo-perps-points",
-      "text": "新收录：Ondo Perps Points Season 1，11 月 30 日 23:59 UTC 快照，11 月 16–30 日积分 1.2 倍，12 月初须手动领取。"
-    },
-    {
-      "createdAt": 1795397377916,
-      "id": 139,
-      "kind": "update",
-      "projectSlug": "flop-labs",
-      "text": "Flop Labs 测试网目标 11 月 24 日开启（暂定，视准备情况而定），目前状态仍为 planned，尚未上线。"
-    },
-    {
-      "createdAt": 1795397377916,
-      "id": 138,
-      "kind": "update",
-      "projectSlug": "vibe-vibe",
-      "text": "vibe/vibe 公布代币经济：测试网用户分 5% 供应，SPARK 持有者分 25%，快照尚未进行，TGE 日期待定。"
-    },
-    {
-      "createdAt": 1795397377916,
-      "id": 137,
-      "kind": "deadline",
-      "projectSlug": "aura-protocol",
-      "text": "Aura Token Quest 11 月 30 日 14:00 UTC 截止，奖池 10 万 AURA 积分 + 50 zkLTC。"
-    },
-    {
-      "createdAt": 1795397377916,
-      "id": 136,
-      "kind": "deadline",
-      "projectSlug": "genius-airdrop",
-      "text": "Genius 11 月空投 11 月 30 日 23:59 EST（12 月 1 日 04:59 UTC）关闭，当天还有计划中的分配更新。"
-    },
-    {
-      "createdAt": 1795397377916,
-      "id": 135,
-      "kind": "deadline",
-      "projectSlug": "incentiv",
-      "text": "Incentiv Epoch 0 将于 11 月 30 日 10:00 UTC 关闭，新活动 XP 享 3 倍加速，门槛 1000 XP。"
     }
   ],
   "projects": [
-    {
-      "category": "claim",
-      "chain": "Base",
-      "confirmed": true,
-      "cost": "gas_only",
-      "deadlineAt": 1795867200000,
-      "deadlineLabel": "2026-11-28 20:00（北京时间）领取截止",
-      "description": "Doppler Finance 的 Genesis 空投领取在 Base 网络进行，共 1 亿 XDP（占供应量 1%）。只有在 2026-07-30 之前登记过 Base 地址的用户有资格，逾期未领作废。",
-      "doneCount": 0,
-      "favorite": true,
-      "featured": false,
-      "id": 7,
-      "name": "Doppler Finance",
-      "officialUrl": "https://app.doppler.finance/airdrop",
-      "potential": 3,
-      "prepItems": [
-        "2026-07-30 前登记过的那个 Base 地址钱包（换地址查不到资格）",
-        "Base 链少量 ETH 作 gas（领取是链上交易）"
-      ],
-      "rewardNote": "Genesis 空投总量 1 亿 XDP（1% 供应量），个人份额以领取页查询结果为准。",
-      "riskItems": [
-        "资格绑定历史登记地址，新钱包/新地址没有资格",
-        "领取页只认官方链接；任何要你先转账「激活」的都是骗局"
-      ],
-      "slug": "doppler-finance",
-      "sourceName": "Bittime 2026 年 11 月空投日历",
-      "sourceUrl": "https://www.bittime.com/en/blog/airdrop-november-2026",
-      "status": "claimable",
-      "steps": [
-        {
-          "body": "资格只认 2026-07-30 之前登记过的 Base 地址。先想清楚当时登记的是哪个钱包，用错地址查询只会显示无资格。",
-          "caution": null,
-          "id": 27,
-          "title": "确认资格地址"
-        },
-        {
-          "body": "领取是 Base 网络上的链上交易，需要少量 ETH 付 gas。提前把一点 ETH 备在该地址的 Base 网络下，别等领取时才发现付不了手续费。",
-          "caution": null,
-          "id": 28,
-          "title": "准备 Base 链 gas"
-        },
-        {
-          "body": "只从 Doppler Finance 官方公告 / 官网进入领取页（本站暂未核到直达链接，标注待确认），连接资格钱包，先看页面显示的可领数量再操作。",
-          "caution": "领取季钓鱼站极多：域名多一个字母、社群私发的链接，都不要连钱包。",
-          "id": 29,
-          "title": "从官方入口进入领取页"
-        },
-        {
-          "body": "点领取、签名并支付 gas，交易确认后在钱包的 Base 网络下核对 XDP 余额。截止 2026-11-28 20:00（北京时间），逾期未领直接作废。",
-          "caution": null,
-          "id": 30,
-          "title": "领取并核对到账"
-        }
-      ],
-      "symbol": "XDP",
-      "taskCount": 4,
-      "tasks": [
-        {
-          "detail": null,
-          "done": false,
-          "id": 20,
-          "text": "用登记过的 Base 地址查资格"
-        },
-        {
-          "detail": null,
-          "done": false,
-          "id": 21,
-          "text": "备好 Base 链 gas（少量 ETH）"
-        },
-        {
-          "detail": null,
-          "done": false,
-          "id": 22,
-          "text": "在 11-28 20:00 前完成领取"
-        },
-        {
-          "detail": null,
-          "done": false,
-          "id": 23,
-          "text": "领取后在钱包里核对 XDP 到账"
-        }
-      ],
-      "updatedAt": 1794319249583
-    },
     {
       "category": "points",
       "chain": "Incentiv",
@@ -605,8 +521,8 @@
       "confirmed": false,
       "cost": "mixed",
       "deadlineAt": 1796083140000,
-      "deadlineLabel": "Season 1 快照 2026-11-30 23:59 UTC；12 月初开放领取，须 3 周内手动领取",
-      "description": "Ondo Perps（Ondo 旗下永续合约平台，交易代币化股票等标的）的积分计划 Season 1：每周固定发放 500 万 Ondo Points，按交易量与持仓加权分配，另有每周 USDC 奖池。Season 1 将于 11 月 30 日 23:59 UTC 快照，11 月 16–30 日所得积分享 1.2 倍加成；奖励须在 12 月初领取窗口开放后 3 周内手动领取（领取链接只会在 ondo.foundation 公布），逾期作废，奖励于 2027 年 1 月初发放。官方未公布积分与任何代币的兑换比例，仅限非美国用户参与。",
+      "deadlineLabel": "Season 1 快照 2026-11-30 23:59 UTC",
+      "description": "Season 1 于 11 月 30 日 23:59 UTC 快照，12 月初开放领取（3 周窗口，逾期作废），2027 年 1 月初发放奖励；快照后交易计入 Season 2。",
       "doneCount": 0,
       "favorite": false,
       "featured": false,
@@ -666,7 +582,7 @@
           "text": "12 月初在 ondo.foundation 的官方门户手动领取 Season 1 奖励"
         }
       ],
-      "updatedAt": 1795397377916
+      "updatedAt": 1795915862777
     },
     {
       "category": "points",
@@ -1180,8 +1096,8 @@
       "confirmed": true,
       "cost": "free",
       "deadlineAt": 1798761540000,
-      "deadlineLabel": "TGE 2026-11-30；分发 11-29 启动，08:30 UTC 前签署进首批；签署窗口截止 2026-12-31 23:59 UTC",
-      "description": "XTEN 于 2026-11-30 TGE，分发 11 月 29 日开始，08:30 UTC 前签署可进首批；签署窗口仍至 12 月 31 日，逾期份额划归生态基金。",
+      "deadlineLabel": "签署条款最终截止 2026-12-31 23:59 UTC",
+      "description": "XTEN TGE 定于 2026-11-30，现货 15:00 UTC 开盘；首批分发 11 月 29 日启动，11 月 29 日 08:30 UTC 前签署进首批；签署窗口至 12 月 31 日。",
       "doneCount": 0,
       "favorite": false,
       "featured": false,
@@ -1203,7 +1119,7 @@
       "slug": "extended-xten",
       "sourceName": "Airdrops.io",
       "sourceUrl": "http://airdrops.io/extended/",
-      "status": "tge_soon",
+      "status": "claimable",
       "steps": [
         {
           "body": "在浏览器打开 extended.exchange，登录此前参与 Xpoints 计划的账号。只通过官方 App 操作，不要点击回复、私信或广告里的链接。",
@@ -1258,7 +1174,7 @@
           "text": "关注官方 TGE 日期公告"
         }
       ],
-      "updatedAt": 1795829548395
+      "updatedAt": 1795915862777
     },
     {
       "category": "claim",
@@ -1435,6 +1351,105 @@
         }
       ],
       "updatedAt": 1795743100917
+    },
+    {
+      "category": "testnet",
+      "chain": "SimpleChain (Chain 1913)",
+      "confirmed": true,
+      "cost": "free",
+      "deadlineAt": 1809964740000,
+      "deadlineLabel": "签到/推荐任务至 2027-05-10（聚合站口径，快照与 TGE 待官方确认）",
+      "description": "RWA 方向 Layer 1 测试网，在官方 Task Hub 做每日签到、社交、链上与 DataIPO 任务赚积分，定位未来 $SRW 代币分发。测试网 2026 年 4 月上线，官方 Medium 于 2026-11-29 发布最新参与指南。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 44,
+      "name": "SimpleChain 测试网积分",
+      "officialUrl": "https://task.simplechain.com",
+      "potential": 3,
+      "prepItems": [
+        "仅用于测试网的全新/空 EVM 钱包（如 MetaMask，不放真实资产）",
+        "X 账号",
+        "Telegram 或 Discord 账号（二选一绑定）"
+      ],
+      "rewardNote": "白皮书称 15% 初始供应（7.5 亿 $SRW）预留社区/空投；积分转代币比例、快照日、TGE 均未公布，不保证空投。",
+      "riskItems": [
+        "积分转代币比例、快照日、TGE 均未公布，攒积分不等于保证拿到空投",
+        "勿购买 SIPC 或所谓 SRW：测试币免费领、无价值，旧 SIPC 官方称将失效",
+        "测试网兑换站曾被聚合站发现证书过期提示，遇浏览器安全警告先停手",
+        "勿用装有真实资产的钱包参与测试网"
+      ],
+      "slug": "simplechain-testnet",
+      "sourceName": "SimpleChain 官方 Medium",
+      "sourceUrl": "https://medium.com/@simplechain_rwa/srw-faucet-claim-simplechain-testnet-airdrop-1bb981ad911d",
+      "status": "active",
+      "steps": [
+        {
+          "body": "打开官方 Task Hub，连接仅用于测试网的 EVM 钱包并签名登录，登录本身不花 gas。",
+          "caution": "务必核对域名为 task.simplechain.com，勿点赞助搜索结果或私信里的链接；用空钱包参与。",
+          "id": 202,
+          "title": "打开官方 Task Hub 并连接测试钱包"
+        },
+        {
+          "body": "按钱包提示添加 SimpleChain 测试网：链 ID 1913，RPC https://rpc-c.simplechain.com，货币符号 SRW，浏览器 https://testnet-explorer.simplechain.com。",
+          "caution": "网络参数以钱包/官网实时提示为准，如不一致以官网为准。",
+          "id": 203,
+          "title": "添加 SimpleChain 测试网（Chain 1913）"
+        },
+        {
+          "body": "在官方水龙头领取测试 SRW，用于链上任务；聚合站口径为每 24 小时可领一次。",
+          "caution": "领取额度待确认；测试币无价值，切勿花钱购买。",
+          "id": 204,
+          "title": "领测试 SRW 水龙头"
+        },
+        {
+          "body": "在 Task Hub 内绑定 X 账号，并绑定 Telegram 或 Discord（二选一），否则部分任务不计分。",
+          "caution": "绑定会把社交账号与钱包地址关联；Telegram 绑定可能要求写权限，按需决定。",
+          "id": 205,
+          "title": "绑定 X 与 Telegram/Discord"
+        },
+        {
+          "body": "在 Daily 页每天领签到（60 分）与官网访问（30 分），再做社交、链上、成就与 DataIPO 任务；链上任务包括测试网兑换、加流动性与质押测试 SRW。",
+          "caution": "断签扣 12 分并重置连签；质押解押据聚合站需 7 天，待确认；遇证书警告先停手。",
+          "id": 206,
+          "title": "每日签到并做任务赚积分"
+        }
+      ],
+      "symbol": "SRW",
+      "taskCount": 5,
+      "tasks": [
+        {
+          "detail": "每天领一次，60 分；断签扣 12 分并重置连签",
+          "done": false,
+          "id": 180,
+          "text": "每日签到"
+        },
+        {
+          "detail": "每天 30 分",
+          "done": false,
+          "id": 181,
+          "text": "官网访问任务"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 182,
+          "text": "绑定 X 与 Telegram/Discord"
+        },
+        {
+          "detail": "测试网兑换、加流动性、质押测试 SRW",
+          "done": false,
+          "id": 183,
+          "text": "完成链上任务"
+        },
+        {
+          "detail": "150 分/人，里程碑奖励待确认",
+          "done": false,
+          "id": 184,
+          "text": "邀请好友赚推荐分"
+        }
+      ],
+      "updatedAt": 1795915862777
     },
     {
       "category": "testnet",
@@ -1906,7 +1921,7 @@
       "cost": "free",
       "deadlineAt": null,
       "deadlineLabel": "测试网已于 2026-11-24 上线（当日延迟上线），约 90 天周期（结束日约 2027-02-22，未官宣）；TGE/主网目标 2027 年 Q1",
-      "description": "Flop Labs 测试网已于 2026-11-24 上线（当日延迟至北京时间 20:56 宣布），计划持续约 90 天，结束日约 2027-02-22（未官宣）；空投计分尚未开始。主网与 TGE 同步、目标 2027 年 Q1，日期未公布。",
+      "description": "测试网 11 月 24 日上线，目前为 unscored opening、计分尚未开始；官方口径主网 Q1 2027，暂定快照 2027 年 2 月底、主网与空投 2027 年 2–3 月（均为暂定，未官宣确切日期）。",
       "doneCount": 0,
       "favorite": false,
       "featured": false,
@@ -1990,7 +2005,7 @@
           "text": "定期查看官方 FAQ 更新（分配规则、快照高度）"
         }
       ],
-      "updatedAt": 1795656607378
+      "updatedAt": 1795915862777
     },
     {
       "category": "points",
@@ -4175,6 +4190,90 @@
         }
       ],
       "updatedAt": 1795656607378
+    },
+    {
+      "category": "claim",
+      "chain": "Base",
+      "confirmed": true,
+      "cost": "gas_only",
+      "deadlineAt": 1795867200000,
+      "deadlineLabel": "2026-11-28 12:00 UTC，领取窗口已关闭",
+      "description": "XDP Genesis 领取窗口 9 月 28 日–11 月 28 日 12:00 UTC 已关闭，未领额度作废，无延期公告。",
+      "doneCount": 0,
+      "favorite": true,
+      "featured": false,
+      "id": 7,
+      "name": "Doppler Finance",
+      "officialUrl": "https://app.doppler.finance/airdrop",
+      "potential": 3,
+      "prepItems": [
+        "2026-07-30 前登记过的那个 Base 地址钱包（换地址查不到资格）",
+        "Base 链少量 ETH 作 gas（领取是链上交易）"
+      ],
+      "rewardNote": "Genesis 空投总量 1 亿 XDP（1% 供应量），个人份额以领取页查询结果为准。",
+      "riskItems": [
+        "资格绑定历史登记地址，新钱包/新地址没有资格",
+        "领取页只认官方链接；任何要你先转账「激活」的都是骗局"
+      ],
+      "slug": "doppler-finance",
+      "sourceName": "Bittime 2026 年 11 月空投日历",
+      "sourceUrl": "https://www.bittime.com/en/blog/airdrop-november-2026",
+      "status": "ended",
+      "steps": [
+        {
+          "body": "资格只认 2026-07-30 之前登记过的 Base 地址。先想清楚当时登记的是哪个钱包，用错地址查询只会显示无资格。",
+          "caution": null,
+          "id": 27,
+          "title": "确认资格地址"
+        },
+        {
+          "body": "领取是 Base 网络上的链上交易，需要少量 ETH 付 gas。提前把一点 ETH 备在该地址的 Base 网络下，别等领取时才发现付不了手续费。",
+          "caution": null,
+          "id": 28,
+          "title": "准备 Base 链 gas"
+        },
+        {
+          "body": "只从 Doppler Finance 官方公告 / 官网进入领取页（本站暂未核到直达链接，标注待确认），连接资格钱包，先看页面显示的可领数量再操作。",
+          "caution": "领取季钓鱼站极多：域名多一个字母、社群私发的链接，都不要连钱包。",
+          "id": 29,
+          "title": "从官方入口进入领取页"
+        },
+        {
+          "body": "点领取、签名并支付 gas，交易确认后在钱包的 Base 网络下核对 XDP 余额。截止 2026-11-28 20:00（北京时间），逾期未领直接作废。",
+          "caution": null,
+          "id": 30,
+          "title": "领取并核对到账"
+        }
+      ],
+      "symbol": "XDP",
+      "taskCount": 4,
+      "tasks": [
+        {
+          "detail": null,
+          "done": false,
+          "id": 20,
+          "text": "用登记过的 Base 地址查资格"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 21,
+          "text": "备好 Base 链 gas（少量 ETH）"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 22,
+          "text": "在 11-28 20:00 前完成领取"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 23,
+          "text": "领取后在钱包里核对 XDP 到账"
+        }
+      ],
+      "updatedAt": 1795915862777
     },
     {
       "category": "testnet",
