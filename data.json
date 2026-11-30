@@ -1,6 +1,97 @@
 {
-  "lastRefreshedAt": "2026-11-29T01:31:02.777Z",
+  "lastRefreshedAt": "2026-11-30T01:32:18.758Z",
   "news": [
+    {
+      "createdAt": 1796002338758,
+      "id": 215,
+      "kind": "new",
+      "projectSlug": "motes-mindshare",
+      "text": "新收录：Motes Mindshare 创作者活动，详情页已附保姆级教程与任务清单。"
+    },
+    {
+      "createdAt": 1796002338758,
+      "id": 214,
+      "kind": "new",
+      "projectSlug": "elyon-chain",
+      "text": "新收录：Elyon Chain 激励测试网 Season 1，详情页已附保姆级教程与任务清单。"
+    },
+    {
+      "createdAt": 1796002338758,
+      "id": 213,
+      "kind": "update",
+      "projectSlug": "42-space-points",
+      "text": "42.space 11 月 19 日上线 Agentic Mining 与 Agentic Pass，持有人享 1.7× 加成与每周 Agent 池分配。"
+    },
+    {
+      "createdAt": 1796002338758,
+      "id": 212,
+      "kind": "update",
+      "projectSlug": "stablestock-genesis",
+      "text": "StableStock 11 月 23 日上线 Points Team 组队活动，团队有效交易量最高 12% 积分加成，队长最高额外 8%。"
+    },
+    {
+      "createdAt": 1796002338758,
+      "id": 211,
+      "kind": "update",
+      "projectSlug": "kaisar-season-0",
+      "text": "Kaisar Beta / Season 0 已于 11 月 24 日上线，Epoch #1 同日开始，首批 vKAI 约 12 月 1 日到账。"
+    },
+    {
+      "createdAt": 1796002338758,
+      "id": 210,
+      "kind": "update",
+      "projectSlug": "nami-genesis",
+      "text": "Nami Epoch 0 推迟启动、新日期待定，Genesis 积分领取随之顺延，目前无法领取。"
+    },
+    {
+      "createdAt": 1796002338758,
+      "id": 209,
+      "kind": "update",
+      "projectSlug": "doppler-finance",
+      "text": "Doppler Genesis 领取已结束，但 XDP 质押与 Doppler Points Season 3 进行中（质押得 20× 积分），结束日未公布。"
+    },
+    {
+      "createdAt": 1796002338758,
+      "id": 208,
+      "kind": "deadline",
+      "projectSlug": "vibe-vibe",
+      "text": "vibe Battlegrounds Season 1 今日 11 月 30 日 23:59 UTC 结束，最终排名 12 月 14 日前公布。"
+    },
+    {
+      "createdAt": 1796002338758,
+      "id": 207,
+      "kind": "deadline",
+      "projectSlug": "ondo-perps-points",
+      "text": "Ondo Perps Points Season 1 今日 11 月 30 日 23:59 UTC 快照，12 月初开放领取（3 周窗口，逾期作废）。"
+    },
+    {
+      "createdAt": 1796002338758,
+      "id": 206,
+      "kind": "deadline",
+      "projectSlug": "aura-protocol",
+      "text": "Aura Token Quest 支线赛今日 11 月 30 日 14:00 UTC 截止，主活动结束日仍待确认。"
+    },
+    {
+      "createdAt": 1796002338758,
+      "id": 205,
+      "kind": "deadline",
+      "projectSlug": "incentiv",
+      "text": "Incentiv Epoch 0 今日 11 月 30 日 10:00 UTC 截止，尚未操作的抓紧最后时间。"
+    },
+    {
+      "createdAt": 1796002338758,
+      "id": 204,
+      "kind": "new",
+      "projectSlug": "motes-mindshare",
+      "text": "新收录：Motes Mindshare 创作者活动，发原创 X 内容冲榜，前 500 名分 500 万 MOTES，12 月 26 日 20:00 UTC 截止。"
+    },
+    {
+      "createdAt": 1796002338758,
+      "id": 203,
+      "kind": "new",
+      "projectSlug": "elyon-chain",
+      "text": "新收录：Elyon Chain 激励测试网 Season 1，链上+社交任务赚 PTS，白皮书预留 8000 万 ELN 作空投，零成本参与。"
+    },
     {
       "createdAt": 1795915862777,
       "id": 202,
@@ -329,97 +420,6 @@
       "kind": "deadline",
       "projectSlug": "ondo-perps-points",
       "text": "Ondo Perps Season 1 将于 11-30 23:59 UTC 快照（11-16 至 11-30 积分享 1.2x），12 月初开放领取（3 周窗口），奖励 2027 年 1 月初发放；Season 2 于 12 月 1 日开启。"
-    },
-    {
-      "createdAt": 1795570349183,
-      "id": 155,
-      "kind": "deadline",
-      "projectSlug": "mmix-points",
-      "text": "MMIX：1.1x 积分加成今天 21:00 UTC 截止；Districts NFT 白名单申请明天 11-26 14:00 UTC 截止（已超 8000 份申请、仅 3000 个免费 mint 名额）。"
-    },
-    {
-      "createdAt": 1795570349183,
-      "id": 154,
-      "kind": "deadline",
-      "projectSlug": "treehouse",
-      "text": "Treehouse Season 2 领取将于今天 15:00（北京时间，11-25 07:00 UTC）截止，未领将返还国库，未核到延期公告。"
-    },
-    {
-      "createdAt": 1795483738504,
-      "id": 153,
-      "kind": "new",
-      "projectSlug": "mmix-points",
-      "text": "新收录：MMIX 积分计划，详情页已附保姆级教程与任务清单。"
-    },
-    {
-      "createdAt": 1795483738504,
-      "id": 152,
-      "kind": "update",
-      "projectSlug": "ammora-season-2",
-      "text": "Ammora Season 2 已于 11 月 15 日上线，Season 1 快照完成，奖励池 SBT + 2000 万 $tAMM，每日任务最高 250 AP。"
-    },
-    {
-      "createdAt": 1795483738504,
-      "id": 151,
-      "kind": "update",
-      "projectSlug": "axis-robotics",
-      "text": "Axis Robotics 规则变了：积分制 11 月 14 日结束，现按 trajectory 直接赚 $AXIS，每周六 10:00 UTC 在 Base 上领取。"
-    },
-    {
-      "createdAt": 1795483738504,
-      "id": 150,
-      "kind": "update",
-      "projectSlug": "ondo-perps-points",
-      "text": "Ondo Perps Points Season 1 收尾规则已公布：最后一周积分 1.2x，11 月 30 日 23:59 UTC 快照，12 月初手动领取、开启后 3 周内未领作废；Season 2 自 12 月 1 日开始。"
-    },
-    {
-      "createdAt": 1795483738504,
-      "id": 149,
-      "kind": "update",
-      "projectSlug": "extended-xten",
-      "text": "Extended 已确认 XTEN TGE 在 11 月 30 日，300M XTEN（30% 供应）TGE 时全解锁；签署条款的最终截止仍为 12 月 31 日，11 月 30 日前签署进首批发放。"
-    },
-    {
-      "createdAt": 1795483738504,
-      "id": 148,
-      "kind": "update",
-      "projectSlug": "flop-labs",
-      "text": "Flop Labs 测试网已确认今日 11 月 24 日 07:00 UTC 上线，周期约 90 天；主网/TGE 目标 2027 年 Q1。"
-    },
-    {
-      "createdAt": 1795483738504,
-      "id": 147,
-      "kind": "deadline",
-      "projectSlug": "treehouse",
-      "text": "Treehouse 领取明天截止：11 月 25 日 07:00 UTC 关闭窗口，逾期未领可能作废，抓紧领取。"
-    },
-    {
-      "createdAt": 1795483738504,
-      "id": 146,
-      "kind": "new",
-      "projectSlug": "mmix-points",
-      "text": "新收录：MMIX 积分计划上线，做社交任务+每日签到赚积分，3000 个 Districts NFT 免费 mint 白名单 11 月 26 日 14:00 UTC 截止申请。"
-    },
-    {
-      "createdAt": 1795397377916,
-      "id": 145,
-      "kind": "new",
-      "projectSlug": "midnight-night-glacier",
-      "text": "新收录：Midnight NIGHT Glacier Drop 解冻领取，详情页已附保姆级教程与任务清单。"
-    },
-    {
-      "createdAt": 1795397377916,
-      "id": 144,
-      "kind": "new",
-      "projectSlug": "decentralized-intelligence",
-      "text": "新收录：Decentralized Intelligence（DI）每日签到，详情页已附保姆级教程与任务清单。"
-    },
-    {
-      "createdAt": 1795397377916,
-      "id": 143,
-      "kind": "new",
-      "projectSlug": "ondo-perps-points",
-      "text": "新收录：Ondo Perps Points Season 1，详情页已附保姆级教程与任务清单。"
     }
   ],
   "projects": [
@@ -1018,6 +1018,111 @@
         }
       ],
       "updatedAt": 1794706168082
+    },
+    {
+      "category": "quest",
+      "chain": "Robinhood Chain",
+      "confirmed": false,
+      "cost": "free",
+      "deadlineAt": 1798315200000,
+      "deadlineLabel": "2026-12-26 20:00 UTC（活动页公布）",
+      "description": "Robinhood Chain 上的 NFT 原生 AI 代理项目 Motes 的创作者活动：在 Hazels Studio 用 X 发原创内容冲榜，前 500 名分 500 万 MOTES（总供应 0.5%）；10% 供应预留给未来 NFT 持有者的空投，但 NFT 尚无法铸造、白名单已于 11 月 21 日关闭。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 46,
+      "name": "Motes Mindshare 创作者活动",
+      "officialUrl": "https://studio.hazels.io/pulse/motes",
+      "potential": 2,
+      "prepItems": [
+        "一个 X 账号（年满 18 岁）",
+        "无需钱包、无需资金"
+      ],
+      "rewardNote": "前 500 名分 500 万 MOTES；500 名内具体分配方式官方尚未公布，代币无上线日期",
+      "riskItems": [
+        "仅前 500 名有奖励，500 名内分配方式未公布，代币无上线日期",
+        "官方数字自相矛盾：文档称总量 20,000 个 Motes、X 帖称 Genesis 仅 1,000 个；10% 空投与 Genesis 1% 的口径也不一致，一切以官方后续定稿为准",
+        "团队匿名、无融资与审计信息；其 X 宣称的 Robinhood 集成与官网「Robinhood 与 Motes 无关联、不背书」的声明相矛盾",
+        "Genesis 白名单已于 2026-11-21 关闭，NFT 铸造与 Aura 积分测试网均未开放、日期待确认；后续如需付费铸造 NFT 或参与代币销售，须重新评估，当前只做免费创作者活动",
+        "目前没有任何 MOTES 代币合约或 NFT 合约发布，任何在售的 MOTES 代币/NFT、白名单名额均为骗局"
+      ],
+      "slug": "motes-mindshare",
+      "sourceName": "99airdrops — Motes Airdrop Guide: Mindshare Campaign Until 26 Dec",
+      "sourceUrl": "https://99airdrops.com/airdrops/motes/",
+      "status": "active",
+      "steps": [
+        {
+          "body": "打开 https://studio.hazels.io/pulse/motes（或经 meetmotes.com / 官方 X @meetmotes 置顶帖跳转）。",
+          "caution": "目前没有任何 MOTES 代币合约或 NFT 合约发布，任何在售的 MOTES 代币/NFT、白名单名额均为骗局；官方声明从不主动私信。",
+          "id": 214,
+          "title": "只用官方链接进入"
+        },
+        {
+          "body": "在活动页点 Sign in with X 登录，无需钱包即可开始。",
+          "caution": "Hazels 条款要求年满 18 岁。",
+          "id": 215,
+          "title": "用 X 登录 Hazels"
+        },
+        {
+          "body": "关注 @meetmotes，点赞并评论其置顶帖。",
+          "caution": "按页面提示逐项完成，留意任务状态是否打勾。",
+          "id": 216,
+          "title": "完成入驻任务"
+        },
+        {
+          "body": "在 X 发原创 Motes 相关内容并 @meetmotes，话题可选代理策略机制、NFT 即代理模型、集成进展或自己对 MOTES 的分析。",
+          "caution": "每天只有 1 条计入贡献分、每周最多 7 条计分；质量与真实回复重要，纯 AI 生成文案会被大幅扣分。",
+          "id": 217,
+          "title": "每天发一条原创帖"
+        },
+        {
+          "body": "用个人邀请链接拉人进 Hazels，3 个邀请 +100 分、5 个邀请再 +100 分（以活动页实时规则为准）。",
+          "caution": "邀请分以活动页显示为准，待确认最新数值。",
+          "id": 218,
+          "title": "邀请好友（可选）"
+        },
+        {
+          "body": "在活动页排行榜跟踪自己的名次，2026-12-26 20:00 UTC 截止时只有前 500 名分 500 万 MOTES。",
+          "caution": "500 名内的具体分配方式官方尚未公布（TBA），且需等代币上线后才能发放。",
+          "id": 219,
+          "title": "冲榜并在截止前核对排名"
+        }
+      ],
+      "symbol": null,
+      "taskCount": 5,
+      "tasks": [
+        {
+          "detail": null,
+          "done": false,
+          "id": 194,
+          "text": "用 X 登录 Hazels Studio 活动页"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 195,
+          "text": "完成入驻任务（关注 @meetmotes、置顶帖点赞评论）"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 196,
+          "text": "每天发 1 条原创 Motes 帖并 @meetmotes（每周最多 7 条计分）"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 197,
+          "text": "邀请好友（可选）"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 198,
+          "text": "截止前核对排行榜名次"
+        }
+      ],
+      "updatedAt": 1796002338758
     },
     {
       "category": "claim",
@@ -2871,7 +2976,7 @@
       "cost": "free",
       "deadlineAt": null,
       "deadlineLabel": "待确认：2026-11-26 14:00 UTC 到期的仅为 Districts NFT 白名单申请，积分计划继续进行（官网 2026-11-27 实测仍在运行）",
-      "description": "MMIX 积分计划继续进行：每日签到、每周发帖、邀请返利等任务仍开放。注意 2026-11-26 14:00 UTC 到期的只是 Districts NFT 白名单申请，不是积分计划本身；1.1x 积分加成限时任务已于 11 月 25 日结束。",
+      "description": "MMIX 积分计划继续进行；Districts NFT 白名单申请已于 2026-11-26 14:00 UTC 关闭。新增：排行榜前 500 名活动（Reputation 与 Contribution 各 670 个白名单名额）活动期 2026-11-19 至 2026-12-24。",
       "doneCount": 0,
       "favorite": false,
       "featured": false,
@@ -2969,7 +3074,7 @@
           "text": "11 月 26 日 14:00 UTC 前提交 Districts 白名单申请"
         }
       ],
-      "updatedAt": 1795743100917
+      "updatedAt": 1796002338758
     },
     {
       "category": "points",
@@ -2978,7 +3083,7 @@
       "cost": "free",
       "deadlineAt": null,
       "deadlineLabel": "Season 0 结束日待确认；迁移 10% vKAI bonus 截止 2026-12-24 UTC",
-      "description": "DePIN 项目（交易 AI 算力验证网络，Peaq 生态）。Beta 于 2026-11-24 开放：Google 登录、做 Season 0 任务、跑 Kaisar Node（CPU 任务）赚 vKAI；vKAI 是不可转让的记账单位、无价格，KAI 兑换与 TGE 均待确认。",
+      "description": "Kaisar Network Beta / Season 0 已于 2026-11-24 正式上线，Epoch #1 同日开始，首批 vKAI 约 2026-12-01 到账，Light Node 计划 2026-12-09；迁移 10% vKAI bonus 截止 2026-12-24 UTC，Season 0 结束日待确认。",
       "doneCount": 0,
       "favorite": false,
       "featured": false,
@@ -3045,7 +3150,7 @@
           "text": "运行 Kaisar Node 做 CPU 任务赚 vKAI"
         }
       ],
-      "updatedAt": 1795570349183
+      "updatedAt": 1796002338758
     },
     {
       "category": "points",
@@ -3422,6 +3527,142 @@
       "updatedAt": 1795829548395
     },
     {
+      "category": "testnet",
+      "chain": "Elyon Chain",
+      "confirmed": false,
+      "cost": "free",
+      "deadlineAt": null,
+      "deadlineLabel": "待确认（官方未公布快照日）",
+      "description": "EVM 兼容 Layer 2 Elyon Chain 的激励测试网 Season 1，做链上任务赚 PTS 积分；官方白皮书确认预留 8000 万 ELN（总供应 10 亿的 8%）作空投，按 PTS 分配；全程测试网、零成本。奖励计划官方称 2026 年底前发放，TGE 为 2026 年 Q4。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 45,
+      "name": "Elyon Chain 激励测试网 Season 1",
+      "officialUrl": "https://airdrop.elyon.network",
+      "potential": 3,
+      "prepItems": [
+        "一个全新空 EVM 钱包（MetaMask/Rabby），不放真钱",
+        "一个可验证的邮箱（每钱包唯一）",
+        "X、Telegram、Discord 账号各一"
+      ],
+      "rewardNote": "白皮书预留 8000 万 ELN（总供应 8%）作空投，按 PTS 分配；PTS 兑换 ELN 的比例、快照日、领取方式均未公布",
+      "riskItems": [
+        "PTS 兑换 ELN 的比例、快照日、领取方式均未公布，积分目前不等于代币",
+        "TGE 已从 Q3 推迟到 Q4 2026，存在再次推迟可能",
+        "核心团队未具名，未公布审计报告",
+        "官方预售页 ELN 标价 $0.80，为白皮书假设发行价 $0.10 的 8 倍——只做免费任务，绝不参与预售和需真实交易量的竞赛",
+        "官方会剔除机器人/多号关联钱包，一人一钱包，别刷号"
+      ],
+      "slug": "elyon-chain",
+      "sourceName": "airdrops.io — Confirmed Elyon Chain Airdrop",
+      "sourceUrl": "https://airdrops.io/elyon-chain/",
+      "status": "active",
+      "steps": [
+        {
+          "body": "用 MetaMask/Rabby 新建一个不放任何真钱的 EVM 钱包，全程只用它。",
+          "caution": "一人一钱包，官方会剔除关联机器人/重复账号的钱包；只打开 airdrop.elyon.network，任何索要助记词的页面都是骗局。",
+          "id": 207,
+          "title": "准备一个全新空钱包"
+        },
+        {
+          "body": "打开 https://airdrop.elyon.network 连接钱包，用一次免 gas 签名登录（+50 PTS），再绑定一个唯一邮箱并完成验证。",
+          "caution": "每次操作前都可能要过图片验证码；一个 X 账号只能绑一个钱包。",
+          "id": 208,
+          "title": "连接钱包并验证邮箱"
+        },
+        {
+          "body": "在任务页领水龙头 test ELN，每天一次 +20 PTS，连续 7 天另有 +100 PTS 连签奖励。",
+          "caution": "水龙头领到的 ELN 只够付测试网 gas，没有价值、不能提现。",
+          "id": 209,
+          "title": "每天领测试币"
+        },
+        {
+          "body": "给另一个地址转 1 test ELN（每天最多 3 次，每次 +15 PTS）；向验证者质押 10 test ELN（一次性 +150 PTS，满一周再 +50 PTS）；铸造任务徽章（一次性 +75 PTS）。",
+          "caution": "质押后别立刻撤回，否则拿不到周奖励。",
+          "id": 210,
+          "title": "做链上任务"
+        },
+        {
+          "body": "绑定 X（+25 PTS）、Telegram（+25 PTS）、Discord（+30 PTS）；每天按任务卡给的标签发一条 X 帖并提交链接（+30 PTS/天），再回复当日官方帖并提交链接（+20 PTS/天）。",
+          "caution": "发帖须用已绑定的 X 账号。",
+          "id": 211,
+          "title": "做社交任务"
+        },
+        {
+          "body": "分享你的邀请链接，好友加入你得 +60 PTS，外加其总积分 10%（好友自己保留 100%）。",
+          "caution": "别用多号互邀，会被判女巫剔除。",
+          "id": 212,
+          "title": "邀请好友（可选）"
+        },
+        {
+          "body": "任务页 Campaigns 栏会不定期上合作方任务（如 ChainGPT，2026-11-11 至 13 已跑过一轮），有空就做；X 粉丝 2000+ 的账号可参加创作者计划，单帖最高 +300 PTS（待确认是否仍开放）。",
+          "caution": "创作者计划是否仍开放待确认，以任务页显示为准。",
+          "id": 213,
+          "title": "留意 Campaigns 副线任务"
+        }
+      ],
+      "symbol": null,
+      "taskCount": 9,
+      "tasks": [
+        {
+          "detail": null,
+          "done": false,
+          "id": 185,
+          "text": "连接钱包 + 验证邮箱"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 186,
+          "text": "每日领水龙头 test ELN"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 187,
+          "text": "每日转 1 test ELN（最多 3 次）"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 188,
+          "text": "质押 10 test ELN 给验证者并持有满一周"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 189,
+          "text": "铸造任务徽章"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 190,
+          "text": "绑定 X / Telegram / Discord"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 191,
+          "text": "每日发 X 帖 + 回复官方帖并提交链接"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 192,
+          "text": "邀请好友（可选）"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 193,
+          "text": "关注 Campaigns 栏副线任务"
+        }
+      ],
+      "updatedAt": 1796002338758
+    },
+    {
       "category": "points",
       "chain": null,
       "confirmed": true,
@@ -3524,8 +3765,8 @@
       "confirmed": true,
       "cost": "free",
       "deadlineAt": 1794787140000,
-      "deadlineLabel": "FAN SZN 冲刺排行榜 2026-11-15 23:59 UTC 冻结",
-      "description": "IPX FAN SZN 冲刺已于 11 月 15 日 23:59 UTC 冻结排行榜，今日（11 月 17 日）为 Drop Day 公布结果；前 100 名分 IPX、101–350 名分 2 万 USDC。FAN SZN 在 IPX OS 与交易所上线后继续运营，社区空投 3500 万 IPX（3.5%）24 个月线性解锁。",
+      "deadlineLabel": "领取窗口待官方确认（最终 400 人名单已公布）",
+      "description": "IPX FAN SZN Season 1 积分已于 2026-11-15 23:59 UTC 冻结；Drop Day 后公布最终 400 人名单（Top 400 获早期访问优先权），流程为 1 周账号设置与领取准备、再下一周开启领取，Top 100 的 IPX 在 TGE 时 14 天线性解锁；领取入口待官方确认（消息来自社区聚合转述）。",
       "doneCount": 0,
       "favorite": false,
       "featured": false,
@@ -3627,7 +3868,7 @@
           "text": "11 月 17 日 Drop Day 查结果"
         }
       ],
-      "updatedAt": 1794878948274
+      "updatedAt": 1796002338758
     },
     {
       "category": "points",
@@ -3796,8 +4037,8 @@
       "confirmed": true,
       "cost": "mixed",
       "deadlineAt": 1795017600000,
-      "deadlineLabel": "Genesis 阶段已于 2026-11-18 16:00 UTC 结束",
-      "description": "Nami Genesis 积分赚取阶段已结束，无延期。官方确认 Epoch 0 启动已推迟、新日期待定；积分按原计划在 Epoch 1 期间领取，领取开放日待官方公布。",
+      "deadlineLabel": "领取推迟：Epoch 0 推迟启动，新日期待定（官方文档）",
+      "description": "Nami Genesis 积分阶段已于 2026-11-18 16:00 UTC 结束；但官方文档称 Epoch 0 推迟启动、新日期待定，Genesis 积分领取随之顺延，目前无法领取，领取窗口待官方确认。",
       "doneCount": 0,
       "favorite": false,
       "featured": false,
@@ -3882,7 +4123,7 @@
           "text": "11-26 08:00（北京时间）结束后在 Epoch 1 领取兑换"
         }
       ],
-      "updatedAt": 1795051756427
+      "updatedAt": 1796002338758
     },
     {
       "category": "points",
@@ -4198,7 +4439,7 @@
       "cost": "gas_only",
       "deadlineAt": 1795867200000,
       "deadlineLabel": "2026-11-28 12:00 UTC，领取窗口已关闭",
-      "description": "XDP Genesis 领取窗口 9 月 28 日–11 月 28 日 12:00 UTC 已关闭，未领额度作废，无延期公告。",
+      "description": "Doppler Finance Genesis 空投领取已于 2026-11-28 12:00 UTC 截止，未领作废；XDP 质押与 Doppler Points Season 3 自 2026-10-16 起进行中（质押 XDP 得 20× 积分，赎回需 7 天等待期），Season 3 结束日未公布。",
       "doneCount": 0,
       "favorite": true,
       "featured": false,
@@ -4273,7 +4514,7 @@
           "text": "领取后在钱包里核对 XDP 到账"
         }
       ],
-      "updatedAt": 1795915862777
+      "updatedAt": 1796002338758
     },
     {
       "category": "testnet",
