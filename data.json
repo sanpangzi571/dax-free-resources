@@ -1,6 +1,69 @@
 {
-  "lastRefreshedAt": "2026-12-11T01:53:01.759Z",
+  "lastRefreshedAt": "2026-12-12T01:25:42.232Z",
   "news": [
+    {
+      "createdAt": 1797038742232,
+      "id": 297,
+      "kind": "new",
+      "projectSlug": "binance-alpha-ariaai-round-2",
+      "text": "新收录：Binance Alpha AriaAI（ARIA）第二轮空投，详情页已附保姆级教程与任务清单。"
+    },
+    {
+      "createdAt": 1797038742232,
+      "id": 296,
+      "kind": "new",
+      "projectSlug": "binance-alpha-ariaai-round-2",
+      "text": "新收录：Binance Alpha AriaAI 第二轮空投，245 分门槛领 172 ARIA，24 小时确认窗口（约至 12-12 11:00 UTC）。"
+    },
+    {
+      "createdAt": 1797038742232,
+      "id": 295,
+      "kind": "update",
+      "projectSlug": "midnight-night-glacier",
+      "text": "Midnight NIGHT 解冻期已结束，现处 90 天宽限期，确切关闭日待官方确认，请尽早领取。"
+    },
+    {
+      "createdAt": 1797038742232,
+      "id": 294,
+      "kind": "update",
+      "projectSlug": "tzero",
+      "text": "Tzero Season 1 已转主网铭文活动，mint 需付 ZRO，不再是零成本玩法。"
+    },
+    {
+      "createdAt": 1797038742232,
+      "id": 293,
+      "kind": "alert",
+      "projectSlug": "axis-robotics",
+      "text": "Coinbase 宣布 2027-01-04 约 14:00 ET 暂停 AXIS 交易；不影响 Hub 每周六结算领取，持仓注意流动性。"
+    },
+    {
+      "createdAt": 1797038742232,
+      "id": 292,
+      "kind": "update",
+      "projectSlug": "vibe-vibe",
+      "text": "vibe/vibe 测试网已结束，转为 Battlegrounds Season 2（至 2027-01-17），入口已更换。"
+    },
+    {
+      "createdAt": 1797038742232,
+      "id": 291,
+      "kind": "ended",
+      "projectSlug": "incentiv",
+      "text": "Incentiv Epoch 0 已结束，分配仅可查看：3 个月 cliff + 12 个月线性 vesting，当前不可提领。"
+    },
+    {
+      "createdAt": 1797038742232,
+      "id": 290,
+      "kind": "ended",
+      "projectSlug": "vearl-testnet",
+      "text": "Vearl Testnet 1 官网确认已于 2026-11-20 结束，Testnet 2 开发中、日期待公布。"
+    },
+    {
+      "createdAt": 1797038742232,
+      "id": 289,
+      "kind": "update",
+      "projectSlug": "predict-fun",
+      "text": "Predict.fun 已 TGE，Season 1 空投领取开放：35% 即时解锁或 100% 分 12 个月 vesting，硬截止待官方确认，逾期作废。"
+    },
     {
       "createdAt": 1796953981759,
       "id": 288,
@@ -357,247 +420,76 @@
       "kind": "new",
       "projectSlug": "ton-fish-feed",
       "text": "新收录：TON FISH FEED，详情页已附保姆级教程与任务清单。"
-    },
-    {
-      "createdAt": 1796175187931,
-      "id": 237,
-      "kind": "update",
-      "projectSlug": "extended-xten",
-      "text": "Extended XTEN 已于 11 月 30 日 TGE，首批代币已发放、质押已上线；未签署 Community Distribution Terms 的用户仍可在 12 月 31 日前签署领取。"
-    },
-    {
-      "createdAt": 1796175187931,
-      "id": 236,
-      "kind": "update",
-      "projectSlug": "flop-labs",
-      "text": "Flop Labs 测试网 voucher 已上线，计分自区块 448,897 起算（11 月 30 日起），此前 11 月 24–30 日为不计分开放期。"
-    },
-    {
-      "createdAt": 1796175187931,
-      "id": 235,
-      "kind": "deadline",
-      "projectSlug": "agent-circle",
-      "text": "Agent Circle Season 0 将于 12 月 6 日 19:00 UTC 结束。"
-    },
-    {
-      "createdAt": 1796175187931,
-      "id": 234,
-      "kind": "deadline",
-      "projectSlug": "midnight-night-glacier",
-      "text": "Midnight NIGHT Glacier Drop 解冻期将于 12 月 4 日结束（最后一期 25% 全额解锁），随后进入 90 天宽限期，请及时领取。"
-    },
-    {
-      "createdAt": 1796175187931,
-      "id": 233,
-      "kind": "deadline",
-      "projectSlug": "qern-ryfinite",
-      "text": "Qern × Ryfinite 明日 12 月 3 日 12:51 UTC 截止累计 XP；官方兑换比 3 XP = 1 QEN，奖励在结束后 72 小时内入账。"
-    },
-    {
-      "createdAt": 1796175187931,
-      "id": 232,
-      "kind": "deadline",
-      "projectSlug": "aster-stage-6",
-      "text": "Aster Stage 6 领取窗口将于 12 月 4 日 12:00 UTC 关闭（仅剩约 2 天），选择 100% 归属的用户请及时领取。"
-    },
-    {
-      "createdAt": 1796175187931,
-      "id": 231,
-      "kind": "ended",
-      "projectSlug": "ondo-perps-points",
-      "text": "Ondo Perps Points Season 1 已结束：11 月 30 日 23:59 UTC 快照完成，领取窗口 12 月初在 ondo.foundation 开放、3 周内关闭，逾期作废；奖励 2027 年 1 月初发放。Season 2 已开始。"
-    },
-    {
-      "createdAt": 1796175187931,
-      "id": 230,
-      "kind": "new",
-      "projectSlug": "oshi-airdrop",
-      "text": "新收录：OSHI 空投面板已上线，可查资格、领 SOL 版税奖励；$OSHI 计划今日在 Solana DEX 开始交易，代币领取时间待确认。"
-    },
-    {
-      "createdAt": 1796175187931,
-      "id": 229,
-      "kind": "new",
-      "projectSlug": "miaoushi-airdrop",
-      "text": "新收录：Miaoushi 免费抽奖空投，3,000 名随机中奖者各得 5,000 $MIAO，12 月 25 日截止报名、12 月 27 日发奖。"
     }
   ],
   "projects": [
     {
-      "category": "points",
-      "chain": "Incentiv",
-      "confirmed": false,
-      "cost": "gas_only",
-      "deadlineAt": 1796032800000,
-      "deadlineLabel": "Epoch 0 已结束；官方 Claim Center 已于 2026-12-03 10:00 UTC 开放，领取截止日待确认",
-      "description": "Epoch 0 已于 2026-11-30 结束，官方 Claim Center 已于 2026-12-03 10:00 UTC 开放，可查分配并做初始领取（免费）；3 个月锁仓后 12 个月线性解锁。领取截止日未公布，待官方确认。",
+      "category": "claim",
+      "chain": "Binance Alpha（ARIA 所在链待确认）",
+      "confirmed": true,
+      "cost": "mixed",
+      "deadlineAt": 1797073200000,
+      "deadlineLabel": "2026-12-11 19:00 UTC+8 开启，须在 24 小时内确认领取（约至 2026-12-12 11:00 UTC，以活动页倒计时为准）",
+      "description": "Binance Alpha 于 2026-12-11 开启 AriaAI（ARIA）第二轮空投：Alpha 积分达到实时门槛（起始 245 分）的用户可在 Alpha 活动页确认领取 172 ARIA，消耗 15 Alpha 积分，先到先得。非零成本：积分靠余额/交易积累，新用户无法零成本现攒达标。",
       "doneCount": 0,
       "favorite": false,
       "featured": false,
-      "id": 16,
-      "name": "Incentiv",
-      "officialUrl": "https://portal.incentiv.io/",
-      "potential": 2,
+      "id": 59,
+      "name": "Binance Alpha AriaAI（ARIA）第二轮空投",
+      "officialUrl": null,
+      "potential": null,
       "prepItems": [
-        "可支付少量主网 gas 的钱包（金额待确认）",
-        "Incentiv Portal 账号"
+        "Binance 账户（KYC 要求待确认）",
+        "已积累的 Alpha 积分达到实时门槛（起始 245 分）"
       ],
-      "rewardNote": "官方文档只确认赛季末最终 XP（含 Tier 倍率）用于计算奖励份额（Diamond 前 1% 为 2.0×、Gold 前 5% 为 1.5×、Silver 前 20% 为 1.3×、Bronze 1.0×）；8500 万 CENT 总池、1000 XP 门槛、3 个月 cliff+12 个月线性解锁均为第三方转述，未在官方文档页直接读到原文。",
+      "rewardNote": "172 ARIA，消耗 15 Alpha 积分；门槛起始 245 分，奖池未领完时每 5 分钟自动降 5 分，以活动页实时显示为准",
       "riskItems": [
-        "截止日、1000 XP 门槛、8500 万 CENT、3 个月 cliff+12 个月线性解锁均为第三方转述官方公告，本次未在官方文档页直接读到原文",
-        "是主网真 gas 成本，不是纯测试网零成本；刷量可能 gas 花费大于奖励",
-        "CENT 已上线交易、价格波动大，奖励份额未定",
-        "领取流程未公布，警惕假冒领取站"
+        "不是零撸：245 分门槛对新用户不现实，为凑分交易/刷量可能倒贴手续费与滑点",
+        "窗口极短（24 小时）且先到先得，可能已领完",
+        "ARIA 价格波动大，领取后价值不保证",
+        "只从 Binance 官方渠道进入活动页，谨防仿冒链接"
       ],
-      "slug": "incentiv",
-      "sourceName": "Incentiv 官方文档《Season Rewards Guide》（2026-11-05 更新）",
-      "sourceUrl": "https://incentiv.io/docs/GetStarted/Rewards/xp-tiers.html",
+      "slug": "binance-alpha-ariaai-round-2",
+      "sourceName": "Binance News（Binance Square 官方账号）",
+      "sourceUrl": "https://www.binance.com/en/square/post/12-11-2026-binance-news-binance-alpha-opens-second-ariaai-aria-airdrop-with-245-point-threshold-397709038949112",
       "status": "claimable",
       "steps": [
         {
-          "body": "打开 https://portal.incentiv.io/，按页面指引创建/连接智能钱包。",
-          "caution": "只认 incentiv.io / portal.incentiv.io 域名，勿点社群转发的所谓领取链接；不要提供助记词。",
-          "id": 66,
-          "title": "进官方 Portal 注册"
+          "body": "登录 Binance 账户，查看自己的 Alpha 积分是否达到实时门槛（起始 245 分，奖池未领完时每 5 分钟自动降 5 分）。",
+          "caution": "门槛以活动页实时显示为准；积分不足不要为凑分刷量，手续费与滑点可能超过奖励价值。",
+          "id": 281,
+          "title": "查 Alpha 积分"
         },
         {
-          "body": "按官方 Season Rewards Guide，XP 来自链上操作、徽章、Mystery Box、推荐；官方建议每日 20+ 笔交易可冲击更高 XP 档位。",
-          "caution": "具体每类操作给多少 XP、哪些操作计分，官方该页未列明细，待确认，不要按第三方清单照抄数字。",
-          "id": 67,
-          "title": "做链上操作攒 XP"
+          "body": "从 Binance App/官网的 Alpha 板块进入活动页（活动页完整链接待确认，官方公告只称 Alpha event page）。",
+          "caution": "只从 Binance 官方渠道进入，谨防仿冒领取链接，不要点第三方发的领取链接。",
+          "id": 282,
+          "title": "进 Alpha 活动页"
         },
         {
-          "body": "排行榜是动态的，赛季末按排名定倍率（Diamond 2.0× / Gold 1.5× / Silver 1.3×）。",
-          "caution": "最后几天不活跃会被别人反超，倍率会掉。",
-          "id": 68,
-          "title": "保住 Tier 排名"
-        },
-        {
-          "body": "推荐可加 XP；每攒够一定操作可开 Mystery Box。",
-          "caution": "用 XP 买盒子是否划算官方未给结论，待确认，不要为开盒子多花 gas。",
-          "id": 69,
-          "title": "（可选）推荐与 Mystery Box"
-        },
-        {
-          "body": "奖励分配与领取流程官方尚未公布，等待官方公告。",
-          "caution": "在官方公布领取页之前，任何提前出现的“CENT 领取”链接均为可疑链接。",
-          "id": 70,
-          "title": "等 Epoch 0 结束后的官方领取通知"
+          "body": "在活动页确认领取 172 ARIA，系统扣除 15 Alpha 积分。",
+          "caution": "24 小时确认窗口内不确认即视为放弃；先到先得，奖池领完即止。",
+          "id": 283,
+          "title": "确认领取"
         }
       ],
       "symbol": null,
-      "taskCount": 4,
-      "tasks": [
-        {
-          "detail": "portal.incentiv.io，按官方指引完成",
-          "done": false,
-          "id": 59,
-          "text": "Portal 注册并建钱包"
-        },
-        {
-          "detail": "官方建议 20+ 笔/天冲击高档位；具体计分规则待确认",
-          "done": false,
-          "id": 60,
-          "text": "每日链上操作攒 XP"
-        },
-        {
-          "detail": "目标至少 Silver 前 20%，争取 1.3×",
-          "done": false,
-          "id": 61,
-          "text": "维持排行榜 Tier"
-        },
-        {
-          "detail": "推荐奖励计入总 XP，具体比例待确认",
-          "done": false,
-          "id": 62,
-          "text": "推荐新用户"
-        }
-      ],
-      "updatedAt": 1796866081601
-    },
-    {
-      "category": "claim",
-      "chain": null,
-      "confirmed": true,
-      "cost": "free",
-      "deadlineAt": 1796979600000,
-      "deadlineLabel": "2026-12-11 07:00 UTC 前确认领取方式（35% 立即解锁或 100% 分 12 个月释放），未确认默认分期；09:00 UTC TGE 并开放 Season 1 领取",
-      "description": "PREDICT TGE 与 Season 1 空投领取已定于 2026-12-11 09:00 UTC，不再是推迟待定。领取方式二选一须在 12-11 07:00 UTC 前确认：即时解锁 35%（其余 65% 放弃）或 100% 分 12 个月线性解锁；未选默认线性。Binance 渠道用户须在 12-10 09:00 UTC 前提交领取方式表单。领取窗口约 30 天，逾期未领作废（以官方页为准）。",
-      "doneCount": 0,
-      "favorite": true,
-      "featured": false,
-      "id": 6,
-      "name": "Predict.fun",
-      "officialUrl": "https://predict.fun/points/airdrop",
-      "potential": 3,
-      "prepItems": [
-        "持有 Predict Points 的原钱包",
-        "想清楚选 A 还是 B：选错一般不可改"
-      ],
-      "rewardNote": "Season 1 空投 70,000,000 PREDICT（7% 供应）",
-      "riskItems": [
-        "方案选择通常不可撤销，提交前看清百分比和锁定期",
-        "领取/选择入口只认官方链接，仿冒站会诱导你签授权"
-      ],
-      "slug": "predict-fun",
-      "sourceName": "Bittime 2026 年 11 月空投日历",
-      "sourceUrl": "https://www.bittime.com/en/blog/airdrop-november-2026",
-      "status": "tge_soon",
-      "steps": [
-        {
-          "body": "用参与 Predict.fun 时的钱包登录官方页面，查看自己的 Predict Points 数量。没有积分的账号不在本次选择范围内。",
-          "caution": null,
-          "id": 23,
-          "title": "查积分"
-        },
-        {
-          "body": "方案 A：立即拿到 35%，其余 65% 直接放弃；方案 B：全部 100% 但要质押一年。不做任何选择的话，系统默认按方案 B 执行。这是拿多少和等多久的取舍，没有标准答案，按自己的资金安排决定。",
-          "caution": "不要听社群「必选 X」的喊话，锁定期和机会成本只有你自己能算。",
-          "id": 24,
-          "title": "想清楚 A 还是 B"
-        },
-        {
-          "body": "只从 Predict.fun 官方公告 / 官网进入选择页面（本站暂未核到直达链接，标注待确认），连接钱包后选定方案并签名提交。签名应只是确认选择，不应包含代币转出或无限授权。",
-          "caution": null,
-          "id": 25,
-          "title": "从官方入口提交选择"
-        },
-        {
-          "body": "提交后回页面确认所选方案已生效，截图保存。截止时间是 2026-11-26 17:00（北京时间），别拖到最后一小时。",
-          "caution": null,
-          "id": 26,
-          "title": "确认并保存凭证"
-        }
-      ],
-      "symbol": "PREDICT",
-      "taskCount": 4,
+      "taskCount": 2,
       "tasks": [
         {
           "detail": null,
           "done": false,
-          "id": 16,
-          "text": "查自己的 Predict Points 数量"
+          "id": 245,
+          "text": "Alpha 积分达到实时门槛（起始 245 分）"
         },
         {
-          "detail": "A：立即 35%，放弃 65%；B：质押一年拿 100%",
+          "detail": "窗口约至 2026-12-12 11:00 UTC，以活动页倒计时为准",
           "done": false,
-          "id": 17,
-          "text": "比较方案 A / B 并做决定"
-        },
-        {
-          "detail": null,
-          "done": false,
-          "id": 18,
-          "text": "在 11-26 17:00 前提交选择"
-        },
-        {
-          "detail": null,
-          "done": false,
-          "id": 19,
-          "text": "截图保存选择结果"
+          "id": 246,
+          "text": "在 Alpha 活动页确认领取（消耗 15 积分）"
         }
       ],
-      "updatedAt": 1796953981759
+      "updatedAt": 1797038742232
     },
     {
       "category": "testnet",
@@ -1118,8 +1010,8 @@
       "confirmed": false,
       "cost": "mixed",
       "deadlineAt": 1798464600000,
-      "deadlineLabel": "领取窗口 2026-12-07 22:00 UTC 开启，2026-12-28 13:30 UTC 截止；奖励 2027-01-07 发放",
-      "description": "Season 1 领取已于 12-07 13:30 UTC 开启，12-28 13:30 UTC 关闭，未领作废，奖励 2027-01-07 发放。官方强调领取入口只经 ondo.foundation 链接的门户，app.ondoperps.xyz 只是公告入口，谨防钓鱼领取页。",
+      "deadlineLabel": "领取截止 2026-12-28 13:30 UTC，过期作废；奖励 2027-01-07 发放",
+      "description": "Season 1 积分奖励已于 2026-12-07 13:30 UTC 开领，须手动领取，截止 2026-12-28 13:30 UTC，奖励 2027-01-07 发放；12-01 起交易计 Season 2。注意官方称领取链接仅在 ondo.foundation 的 points campaigns 页发布（完整链接待确认），勿点第三方领取链接。",
       "doneCount": 0,
       "favorite": false,
       "featured": false,
@@ -1179,7 +1071,7 @@
           "text": "12 月初在 ondo.foundation 的官方门户手动领取 Season 1 奖励"
         }
       ],
-      "updatedAt": 1796779636042
+      "updatedAt": 1797038742232
     },
     {
       "category": "claim",
@@ -1456,14 +1348,14 @@
       "confirmed": false,
       "cost": "free",
       "deadlineAt": 1800230340000,
-      "deadlineLabel": "Battlegrounds Season 2：2026-12-08 16:00 UTC 开启，2027-01-17 23:59 UTC 结束；Season 1 奖励领取已于 12-07 过窗",
-      "description": "测试网已结束、快照待定；Battlegrounds Season 1 奖励领取已于 2026-12-07 过窗。Season 2 已于 2026-12-08 16:00 UTC 开启，2027-01-17 23:59 UTC 结束，有 $VIBEVIBE 奖励排名（玩家+公会），具体奖励份额待确认。",
+      "deadlineLabel": "Battlegrounds Season 2：2026-12-08 16:00 UTC 至 2027-01-17 23:59 UTC",
+      "description": "官方测试网已结束、活动已记录；当前可参与的是 Battlegrounds Season 2（2026-12-08 至 2027-01-17，分配 1.5% 供应），12-12 起每日计最佳 3 场。入口已由测试网页改为 Battlegrounds 页。",
       "doneCount": 0,
       "favorite": false,
       "featured": false,
       "id": 26,
       "name": "vibe/vibe（VIBEVIBE）",
-      "officialUrl": "https://testnet.vibevibe.fun",
+      "officialUrl": "https://bg.vibevibe.fun/",
       "potential": 3,
       "prepItems": [
         "EVM 钱包（MetaMask/Rabby），只用全新的测试专用钱包",
@@ -1535,7 +1427,7 @@
           "text": "持有 SPARK 者留意快照公告（时间待确认）"
         }
       ],
-      "updatedAt": 1796866081601
+      "updatedAt": 1797038742232
     },
     {
       "category": "claim",
@@ -1712,67 +1604,6 @@
         }
       ],
       "updatedAt": 1796866081601
-    },
-    {
-      "category": "claim",
-      "chain": null,
-      "confirmed": false,
-      "cost": "gas_only",
-      "deadlineAt": 1804118400000,
-      "deadlineLabel": "90 天宽限期约至 2027-03-04（由 2026-12-04 起 90 天推算，官方未给确切日期）",
-      "description": "最后一批 25% NIGHT 已于 2026-12-04 全部解冻可领，现进入 90 天宽限期，宽限期后领取门户关闭；以官网 midnight.gd 为准。",
-      "doneCount": 0,
-      "favorite": false,
-      "featured": false,
-      "id": 37,
-      "name": "Midnight NIGHT Glacier Drop 解冻领取",
-      "officialUrl": "https://midnight.gd",
-      "potential": 3,
-      "prepItems": [
-        "此前参与 Glacier Drop 或 Scavenger Mine 并已领取 NIGHT 分配的钱包",
-        "官网 midnight.gd 上查看个人解冻倒计时"
-      ],
-      "rewardNote": "已领取 NIGHT 分配的 4 期解冻，每期 25%",
-      "riskItems": [
-        "仅限 2025 年已领取分配的用户，新用户无法参与",
-        "宽限期确切截止日官方未公布，约 2027 年 3 月 4 日仅为推算",
-        "谨防假冒领取网站，只认 midnight.gd"
-      ],
-      "slug": "midnight-night-glacier",
-      "sourceName": "LC Insight",
-      "sourceUrl": "https://lcinsight.net/news/midnights-night-airdrop-thaw-ends-december-4-the-last-25-percent.html",
-      "status": "claimable",
-      "steps": [
-        {
-          "body": "打开 midnight.gd，连接此前领取分配的钱包，查看每期 25% 的解冻倒计时；每人首期解冻日不同，漏领的一期不会并入下一期。",
-          "caution": "只认官网 midnight.gd；任何私信或评论里的领取链接都是诈骗。",
-          "id": 165,
-          "title": "在官网查询个人解冻时间表"
-        },
-        {
-          "body": "按倒计时分批赎回已解冻的 NIGHT；解冻期 12 月 4 日结束后仍有约 90 天宽限期，但不要拖到最后。",
-          "caution": "官方未公布宽限期确切截止日，尽早领取。",
-          "id": 166,
-          "title": "在宽限期结束前赎回各期 NIGHT"
-        }
-      ],
-      "symbol": "NIGHT",
-      "taskCount": 2,
-      "tasks": [
-        {
-          "detail": "每期 25%，共 4 期",
-          "done": false,
-          "id": 145,
-          "text": "在 midnight.gd 查询个人 NIGHT 解冻倒计时"
-        },
-        {
-          "detail": "漏领不合并，尽早领取",
-          "done": false,
-          "id": 146,
-          "text": "在宽限期结束前赎回全部已解冻的 NIGHT"
-        }
-      ],
-      "updatedAt": 1796434003881
     },
     {
       "category": "testnet",
@@ -1976,8 +1807,8 @@
       "confirmed": true,
       "cost": "free",
       "deadlineAt": null,
-      "deadlineLabel": "STRN 已于 2026-12-09 TGE，Binance Alpha 24 小时确认窗口已过；Season 3 Titan Points 进行中，结束日待官方确认",
-      "description": "STRN 已于 2026-12-09 在 Binance Alpha 上线。Alpha 空投门槛已公布：≥240 Alpha Points 可领 200 STRN，先到先得、门槛每 5 分钟降 5 分，领取耗 15 分且须 24 小时内在 Alpha Events 页面确认。已登记 Saturn 钱包的 Season 1/2 分配自动分波到账、无需手动领取，剩余分配 12 个月归属（第 3 月 40%、第 6/9/12 月各 20%）。Season 3 Titan Points 进行中，结束日待官方确认。",
+      "deadlineLabel": "Season 3 Titan Points 进行中，结束日待官方确认；首个月度 Titan Points 截止 2027-01-01 00:00（时区待确认）",
+      "description": "STRN 已于 2026-12-09 TGE 并自动分发；Season 3 Titan Points 进行中，首个月度截止 2027-01-01 00:00（时区待官方确认）。12-10 官方放宽 vesting 规则，Season 1 YT 免月度积分要求。",
       "doneCount": 0,
       "favorite": false,
       "featured": true,
@@ -2058,7 +1889,7 @@
           "text": "确认登记状态显示成功"
         }
       ],
-      "updatedAt": 1796953981759
+      "updatedAt": 1797038742232
     },
     {
       "category": "points",
@@ -2130,6 +1961,90 @@
         }
       ],
       "updatedAt": 1796779636042
+    },
+    {
+      "category": "claim",
+      "chain": null,
+      "confirmed": true,
+      "cost": "free",
+      "deadlineAt": null,
+      "deadlineLabel": "领取已于 2026-12-11 09:00 UTC 开启；硬截止待官方确认（报道称开领后约一个月，逾期未领作废）",
+      "description": "$PREDICT 已于 2026-12-11 TGE，Season 1 空投领取开放：可选 35% 立即解锁，或 100% 分 12 个月 vesting（选 vesting 者一个月内可改选即时解锁）。硬截止精确时分待官方确认，逾期未领作废。",
+      "doneCount": 0,
+      "favorite": true,
+      "featured": false,
+      "id": 6,
+      "name": "Predict.fun",
+      "officialUrl": "https://predict.fun/points/airdrop",
+      "potential": 3,
+      "prepItems": [
+        "持有 Predict Points 的原钱包",
+        "想清楚选 A 还是 B：选错一般不可改"
+      ],
+      "rewardNote": "Season 1 空投 70,000,000 PREDICT（7% 供应）",
+      "riskItems": [
+        "方案选择通常不可撤销，提交前看清百分比和锁定期",
+        "领取/选择入口只认官方链接，仿冒站会诱导你签授权"
+      ],
+      "slug": "predict-fun",
+      "sourceName": "Bittime 2026 年 11 月空投日历",
+      "sourceUrl": "https://www.bittime.com/en/blog/airdrop-november-2026",
+      "status": "claimable",
+      "steps": [
+        {
+          "body": "用参与 Predict.fun 时的钱包登录官方页面，查看自己的 Predict Points 数量。没有积分的账号不在本次选择范围内。",
+          "caution": null,
+          "id": 23,
+          "title": "查积分"
+        },
+        {
+          "body": "方案 A：立即拿到 35%，其余 65% 直接放弃；方案 B：全部 100% 但要质押一年。不做任何选择的话，系统默认按方案 B 执行。这是拿多少和等多久的取舍，没有标准答案，按自己的资金安排决定。",
+          "caution": "不要听社群「必选 X」的喊话，锁定期和机会成本只有你自己能算。",
+          "id": 24,
+          "title": "想清楚 A 还是 B"
+        },
+        {
+          "body": "只从 Predict.fun 官方公告 / 官网进入选择页面（本站暂未核到直达链接，标注待确认），连接钱包后选定方案并签名提交。签名应只是确认选择，不应包含代币转出或无限授权。",
+          "caution": null,
+          "id": 25,
+          "title": "从官方入口提交选择"
+        },
+        {
+          "body": "提交后回页面确认所选方案已生效，截图保存。截止时间是 2026-11-26 17:00（北京时间），别拖到最后一小时。",
+          "caution": null,
+          "id": 26,
+          "title": "确认并保存凭证"
+        }
+      ],
+      "symbol": "PREDICT",
+      "taskCount": 4,
+      "tasks": [
+        {
+          "detail": null,
+          "done": false,
+          "id": 16,
+          "text": "查自己的 Predict Points 数量"
+        },
+        {
+          "detail": "A：立即 35%，放弃 65%；B：质押一年拿 100%",
+          "done": false,
+          "id": 17,
+          "text": "比较方案 A / B 并做决定"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 18,
+          "text": "在 11-26 17:00 前提交选择"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 19,
+          "text": "截图保存选择结果"
+        }
+      ],
+      "updatedAt": 1797038742232
     },
     {
       "category": "claim",
@@ -2214,90 +2129,6 @@
         }
       ],
       "updatedAt": 1796779636042
-    },
-    {
-      "category": "testnet",
-      "chain": null,
-      "confirmed": true,
-      "cost": "free",
-      "deadlineAt": null,
-      "deadlineLabel": "Testnet 1 未公布结束日（原 11 月 20 日截止未获官方证实，改为待确认）",
-      "description": "公开测试网 1 自 10 月 23 日运行，官方未公布结束日；0.7% 主网供应分给合格矿工，需至少 3 个活跃日、占总积分 ≥0.005% 并签署奖励地址注册。",
-      "doneCount": 0,
-      "favorite": false,
-      "featured": false,
-      "id": 12,
-      "name": "Vearl 测试网",
-      "officialUrl": "https://vearl.org/participate/",
-      "potential": 3,
-      "prepItems": [
-        "一台带 GPU 的电脑（这是算力挖矿，没有 GPU 参与不了）",
-        "EVM 钱包：用来签名登记奖励地址"
-      ],
-      "rewardNote": "本期测试网分配主网最大供应量的 0.7%（五期测试网合计 7%），按积分占比分。",
-      "riskItems": [
-        "需要真实电力和设备磨损，电费成本自己算",
-        "只从官方 participate 页面下载客户端，来路不明的挖矿程序是木马重灾区"
-      ],
-      "slug": "vearl-testnet",
-      "sourceName": "AirdropTracker 2026 年 11 月测试网清单",
-      "sourceUrl": "https://www.airdroptracker.io/blog/testnet-airdrops-to-try-november-2026",
-      "status": "active",
-      "steps": [
-        {
-          "body": "本期规则（据 AirdropTracker 汇总的官方口径）：至少 3 个活跃日、个人积分至少占总积分的 0.005%、且必须签名登记奖励地址，三条缺一不可。先估算自己的 GPU 能跑到什么量级，再决定投入。",
-          "caution": null,
-          "id": 48,
-          "title": "看清资格线再决定要不要跑"
-        },
-        {
-          "body": "从 Vearl 官方 participate 页面开始（本站暂未核到直达链接，标注待确认），只下载官方提供的客户端。",
-          "caution": "挖矿软件是木马重灾区：社群网盘、陌生人发的「优化版客户端」一律不用。",
-          "id": 49,
-          "title": "从官方页面进入参与入口"
-        },
-        {
-          "body": "按官方流程连接钱包并签名登记你的奖励地址。这一步决定将来空投发到哪，务必用自己长期保管的钱包，登记后截图保存。",
-          "caution": null,
-          "id": 50,
-          "title": "签名登记奖励地址"
-        },
-        {
-          "body": "保持挖矿运行：普通区块 1 积分/个，付费工作 1.5 积分/个。重点是攒够 3 个活跃日并把积分占比守在 0.005% 以上，中途长期停机会被后来者稀释。",
-          "caution": null,
-          "id": 51,
-          "title": "持续运行攒活跃日"
-        }
-      ],
-      "symbol": null,
-      "taskCount": 4,
-      "tasks": [
-        {
-          "detail": null,
-          "done": false,
-          "id": 40,
-          "text": "从官方 participate 页确认本期规则"
-        },
-        {
-          "detail": "不登记地址，积分再高也领不到",
-          "done": false,
-          "id": 41,
-          "text": "签名登记奖励地址"
-        },
-        {
-          "detail": null,
-          "done": false,
-          "id": 42,
-          "text": "运行挖矿，攒满至少 3 个活跃日"
-        },
-        {
-          "detail": null,
-          "done": false,
-          "id": 43,
-          "text": "确认积分占比达到 0.005% 资格线"
-        }
-      ],
-      "updatedAt": 1794965276666
     },
     {
       "category": "points",
@@ -3073,8 +2904,8 @@
       "confirmed": true,
       "cost": "free",
       "deadlineAt": null,
-      "deadlineLabel": "Season 0 已结束；$T0 已于 2026-12-07 上线，Pre-flight Season 1 积分进行中、结束日待官方确认",
-      "description": "Season 0 已结束；$T0 inscription mint 于 2026-12-07 17:01 UTC 开启（49% 供应经 inscription 以 ZRO 支付，非零成本）。Pre-flight Season 1 积分进行中、占 6% 供应，结束日待官方确认。",
+      "deadlineLabel": "Pre-flight Season 1 积分进行中，结束日待官方确认",
+      "description": "$T0 已于 2026-12-07 上线，Pre-flight Season 1（6%）进行中。注意：Season 1 已转铭文/主网活动，mint 需付 ZRO，不再是零成本测试网玩法；原 testnet 入口已过时，新入口以官方 tzer0.fun 为准（完整链接待确认）。",
       "doneCount": 0,
       "favorite": false,
       "featured": false,
@@ -3171,7 +3002,7 @@
           "text": "（可选）发行自己的任务代币或质押测试 $T0"
         }
       ],
-      "updatedAt": 1796866081601
+      "updatedAt": 1797038742232
     },
     {
       "category": "testnet",
@@ -3385,6 +3216,67 @@
         }
       ],
       "updatedAt": 1795483738504
+    },
+    {
+      "category": "claim",
+      "chain": null,
+      "confirmed": false,
+      "cost": "gas_only",
+      "deadlineAt": null,
+      "deadlineLabel": "解冻期已于 2026-12-04 结束，现处 90 天宽限期，确切关闭日待官方确认",
+      "description": "Glacier Drop 解冻期已结束、最后一期可领，现处 90 天宽限期。确切截止日官方口径待确认（第三方说法不一），不再写死 2027-03-04，请尽早领取。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 37,
+      "name": "Midnight NIGHT Glacier Drop 解冻领取",
+      "officialUrl": "https://midnight.gd",
+      "potential": 3,
+      "prepItems": [
+        "此前参与 Glacier Drop 或 Scavenger Mine 并已领取 NIGHT 分配的钱包",
+        "官网 midnight.gd 上查看个人解冻倒计时"
+      ],
+      "rewardNote": "已领取 NIGHT 分配的 4 期解冻，每期 25%",
+      "riskItems": [
+        "仅限 2025 年已领取分配的用户，新用户无法参与",
+        "宽限期确切截止日官方未公布，约 2027 年 3 月 4 日仅为推算",
+        "谨防假冒领取网站，只认 midnight.gd"
+      ],
+      "slug": "midnight-night-glacier",
+      "sourceName": "LC Insight",
+      "sourceUrl": "https://lcinsight.net/news/midnights-night-airdrop-thaw-ends-december-4-the-last-25-percent.html",
+      "status": "claimable",
+      "steps": [
+        {
+          "body": "打开 midnight.gd，连接此前领取分配的钱包，查看每期 25% 的解冻倒计时；每人首期解冻日不同，漏领的一期不会并入下一期。",
+          "caution": "只认官网 midnight.gd；任何私信或评论里的领取链接都是诈骗。",
+          "id": 165,
+          "title": "在官网查询个人解冻时间表"
+        },
+        {
+          "body": "按倒计时分批赎回已解冻的 NIGHT；解冻期 12 月 4 日结束后仍有约 90 天宽限期，但不要拖到最后。",
+          "caution": "官方未公布宽限期确切截止日，尽早领取。",
+          "id": 166,
+          "title": "在宽限期结束前赎回各期 NIGHT"
+        }
+      ],
+      "symbol": "NIGHT",
+      "taskCount": 2,
+      "tasks": [
+        {
+          "detail": "每期 25%，共 4 期",
+          "done": false,
+          "id": 145,
+          "text": "在 midnight.gd 查询个人 NIGHT 解冻倒计时"
+        },
+        {
+          "detail": "漏领不合并，尽早领取",
+          "done": false,
+          "id": 146,
+          "text": "在宽限期结束前赎回全部已解冻的 NIGHT"
+        }
+      ],
+      "updatedAt": 1797038742232
     },
     {
       "category": "points",
@@ -4854,6 +4746,90 @@
       "updatedAt": 1795224538765
     },
     {
+      "category": "testnet",
+      "chain": null,
+      "confirmed": true,
+      "cost": "free",
+      "deadlineAt": 1795190340000,
+      "deadlineLabel": "Testnet 1 已于 2026-11-20 结束（官方只给日期，按北京时间当日 23:59 折算）",
+      "description": "官网明示 Testnet 1 为 2026-10-23 至 2026-11-20、已完成；Testnet 2 开发中，日期待官方公布。此前「11 月 20 日截止未获证实」口径已被官网推翻。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 12,
+      "name": "Vearl 测试网",
+      "officialUrl": "https://vearl.org/participate/",
+      "potential": 3,
+      "prepItems": [
+        "一台带 GPU 的电脑（这是算力挖矿，没有 GPU 参与不了）",
+        "EVM 钱包：用来签名登记奖励地址"
+      ],
+      "rewardNote": "本期测试网分配主网最大供应量的 0.7%（五期测试网合计 7%），按积分占比分。",
+      "riskItems": [
+        "需要真实电力和设备磨损，电费成本自己算",
+        "只从官方 participate 页面下载客户端，来路不明的挖矿程序是木马重灾区"
+      ],
+      "slug": "vearl-testnet",
+      "sourceName": "AirdropTracker 2026 年 11 月测试网清单",
+      "sourceUrl": "https://www.airdroptracker.io/blog/testnet-airdrops-to-try-november-2026",
+      "status": "ended",
+      "steps": [
+        {
+          "body": "本期规则（据 AirdropTracker 汇总的官方口径）：至少 3 个活跃日、个人积分至少占总积分的 0.005%、且必须签名登记奖励地址，三条缺一不可。先估算自己的 GPU 能跑到什么量级，再决定投入。",
+          "caution": null,
+          "id": 48,
+          "title": "看清资格线再决定要不要跑"
+        },
+        {
+          "body": "从 Vearl 官方 participate 页面开始（本站暂未核到直达链接，标注待确认），只下载官方提供的客户端。",
+          "caution": "挖矿软件是木马重灾区：社群网盘、陌生人发的「优化版客户端」一律不用。",
+          "id": 49,
+          "title": "从官方页面进入参与入口"
+        },
+        {
+          "body": "按官方流程连接钱包并签名登记你的奖励地址。这一步决定将来空投发到哪，务必用自己长期保管的钱包，登记后截图保存。",
+          "caution": null,
+          "id": 50,
+          "title": "签名登记奖励地址"
+        },
+        {
+          "body": "保持挖矿运行：普通区块 1 积分/个，付费工作 1.5 积分/个。重点是攒够 3 个活跃日并把积分占比守在 0.005% 以上，中途长期停机会被后来者稀释。",
+          "caution": null,
+          "id": 51,
+          "title": "持续运行攒活跃日"
+        }
+      ],
+      "symbol": null,
+      "taskCount": 4,
+      "tasks": [
+        {
+          "detail": null,
+          "done": false,
+          "id": 40,
+          "text": "从官方 participate 页确认本期规则"
+        },
+        {
+          "detail": "不登记地址，积分再高也领不到",
+          "done": false,
+          "id": 41,
+          "text": "签名登记奖励地址"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 42,
+          "text": "运行挖矿，攒满至少 3 个活跃日"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 43,
+          "text": "确认积分占比达到 0.005% 资格线"
+        }
+      ],
+      "updatedAt": 1797038742232
+    },
+    {
       "category": "claim",
       "chain": "Robinhood Chain",
       "confirmed": true,
@@ -5079,6 +5055,98 @@
         }
       ],
       "updatedAt": 1795656607378
+    },
+    {
+      "category": "points",
+      "chain": "Incentiv",
+      "confirmed": false,
+      "cost": "gas_only",
+      "deadlineAt": 1796032800000,
+      "deadlineLabel": "Epoch 0 已于 2026-11-30 10:00 UTC 关闭；分配为 3 个月 cliff + 12 个月线性 vesting",
+      "description": "Epoch 0 已结束，分配自 2026-12-03 起可在 Portal Claim Center 查看，但释放为结束起 3 个月 cliff + 12 个月线性 vesting，当前不可提领，不再标为可领取。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 16,
+      "name": "Incentiv",
+      "officialUrl": "https://portal.incentiv.io/",
+      "potential": 2,
+      "prepItems": [
+        "可支付少量主网 gas 的钱包（金额待确认）",
+        "Incentiv Portal 账号"
+      ],
+      "rewardNote": "官方文档只确认赛季末最终 XP（含 Tier 倍率）用于计算奖励份额（Diamond 前 1% 为 2.0×、Gold 前 5% 为 1.5×、Silver 前 20% 为 1.3×、Bronze 1.0×）；8500 万 CENT 总池、1000 XP 门槛、3 个月 cliff+12 个月线性解锁均为第三方转述，未在官方文档页直接读到原文。",
+      "riskItems": [
+        "截止日、1000 XP 门槛、8500 万 CENT、3 个月 cliff+12 个月线性解锁均为第三方转述官方公告，本次未在官方文档页直接读到原文",
+        "是主网真 gas 成本，不是纯测试网零成本；刷量可能 gas 花费大于奖励",
+        "CENT 已上线交易、价格波动大，奖励份额未定",
+        "领取流程未公布，警惕假冒领取站"
+      ],
+      "slug": "incentiv",
+      "sourceName": "Incentiv 官方文档《Season Rewards Guide》（2026-11-05 更新）",
+      "sourceUrl": "https://incentiv.io/docs/GetStarted/Rewards/xp-tiers.html",
+      "status": "ended",
+      "steps": [
+        {
+          "body": "打开 https://portal.incentiv.io/，按页面指引创建/连接智能钱包。",
+          "caution": "只认 incentiv.io / portal.incentiv.io 域名，勿点社群转发的所谓领取链接；不要提供助记词。",
+          "id": 66,
+          "title": "进官方 Portal 注册"
+        },
+        {
+          "body": "按官方 Season Rewards Guide，XP 来自链上操作、徽章、Mystery Box、推荐；官方建议每日 20+ 笔交易可冲击更高 XP 档位。",
+          "caution": "具体每类操作给多少 XP、哪些操作计分，官方该页未列明细，待确认，不要按第三方清单照抄数字。",
+          "id": 67,
+          "title": "做链上操作攒 XP"
+        },
+        {
+          "body": "排行榜是动态的，赛季末按排名定倍率（Diamond 2.0× / Gold 1.5× / Silver 1.3×）。",
+          "caution": "最后几天不活跃会被别人反超，倍率会掉。",
+          "id": 68,
+          "title": "保住 Tier 排名"
+        },
+        {
+          "body": "推荐可加 XP；每攒够一定操作可开 Mystery Box。",
+          "caution": "用 XP 买盒子是否划算官方未给结论，待确认，不要为开盒子多花 gas。",
+          "id": 69,
+          "title": "（可选）推荐与 Mystery Box"
+        },
+        {
+          "body": "奖励分配与领取流程官方尚未公布，等待官方公告。",
+          "caution": "在官方公布领取页之前，任何提前出现的“CENT 领取”链接均为可疑链接。",
+          "id": 70,
+          "title": "等 Epoch 0 结束后的官方领取通知"
+        }
+      ],
+      "symbol": null,
+      "taskCount": 4,
+      "tasks": [
+        {
+          "detail": "portal.incentiv.io，按官方指引完成",
+          "done": false,
+          "id": 59,
+          "text": "Portal 注册并建钱包"
+        },
+        {
+          "detail": "官方建议 20+ 笔/天冲击高档位；具体计分规则待确认",
+          "done": false,
+          "id": 60,
+          "text": "每日链上操作攒 XP"
+        },
+        {
+          "detail": "目标至少 Silver 前 20%，争取 1.3×",
+          "done": false,
+          "id": 61,
+          "text": "维持排行榜 Tier"
+        },
+        {
+          "detail": "推荐奖励计入总 XP，具体比例待确认",
+          "done": false,
+          "id": 62,
+          "text": "推荐新用户"
+        }
+      ],
+      "updatedAt": 1797038742232
     },
     {
       "category": "points",
