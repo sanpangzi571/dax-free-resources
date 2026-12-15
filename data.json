@@ -1,6 +1,69 @@
 {
-  "lastRefreshedAt": "2026-12-14T01:25:22.303Z",
+  "lastRefreshedAt": "2026-12-15T01:55:39.199Z",
   "news": [
+    {
+      "createdAt": 1797299739199,
+      "id": 323,
+      "kind": "new",
+      "projectSlug": "kucoin-openhelix-learn-earn",
+      "text": "新收录：KuCoin Openhelix（PHELIX）Learn & Earn，详情页已附保姆级教程与任务清单。"
+    },
+    {
+      "createdAt": 1797299739199,
+      "id": 322,
+      "kind": "alert",
+      "projectSlug": "motes-mindshare",
+      "text": "Motes 截止日有 12-21 的转述，与原 12-26 冲突，待官方确认。"
+    },
+    {
+      "createdAt": 1797299739199,
+      "id": 321,
+      "kind": "alert",
+      "projectSlug": "axis-robotics",
+      "text": "Coinbase 将于 2027-01-04 暂停 AXIS 交易，Hub 奖励与每周领取不受影响。"
+    },
+    {
+      "createdAt": 1797299739199,
+      "id": 320,
+      "kind": "update",
+      "projectSlug": "causevest-testnet",
+      "text": "Causevest Round 1 今日结束评审，Round 2 于 12-17 至 2027-01-17 进行。"
+    },
+    {
+      "createdAt": 1797299739199,
+      "id": 319,
+      "kind": "update",
+      "projectSlug": "perpl",
+      "text": "Perpl 已停运且无代币/空投公告，12-17 关闭交易与存款，提现窗口至 2027-01-03。"
+    },
+    {
+      "createdAt": 1797299739199,
+      "id": 318,
+      "kind": "deadline",
+      "projectSlug": "jumper-jump",
+      "text": "Jumper 老用户分配领取 12-18 13:00 UTC 截止，未领尽快处理。"
+    },
+    {
+      "createdAt": 1797299739199,
+      "id": 317,
+      "kind": "deadline",
+      "projectSlug": "elyon-chain",
+      "text": "Elyon Chain TGE 定在 12-17 首次 CEX 上线，空投池 80M ELN、TGE 解锁 12%。"
+    },
+    {
+      "createdAt": 1797299739199,
+      "id": 316,
+      "kind": "ended",
+      "projectSlug": "cardinal-season-2",
+      "text": "Cardinal Season 2 已于 12-14 17:00 UTC 截止，状态改为已结束。"
+    },
+    {
+      "createdAt": 1797299739199,
+      "id": 315,
+      "kind": "new",
+      "projectSlug": "kucoin-openhelix-learn-earn",
+      "text": "新收录：KuCoin Openhelix Learn & Earn，12-15 开启、12-29 08:00 UTC 截止，分享 16 万 PHELIX，需 KYC。"
+    },
     {
       "createdAt": 1797211522303,
       "id": 314,
@@ -357,152 +420,9 @@
       "kind": "ended",
       "projectSlug": "mitosis-mito",
       "text": "Mitosis 测试网记录已过期：Genesis 空投已领取完毕，状态改为已结束。"
-    },
-    {
-      "createdAt": 1796779636042,
-      "id": 263,
-      "kind": "update",
-      "projectSlug": "tzero",
-      "text": "Tzero Season 0 已结束，Pre-flight Season 1 积分开启；$T0 铭文 mint 需 ZRO 支付、非零成本。"
-    },
-    {
-      "createdAt": 1796779636042,
-      "id": 262,
-      "kind": "update",
-      "projectSlug": "oshi-airdrop",
-      "text": "OSHI 已于 12-02 上线 Solana DEX 交易，状态改进行中；通用空投领取仍待官方确认。"
-    },
-    {
-      "createdAt": 1796779636042,
-      "id": 261,
-      "kind": "new",
-      "projectSlug": "gama-first-firing",
-      "text": "新收录 GAMA First Firing：GIWA Sepolia 测试网零成本赚 Heat 抽奖，12-24 04:56 UTC 截止。"
-    },
-    {
-      "createdAt": 1796779636042,
-      "id": 260,
-      "kind": "deadline",
-      "projectSlug": "plx-genesis-drop",
-      "text": "PLX Drop 01 明日 12-10 23:59 UTC 截止，12-13 公布获奖、12-14 开始发放（据攻略）。"
-    },
-    {
-      "createdAt": 1796779636042,
-      "id": 259,
-      "kind": "deadline",
-      "projectSlug": "zest-protocol",
-      "text": "ZEST Season 1 领取明日 12-10 12:00 UTC 关闭，未领回社区金库，有资格的抓紧领。"
-    },
-    {
-      "createdAt": 1796779636042,
-      "id": 258,
-      "kind": "update",
-      "projectSlug": "saturn",
-      "text": "Saturn STRN 今日（12-09）Binance Alpha TGE，Alpha Points 领取门槛待公布；Season 3 Titan Points 已开启。"
-    },
-    {
-      "createdAt": 1796693101350,
-      "id": 257,
-      "kind": "new",
-      "projectSlug": "orbinum-testnet",
-      "text": "新收录：Orbinum Network 测试网，详情页已附保姆级教程与任务清单。"
-    },
-    {
-      "createdAt": 1796693101350,
-      "id": 256,
-      "kind": "new",
-      "projectSlug": "orbinum-testnet",
-      "text": "新收录：Orbinum Network 测试网，零成本，官方分配 2000 万 $ORB 给 Season 1 早期用户。"
-    },
-    {
-      "createdAt": 1796693101350,
-      "id": 255,
-      "kind": "update",
-      "projectSlug": "flop-labs",
-      "text": "Flop 测试网 12-07 更新：免费推理不再设每日上限，验证者宽限期延至 12-15；凭证已于 11-30 上线，快照暂定 2027-02 底。"
     }
   ],
   "projects": [
-    {
-      "category": "testnet",
-      "chain": "Arbitrum Sepolia",
-      "confirmed": true,
-      "cost": "free",
-      "deadlineAt": 1797267600000,
-      "deadlineLabel": "2026-12-14 17:00 UTC Round 2 结束（今日）；Bug 报告截止 2026-12-15 17:00 UTC，奖金预计 Round 2 结束后约 1 周发放（以官方审核为准）",
-      "description": "Cardinal（Derive 生态 Yield Perps）在 Arbitrum Sepolia 的测试网交易竞赛 Season 2：Round 2 于 2026-12-07 17:00 UTC 开启、12-14 17:00 UTC 结束，余额每轮重置、新加入者同起点。两轮总奖池 30,000 DRV（排行榜+单笔最盈利交易+bug 赏金），免费测试资金参与，零成本。",
-      "doneCount": 0,
-      "favorite": false,
-      "featured": false,
-      "id": 55,
-      "name": "Cardinal Season 2 测试网交易竞赛",
-      "officialUrl": "https://cardinal.trading/?ref=blog.cardinal.trading",
-      "potential": null,
-      "prepItems": [
-        "一个自托管 EVM 钱包（如 Rabby/Rainbow），建议用专用测试钱包",
-        "钱包切到 Arbitrum Sepolia 测试网",
-        "一人一钱包，多号/操纵 margin 会被取消资格"
-      ],
-      "rewardNote": "两轮总奖池 30,000 DRV；每轮第 1 名 5,000 DRV，bug 池 4,500 DRV",
-      "riskItems": [
-        "竞赛制：只有排名靠前/单笔最盈利的少数钱包获奖，不保证有奖励",
-        "DRV 奖励的发放日期与方式待官方确认",
-        "一人一钱包，女巫/操纵行为取消资格"
-      ],
-      "slug": "cardinal-season-2",
-      "sourceName": "Cardinal 官方博客",
-      "sourceUrl": "https://blog.cardinal.trading/the-cardinal-competition-season-2/",
-      "status": "active",
-      "steps": [
-        {
-          "body": "按官方博客指引访问 cardinal.trading，连接自托管钱包（如 Rabby 或 Rainbow）。",
-          "caution": "只从官方博客链接进入，勿点搜索广告/私信里的仿站；绝不输入助记词。",
-          "id": 266,
-          "title": "打开官方应用并连钱包"
-        },
-        {
-          "body": "在应用内领取 Arbitrum Sepolia 测试网资金（免费），确认网络为 Arbitrum Sepolia 后再操作。",
-          "caution": "测试币无真实价值，不要往测试网地址转入真实资产。",
-          "id": 267,
-          "title": "领取测试资金"
-        },
-        {
-          "body": "交易 BTC、NVDA、ANT、XAUT 等市场的 Long/Short/Range 仓位；排行榜按每轮结束时 margin 排名，另有 1x/2x/5x/10x 单笔最盈利交易奖（每档每轮 1,000 DRV）。Round 2 于 2026-12-14 17:00 UTC 结束，结束时未平仓位自动关闭。",
-          "caution": "只有少数钱包能获奖，奖励发放日期待确认；获奖者可能需身份验证（待确认）。",
-          "id": 268,
-          "title": "在 Round 2 内交易冲榜"
-        },
-        {
-          "body": "发现有效 bug 可在 Cardinal Discord 开 ticket，附钱包地址、复现步骤与交易哈希，截止 2026-12-15 17:00 UTC；修复确认前保持私密。",
-          "caution": "Derive/Arbitrum/钱包软件的 bug、垃圾与负载测试不在赏金范围内。",
-          "id": 269,
-          "title": "（可选）提交 bug 报告"
-        }
-      ],
-      "symbol": "DRV",
-      "taskCount": 3,
-      "tasks": [
-        {
-          "detail": null,
-          "done": false,
-          "id": 232,
-          "text": "连接钱包并领取 Arbitrum Sepolia 测试资金"
-        },
-        {
-          "detail": null,
-          "done": false,
-          "id": 233,
-          "text": "在 Round 2（至 12-14 17:00 UTC）交易冲排行榜/单笔盈利奖"
-        },
-        {
-          "detail": null,
-          "done": false,
-          "id": 234,
-          "text": "（可选）12-15 17:00 UTC 前提交有效 bug 报告"
-        }
-      ],
-      "updatedAt": 1797211522303
-    },
     {
       "category": "claim",
       "chain": null,
@@ -788,7 +708,7 @@
       "confirmed": false,
       "cost": "free",
       "deadlineAt": 1798315200000,
-      "deadlineLabel": "2026-12-26 20:00 UTC（活动页公布）",
+      "deadlineLabel": "截止日待官方确认：原记录 2026-12-26 20:00 UTC，有转述称改为 2026-12-21，未查到官方原文",
       "description": "Robinhood Chain 上的 NFT 原生 AI 代理项目 Motes 的创作者活动：在 Hazels Studio 用 X 发原创内容冲榜，前 500 名分 500 万 MOTES（总供应 0.5%）；10% 供应预留给未来 NFT 持有者的空投，但 NFT 尚无法铸造、白名单已于 11 月 21 日关闭。",
       "doneCount": 0,
       "favorite": false,
@@ -885,7 +805,7 @@
           "text": "截止前核对排行榜名次"
         }
       ],
-      "updatedAt": 1796002338758
+      "updatedAt": 1797299739199
     },
     {
       "category": "points",
@@ -893,7 +813,7 @@
       "confirmed": false,
       "cost": "mixed",
       "deadlineAt": 1798464600000,
-      "deadlineLabel": "领取截止 2026-12-28 13:30 UTC，过期作废；奖励 2027-01-07 发放",
+      "deadlineLabel": "Season 1 领取 2026-12-28 13:30 UTC 关闭、2027-01-07 发放，未领作废；领取只在 Ondo Foundation points 页，谨防钓鱼；Season 2 已于 2026-12-01 开始计分",
       "description": "Season 1 积分奖励已于 2026-12-07 13:30 UTC 开领，须手动领取，截止 2026-12-28 13:30 UTC，奖励 2027-01-07 发放；12-01 起交易计 Season 2。注意官方称领取链接仅在 ondo.foundation 的 points campaigns 页发布（完整链接待确认），勿点第三方领取链接。",
       "doneCount": 0,
       "favorite": false,
@@ -954,7 +874,88 @@
           "text": "12 月初在 ondo.foundation 的官方门户手动领取 Season 1 奖励"
         }
       ],
-      "updatedAt": 1797038742232
+      "updatedAt": 1797299739199
+    },
+    {
+      "category": "quest",
+      "chain": null,
+      "confirmed": true,
+      "cost": "free",
+      "deadlineAt": 1798531200000,
+      "deadlineLabel": "2026-12-15 08:00 至 2026-12-29 08:00 UTC",
+      "description": "KuCoin 官方 Learn & Earn 活动：完成学习、测验和指定任务，分享 160,000 PHELIX 奖池，先到先得。仅 Learn & Earn 部分为零成本，同公告的交易活动不在本条范围内。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 63,
+      "name": "KuCoin Openhelix（PHELIX）Learn & Earn",
+      "officialUrl": "https://www.kucoin.com/announcement/en-openhelix-phelix-listing-campaign-560000-phelix-giveaway",
+      "potential": null,
+      "prepItems": [
+        "KuCoin 账号",
+        "KYC 证件（公告要求完成 KYC 才能参与）",
+        "无需入金（仅 Learn & Earn 部分）"
+      ],
+      "rewardNote": "分享 160,000 PHELIX 奖池，先到先得；单人份额公告未公布，待确认",
+      "riskItems": [
+        "先到先得，奖池可能提前发完，单人奖励金额未公布，可能很小",
+        "需 KYC，涉及身份信息提交",
+        "PHELIX 为新上市代币，价格波动风险自担",
+        "KuCoin 保留取消资格与最终解释权"
+      ],
+      "slug": "kucoin-openhelix-learn-earn",
+      "sourceName": "KuCoin 官方公告",
+      "sourceUrl": "https://www.kucoin.com/announcement/en-openhelix-phelix-listing-campaign-560000-phelix-giveaway",
+      "status": "active",
+      "steps": [
+        {
+          "body": "注册/登录 KuCoin 账号并完成 KYC。同身份多账号视为一人，子账号不可参与。",
+          "caution": "涉及身份信息提交，地区可用性以 KuCoin 条款为准。",
+          "id": 298,
+          "title": "注册并完成 KYC"
+        },
+        {
+          "body": "在活动期内进入 Learn & Earn 学习页。具体入口链接公告中标注 coming soon，待确认，以公告页更新为准。",
+          "caution": "只从 KuCoin 官方公告进入，谨防钓鱼链接。",
+          "id": 299,
+          "title": "进入 Learn & Earn 学习页"
+        },
+        {
+          "body": "完成学习内容、测验（quiz）和指定任务，指定任务明细待确认。",
+          "caution": "先到先得，奖池可能提前发完；不要为本活动去做同公告的交易活动。",
+          "id": 300,
+          "title": "完成学习与测验"
+        }
+      ],
+      "symbol": "PHELIX",
+      "taskCount": 4,
+      "tasks": [
+        {
+          "detail": null,
+          "done": false,
+          "id": 258,
+          "text": "完成 KuCoin KYC"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 259,
+          "text": "完成 Learn & Earn 学习内容"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 260,
+          "text": "完成 quiz 测验"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 261,
+          "text": "完成指定任务（明细待确认）"
+        }
+      ],
+      "updatedAt": 1797299739199
     },
     {
       "category": "claim",
@@ -1231,7 +1232,7 @@
       "confirmed": true,
       "cost": "free",
       "deadlineAt": 1799571600000,
-      "deadlineLabel": "Instant Claim（35%）已于 2026-12-11 09:00 UTC 开领，关闭日待官方确认；未做选择者最迟 2027-01-10 09:00 UTC 选 Vest，逾期分配作废",
+      "deadlineLabel": "Vest 选择截止 2027-01-10 09:00 UTC；Instant Claim 已于 2026-12-11 关闭，未选择者逾期分配作废，Vest 自 2027-01-11 起逐月领取",
       "description": "$PREDICT 已于 2026-12-11 TGE，Season 1 空投领取开放：可选 35% 立即解锁，或 100% 分 12 个月 vesting（选 vesting 者一个月内可改选即时解锁）。硬截止精确时分待官方确认，逾期未领作废。",
       "doneCount": 0,
       "favorite": true,
@@ -1307,7 +1308,7 @@
           "text": "截图保存选择结果"
         }
       ],
-      "updatedAt": 1797125171683
+      "updatedAt": 1797299739199
     },
     {
       "category": "testnet",
@@ -1315,7 +1316,7 @@
       "confirmed": false,
       "cost": "free",
       "deadlineAt": 1800230340000,
-      "deadlineLabel": "Battlegrounds Season 2：2026-12-08 16:00 UTC 至 2027-01-17 23:59 UTC",
+      "deadlineLabel": "Season 2 截止 2027-01-17 23:59 UTC；2026-12-12 起免费与 Battle Pass 统一计每日最佳 3 场",
       "description": "官方测试网已结束、活动已记录；当前可参与的是 Battlegrounds Season 2（2026-12-08 至 2027-01-17，分配 1.5% 供应），12-12 起每日计最佳 3 场。入口已由测试网页改为 Battlegrounds 页。",
       "doneCount": 0,
       "favorite": false,
@@ -1394,7 +1395,7 @@
           "text": "持有 SPARK 者留意快照公告（时间待确认）"
         }
       ],
-      "updatedAt": 1797038742232
+      "updatedAt": 1797299739199
     },
     {
       "category": "claim",
@@ -1483,7 +1484,7 @@
       "confirmed": true,
       "cost": "free",
       "deadlineAt": 1802707140000,
-      "deadlineLabel": "Round One 于 2026-12-15 结束（官方只给日期）；总截止 2027-02-15，Round Two 将重置测试网链",
+      "deadlineLabel": "Round 1 于 2026-12-15 结束评审；Round 2 为 2026-12-17 至 2027-01-17；总截止 2027-02-15，领取须完成 Level 1 AML 验证",
       "description": "测试网进行中。官方 Week 2 更新：Round One 于 2026-12-15 结束，之后 Round Two 重置测试网链并上线新任务；Knights 委托任务门槛已下调。总截止仍为 2027-02-15。",
       "doneCount": 0,
       "favorite": false,
@@ -1570,7 +1571,7 @@
           "text": "邀请好友（1 XCV/人，待确认）"
         }
       ],
-      "updatedAt": 1796866081601
+      "updatedAt": 1797299739199
     },
     {
       "category": "testnet",
@@ -1774,7 +1775,7 @@
       "confirmed": true,
       "cost": "free",
       "deadlineAt": null,
-      "deadlineLabel": "Season 3 Titan Points 进行中，结束日待官方确认；首个月度 Titan Points 截止 2027-01-01 00:00（时区待确认）",
+      "deadlineLabel": "Season 3 Titan Points 进行中，结束日待官方确认；STRN 已于 2026-12-09 上线；首个月度 Titan Points 截止口径待官方确认",
       "description": "STRN 已于 2026-12-09 TGE 并自动分发；Season 3 Titan Points 进行中，首个月度截止 2027-01-01 00:00（时区待官方确认）。12-10 官方放宽 vesting 规则，Season 1 YT 免月度积分要求。",
       "doneCount": 0,
       "favorite": false,
@@ -1856,7 +1857,7 @@
           "text": "确认登记状态显示成功"
         }
       ],
-      "updatedAt": 1797038742232
+      "updatedAt": 1797299739199
     },
     {
       "category": "claim",
@@ -1948,7 +1949,7 @@
       "confirmed": true,
       "cost": "mixed",
       "deadlineAt": null,
-      "deadlineLabel": null,
+      "deadlineLabel": "Genesis 积分结束日待官方确认；Points Team 组队窗口至 2027-01-01 00:00 UTC",
       "description": "用 USDT/USDC 交易真实美股、港股、韩股与 ETF 的平台 StableStock 于 2026-11-02 上线 Genesis 积分计划：交易或持有带 Points 徽章的股票/ETF 每日得积分，前一日积分于次日 02:00 UTC 前发放到账；上线前的历史交易与持有会追溯计积分，早期用户另有 OG Boost。官方明确：积分只是参与度量，未公布代币与兑换比例。",
       "doneCount": 0,
       "favorite": false,
@@ -2027,7 +2028,7 @@
           "text": "次日 02:00 UTC 后在 Points 页核对积分到账"
         }
       ],
-      "updatedAt": 1794319249583
+      "updatedAt": 1797299739199
     },
     {
       "category": "testnet",
@@ -2035,7 +2036,7 @@
       "confirmed": true,
       "cost": "free",
       "deadlineAt": null,
-      "deadlineLabel": null,
+      "deadlineLabel": "结束日待确认；2026-12-08 官方清除约 8.8 万个刷量账户共约 1.03 亿 XP，空投池/兑换率/快照日待公布",
       "description": "后量子 JavaScript 原生 Layer 1 的激励测试网，做链上活动赚 XP，官方明确 XP 就是空投的支付方式。测试网自 2026-09-17 上线，官方文档 2026-11-08 刚更新过规则。",
       "doneCount": 0,
       "favorite": false,
@@ -2138,7 +2139,7 @@
           "text": "X 社交任务"
         }
       ],
-      "updatedAt": 1794360539364
+      "updatedAt": 1797299739199
     },
     {
       "category": "testnet",
@@ -2330,7 +2331,7 @@
       "confirmed": true,
       "cost": "gas_only",
       "deadlineAt": null,
-      "deadlineLabel": "Season 2 结束日待官方确认；每周六 10:00 UTC 结算领取；TGE 早期分配领取至 2027-01-21",
+      "deadlineLabel": "Season 2 每周六 10:00 UTC 结算领取；TGE 早期分配领取至 2027-01-21 12:00 UTC；Coinbase 将于 2027-01-04 暂停 AXIS 交易，Hub 奖励不受影响",
       "description": "Season 2 进行中，直接赚 $AXIS、每周六 10:00 UTC 结算领取，结束日待确认。TGE 早期分配（Sonar/贡献者/Binance Wallet/Discord）解锁部分可在官方门户领取至 2027-01-21。Coinbase 将于 2027-01-04 暂停 AXIS 交易，官方称不影响 Hub 奖励与每周领取。",
       "doneCount": 0,
       "favorite": false,
@@ -2417,7 +2418,7 @@
           "text": "在 airdrop.axisrobotics.ai 查 Season 1 分配"
         }
       ],
-      "updatedAt": 1796866081601
+      "updatedAt": 1797299739199
     },
     {
       "category": "testnet",
@@ -2716,7 +2717,7 @@
       "confirmed": true,
       "cost": "free",
       "deadlineAt": null,
-      "deadlineLabel": "Pre-flight Season 1 积分进行中，结束日待官方确认",
+      "deadlineLabel": "Season 0 已快照、领取待开放（无日期）；Pre-flight Season 1 主网进行中，结束日待确认",
       "description": "$T0 已于 2026-12-07 上线，Pre-flight Season 1（6%）进行中。注意：Season 1 已转铭文/主网活动，mint 需付 ZRO，不再是零成本测试网玩法；原 testnet 入口已过时，新入口以官方 tzer0.fun 为准（完整链接待确认）。",
       "doneCount": 0,
       "favorite": false,
@@ -2814,7 +2815,7 @@
           "text": "（可选）发行自己的任务代币或质押测试 $T0"
         }
       ],
-      "updatedAt": 1797038742232
+      "updatedAt": 1797299739199
     },
     {
       "category": "testnet",
@@ -3653,7 +3654,7 @@
       "confirmed": false,
       "cost": "free",
       "deadlineAt": null,
-      "deadlineLabel": "2026-12-17 为项目方计划的 TGE/上线目标（确切时间待确认）；Season 1 测试网结束日/快照日待官方确认",
+      "deadlineLabel": "TGE 为 2026-12-17 首次 CEX 上线（官方 allocations 页）；空投池 80M ELN，TGE 解锁 12%；Season 1 结束/快照日待确认",
       "description": "激励测试网 Season 1 仍在进行，快照日与 PTS 兑换率未公布。官方 DEX 代币页现写 TGE/首次上所为 2026-12-17，空投池 80,000,000 ELN（8%），TGE 解锁 12%，其后 11 个月每月解锁；注意与 11 月官方 Medium 写的 2026-12-28 冲突，参与前请在官方页复核。",
       "doneCount": 0,
       "favorite": false,
@@ -3781,7 +3782,7 @@
           "text": "关注 Campaigns 栏副线任务"
         }
       ],
-      "updatedAt": 1797211522303
+      "updatedAt": 1797299739199
     },
     {
       "category": "points",
@@ -5878,12 +5879,92 @@
       "updatedAt": 1797125171683
     },
     {
+      "category": "testnet",
+      "chain": "Arbitrum Sepolia",
+      "confirmed": true,
+      "cost": "free",
+      "deadlineAt": 1797267600000,
+      "deadlineLabel": "Season 2 已于 2026-12-14 17:00 UTC 截止",
+      "description": "Cardinal（Derive 生态 Yield Perps）在 Arbitrum Sepolia 的测试网交易竞赛 Season 2：Round 2 于 2026-12-07 17:00 UTC 开启、12-14 17:00 UTC 结束，余额每轮重置、新加入者同起点。两轮总奖池 30,000 DRV（排行榜+单笔最盈利交易+bug 赏金），免费测试资金参与，零成本。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 55,
+      "name": "Cardinal Season 2 测试网交易竞赛",
+      "officialUrl": "https://cardinal.trading/?ref=blog.cardinal.trading",
+      "potential": null,
+      "prepItems": [
+        "一个自托管 EVM 钱包（如 Rabby/Rainbow），建议用专用测试钱包",
+        "钱包切到 Arbitrum Sepolia 测试网",
+        "一人一钱包，多号/操纵 margin 会被取消资格"
+      ],
+      "rewardNote": "两轮总奖池 30,000 DRV；每轮第 1 名 5,000 DRV，bug 池 4,500 DRV",
+      "riskItems": [
+        "竞赛制：只有排名靠前/单笔最盈利的少数钱包获奖，不保证有奖励",
+        "DRV 奖励的发放日期与方式待官方确认",
+        "一人一钱包，女巫/操纵行为取消资格"
+      ],
+      "slug": "cardinal-season-2",
+      "sourceName": "Cardinal 官方博客",
+      "sourceUrl": "https://blog.cardinal.trading/the-cardinal-competition-season-2/",
+      "status": "ended",
+      "steps": [
+        {
+          "body": "按官方博客指引访问 cardinal.trading，连接自托管钱包（如 Rabby 或 Rainbow）。",
+          "caution": "只从官方博客链接进入，勿点搜索广告/私信里的仿站；绝不输入助记词。",
+          "id": 266,
+          "title": "打开官方应用并连钱包"
+        },
+        {
+          "body": "在应用内领取 Arbitrum Sepolia 测试网资金（免费），确认网络为 Arbitrum Sepolia 后再操作。",
+          "caution": "测试币无真实价值，不要往测试网地址转入真实资产。",
+          "id": 267,
+          "title": "领取测试资金"
+        },
+        {
+          "body": "交易 BTC、NVDA、ANT、XAUT 等市场的 Long/Short/Range 仓位；排行榜按每轮结束时 margin 排名，另有 1x/2x/5x/10x 单笔最盈利交易奖（每档每轮 1,000 DRV）。Round 2 于 2026-12-14 17:00 UTC 结束，结束时未平仓位自动关闭。",
+          "caution": "只有少数钱包能获奖，奖励发放日期待确认；获奖者可能需身份验证（待确认）。",
+          "id": 268,
+          "title": "在 Round 2 内交易冲榜"
+        },
+        {
+          "body": "发现有效 bug 可在 Cardinal Discord 开 ticket，附钱包地址、复现步骤与交易哈希，截止 2026-12-15 17:00 UTC；修复确认前保持私密。",
+          "caution": "Derive/Arbitrum/钱包软件的 bug、垃圾与负载测试不在赏金范围内。",
+          "id": 269,
+          "title": "（可选）提交 bug 报告"
+        }
+      ],
+      "symbol": "DRV",
+      "taskCount": 3,
+      "tasks": [
+        {
+          "detail": null,
+          "done": false,
+          "id": 232,
+          "text": "连接钱包并领取 Arbitrum Sepolia 测试资金"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 233,
+          "text": "在 Round 2（至 12-14 17:00 UTC）交易冲排行榜/单笔盈利奖"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 234,
+          "text": "（可选）12-15 17:00 UTC 前提交有效 bug 报告"
+        }
+      ],
+      "updatedAt": 1797299739199
+    },
+    {
       "category": "points",
       "chain": null,
       "confirmed": false,
       "cost": "free",
       "deadlineAt": 1797516000000,
-      "deadlineLabel": "2026-12-17 14:00 UTC 交易与存款关闭；提现至 2027-01-03（恢复页至 2027-01-31）",
+      "deadlineLabel": "已宣布停运，无代币/空投公告；2026-12-17 14:00 UTC 交易与存款关闭，主 App 提现至 2027-01-03，之后 recovery 至 2027-01-31",
       "description": "Perpl 已宣布关停：交易与存款于 2026-12-17 14:00 UTC 结束，Season 2 不再上线；主应用开放提现与记录至 2027-01-03，恢复页与支持 Discord 至 2027-01-31 关闭。官方未宣布代币/空投，Season 1 积分去向待确认，请勿再刷分，有资金的尽快平仓提现，谨防假退款/假空投链接。",
       "doneCount": 0,
       "favorite": false,
@@ -5946,7 +6027,7 @@
           "text": "按官方任务说明完成参与步骤（待官方规则确认）"
         }
       ],
-      "updatedAt": 1797211522303
+      "updatedAt": 1797299739199
     },
     {
       "category": "testnet",
