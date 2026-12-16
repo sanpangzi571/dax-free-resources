@@ -1,6 +1,55 @@
 {
-  "lastRefreshedAt": "2026-12-15T01:55:39.199Z",
+  "lastRefreshedAt": "2026-12-16T01:56:07.159Z",
   "news": [
+    {
+      "createdAt": 1797386167159,
+      "id": 330,
+      "kind": "new",
+      "projectSlug": "kucoin-genlayer-learn-earn",
+      "text": "新收录：KuCoin GenLayer（GEN）Learn & Earn，详情页已附保姆级教程与任务清单。"
+    },
+    {
+      "createdAt": 1797386167159,
+      "id": 329,
+      "kind": "ended",
+      "projectSlug": "perpl",
+      "text": "Perpl 已关停：12-17 14:00 UTC 停交易/存款，提现至 2027-01-03；从未宣布空投，谨防假领取链接。"
+    },
+    {
+      "createdAt": 1797386167159,
+      "id": 328,
+      "kind": "update",
+      "projectSlug": "saturn",
+      "text": "Saturn 首个月度 Titan Points 截止口径确认：Month 1 于 2027-01-01 00:00 UTC 关闭。"
+    },
+    {
+      "createdAt": 1797386167159,
+      "id": 327,
+      "kind": "update",
+      "projectSlug": "causevest-testnet",
+      "text": "Causevest 测试网 Round 1 已于 12-15 结束，Round 2 将于 12-17 至 2027-01-17 运行，今天为间隔日。"
+    },
+    {
+      "createdAt": 1797386167159,
+      "id": 326,
+      "kind": "deadline",
+      "projectSlug": "elyon-chain",
+      "text": "Elyon ELN TGE 暂定明日 12-17（项目方口径，交易所公告未核到），空投领取尚未开放。"
+    },
+    {
+      "createdAt": 1797386167159,
+      "id": 325,
+      "kind": "deadline",
+      "projectSlug": "jumper-jump",
+      "text": "Jumper JUMP 选择窗将于 12-18 13:00 UTC 关闭（后天截止），不选默认 Red Pill，速去 checker.jumper.xyz 签名选择。"
+    },
+    {
+      "createdAt": 1797386167159,
+      "id": 324,
+      "kind": "new",
+      "projectSlug": "kucoin-genlayer-learn-earn",
+      "text": "新收录：KuCoin GenLayer（GEN）Learn & Earn，分享 152,000 GEN，活动期 12-17 08:00 至 12-31 08:00 UTC。"
+    },
     {
       "createdAt": 1797299739199,
       "id": 323,
@@ -371,55 +420,6 @@
       "kind": "deadline",
       "projectSlug": "predict-fun",
       "text": "Predict.fun 定档：12-11 09:00 UTC TGE 并开领，领取方式须 12-11 07:00 UTC 前选定，Binance 渠道表单今日 09:00 UTC 截止。"
-    },
-    {
-      "createdAt": 1796866081601,
-      "id": 270,
-      "kind": "update",
-      "projectSlug": "saturn",
-      "text": "Saturn STRN 已 TGE：Binance Alpha ≥240 分可领 200 STRN（耗 15 分、24 小时内确认）；Season 3 Titan Points 继续。"
-    },
-    {
-      "createdAt": 1796866081601,
-      "id": 269,
-      "kind": "deadline",
-      "projectSlug": "plx-genesis-drop",
-      "text": "PLX Drop 01 今日 2026-12-10 23:59 UTC 截止，获奖名单 12-13 公布、12-14 起发放。"
-    },
-    {
-      "createdAt": 1796866081601,
-      "id": 268,
-      "kind": "deadline",
-      "projectSlug": "zest-protocol",
-      "text": "Zest Protocol Season 1 领取今日 2026-12-10 12:00 UTC 关闭，未领回社区金库，有资格的抓紧领。"
-    },
-    {
-      "createdAt": 1796779636042,
-      "id": 267,
-      "kind": "new",
-      "projectSlug": "gama-first-firing",
-      "text": "新收录：GAMA First Firing（GIWA 测试网 Heat 积分），详情页已附保姆级教程与任务清单。"
-    },
-    {
-      "createdAt": 1796779636042,
-      "id": 266,
-      "kind": "alert",
-      "projectSlug": null,
-      "text": "Jumper 本周或开放 JUMP 领取检查（消息互相矛盾、未获官方确认），只认 jumper.xyz 等官方域名，谨防假领取页。"
-    },
-    {
-      "createdAt": 1796779636042,
-      "id": 265,
-      "kind": "deadline",
-      "projectSlug": "causevest-testnet",
-      "text": "Causevest 测试网第一轮 12-15 结束发奖审核，第二轮将重置，想保成绩的抓紧做任务。"
-    },
-    {
-      "createdAt": 1796779636042,
-      "id": 264,
-      "kind": "ended",
-      "projectSlug": "mitosis-mito",
-      "text": "Mitosis 测试网记录已过期：Genesis 空投已领取完毕，状态改为已结束。"
     }
   ],
   "projects": [
@@ -1029,6 +1029,73 @@
       "updatedAt": 1794878948274
     },
     {
+      "category": "quest",
+      "chain": null,
+      "confirmed": false,
+      "cost": "free",
+      "deadlineAt": 1798704000000,
+      "deadlineLabel": "2026-12-31 08:00 UTC（活动期 2026-12-17 08:00 UTC 起）",
+      "description": "GenLayer GEN 于 2026-12-15 在 KuCoin 上线，配套 Learn & Earn 分享 152,000 GEN；活动期 2026-12-17 08:00 至 2026-12-31 08:00 UTC，学习页上线时点与指定任务细节待官方页面确认。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 64,
+      "name": "KuCoin GenLayer（GEN）Learn & Earn",
+      "officialUrl": "https://www.kucoin.com/announcement/en-genlayer-gen-listing-campaign-1672000-gen-giveaway",
+      "potential": null,
+      "prepItems": [
+        "KuCoin 账户（做市商/机构账户不 eligible）",
+        "活动开始后查看学习页具体任务（待确认）"
+      ],
+      "rewardNote": null,
+      "riskItems": [
+        "先到先得，单人份额可能很小",
+        "GEN 新上线波动大，奖励价值不确定",
+        "地区限制以 KuCoin 规则为准"
+      ],
+      "slug": "kucoin-genlayer-learn-earn",
+      "sourceName": "KuCoin 官方公告",
+      "sourceUrl": "https://www.kucoin.com/announcement/en-genlayer-gen-listing-campaign-1672000-gen-giveaway",
+      "status": "active",
+      "steps": [
+        {
+          "body": "从官方公告链接进入，确认活动期为 2026-12-17 08:00 至 2026-12-31 08:00 UTC、奖池 152,000 GEN。",
+          "caution": "只认 KuCoin 官方公告链接，勿点私信/回复中的仿冒链接。",
+          "id": 301,
+          "title": "打开官方公告确认活动"
+        },
+        {
+          "body": "活动期内在 KuCoin 完成学习内容、答题及公告指定的任务；指定任务细节待学习页上线后确认。",
+          "caution": "学习页确切上线时点待确认，任务是否附带交易要求待确认，不要为刷奖励做不必要的交易。",
+          "id": 302,
+          "title": "完成学习与答题任务"
+        },
+        {
+          "body": "奖励先到先得分享，具体发放时间与单人份额以 KuCoin 公告/页面为准（待确认）。",
+          "caution": "先到先得，单人份额可能很小。",
+          "id": 303,
+          "title": "等待先到先得发放"
+        }
+      ],
+      "symbol": "GEN",
+      "taskCount": 2,
+      "tasks": [
+        {
+          "detail": "指定任务细节待学习页上线确认",
+          "done": false,
+          "id": 262,
+          "text": "完成 Learn & Earn 学习内容与答题"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 263,
+          "text": "在 2026-12-31 08:00 UTC 前完成全部任务"
+        }
+      ],
+      "updatedAt": 1797386167159
+    },
+    {
       "category": "points",
       "chain": "TON",
       "confirmed": false,
@@ -1232,7 +1299,7 @@
       "confirmed": true,
       "cost": "free",
       "deadlineAt": 1799571600000,
-      "deadlineLabel": "Vest 选择截止 2027-01-10 09:00 UTC；Instant Claim 已于 2026-12-11 关闭，未选择者逾期分配作废，Vest 自 2027-01-11 起逐月领取",
+      "deadlineLabel": "2027-01-10 09:00 UTC 为选择 Vest 的最后期限（逾期未选份额作废），非领取关闭日",
       "description": "$PREDICT 已于 2026-12-11 TGE，Season 1 空投领取开放：可选 35% 立即解锁，或 100% 分 12 个月 vesting（选 vesting 者一个月内可改选即时解锁）。硬截止精确时分待官方确认，逾期未领作废。",
       "doneCount": 0,
       "favorite": true,
@@ -1308,7 +1375,7 @@
           "text": "截图保存选择结果"
         }
       ],
-      "updatedAt": 1797299739199
+      "updatedAt": 1797386167159
     },
     {
       "category": "testnet",
@@ -1484,7 +1551,7 @@
       "confirmed": true,
       "cost": "free",
       "deadlineAt": 1802707140000,
-      "deadlineLabel": "Round 1 于 2026-12-15 结束评审；Round 2 为 2026-12-17 至 2027-01-17；总截止 2027-02-15，领取须完成 Level 1 AML 验证",
+      "deadlineLabel": "Round 1 已于 2026-12-15 结束，Round 2 于 2026-12-17 至 2027-01-17 运行；整体测试网至 2027-02-15",
       "description": "测试网进行中。官方 Week 2 更新：Round One 于 2026-12-15 结束，之后 Round Two 重置测试网链并上线新任务；Knights 委托任务门槛已下调。总截止仍为 2027-02-15。",
       "doneCount": 0,
       "favorite": false,
@@ -1571,7 +1638,7 @@
           "text": "邀请好友（1 XCV/人，待确认）"
         }
       ],
-      "updatedAt": 1797299739199
+      "updatedAt": 1797386167159
     },
     {
       "category": "testnet",
@@ -1775,7 +1842,7 @@
       "confirmed": true,
       "cost": "free",
       "deadlineAt": null,
-      "deadlineLabel": "Season 3 Titan Points 进行中，结束日待官方确认；STRN 已于 2026-12-09 上线；首个月度 Titan Points 截止口径待官方确认",
+      "deadlineLabel": "Season 3 Titan Points 进行中，结束日待官方确认；首个月度（Month 1）于 2027-01-01 00:00 UTC 关闭；STRN 已于 2026-12-09 上线",
       "description": "STRN 已于 2026-12-09 TGE 并自动分发；Season 3 Titan Points 进行中，首个月度截止 2027-01-01 00:00（时区待官方确认）。12-10 官方放宽 vesting 规则，Season 1 YT 免月度积分要求。",
       "doneCount": 0,
       "favorite": false,
@@ -1857,7 +1924,7 @@
           "text": "确认登记状态显示成功"
         }
       ],
-      "updatedAt": 1797299739199
+      "updatedAt": 1797386167159
     },
     {
       "category": "claim",
@@ -1956,7 +2023,7 @@
       "featured": false,
       "id": 13,
       "name": "StableStock Genesis 积分",
-      "officialUrl": "https://app.stablestock.finance/trade/market",
+      "officialUrl": "https://app.stablestock.finance/points",
       "potential": 3,
       "prepItems": [
         "StableStock 账号（注册与实名要求以 App 内当前提示为准，待确认）",
@@ -2028,7 +2095,7 @@
           "text": "次日 02:00 UTC 后在 Points 页核对积分到账"
         }
       ],
-      "updatedAt": 1797299739199
+      "updatedAt": 1797386167159
     },
     {
       "category": "testnet",
@@ -2717,7 +2784,7 @@
       "confirmed": true,
       "cost": "free",
       "deadlineAt": null,
-      "deadlineLabel": "Season 0 已快照、领取待开放（无日期）；Pre-flight Season 1 主网进行中，结束日待确认",
+      "deadlineLabel": "Season 0 已快照、领取待开放（无日期）；Pre-flight Season 1 已随主网于 2026-12-07 上线，结束日待确认",
       "description": "$T0 已于 2026-12-07 上线，Pre-flight Season 1（6%）进行中。注意：Season 1 已转铭文/主网活动，mint 需付 ZRO，不再是零成本测试网玩法；原 testnet 入口已过时，新入口以官方 tzer0.fun 为准（完整链接待确认）。",
       "doneCount": 0,
       "favorite": false,
@@ -2815,7 +2882,7 @@
           "text": "（可选）发行自己的任务代币或质押测试 $T0"
         }
       ],
-      "updatedAt": 1797299739199
+      "updatedAt": 1797386167159
     },
     {
       "category": "testnet",
@@ -3654,7 +3721,7 @@
       "confirmed": false,
       "cost": "free",
       "deadlineAt": null,
-      "deadlineLabel": "TGE 为 2026-12-17 首次 CEX 上线（官方 allocations 页）；空投池 80M ELN，TGE 解锁 12%；Season 1 结束/快照日待确认",
+      "deadlineLabel": "TGE 暂定 2026-12-17 首次 CEX 上线（项目方口径，交易所上币公告未核到）；空投领取未开放，空投池 80M ELN、TGE 解锁 12%",
       "description": "激励测试网 Season 1 仍在进行，快照日与 PTS 兑换率未公布。官方 DEX 代币页现写 TGE/首次上所为 2026-12-17，空投池 80,000,000 ELN（8%），TGE 解锁 12%，其后 11 个月每月解锁；注意与 11 月官方 Medium 写的 2026-12-28 冲突，参与前请在官方页复核。",
       "doneCount": 0,
       "favorite": false,
@@ -3782,7 +3849,7 @@
           "text": "关注 Campaigns 栏副线任务"
         }
       ],
-      "updatedAt": 1797299739199
+      "updatedAt": 1797386167159
     },
     {
       "category": "points",
@@ -5964,7 +6031,7 @@
       "confirmed": false,
       "cost": "free",
       "deadlineAt": 1797516000000,
-      "deadlineLabel": "已宣布停运，无代币/空投公告；2026-12-17 14:00 UTC 交易与存款关闭，主 App 提现至 2027-01-03，之后 recovery 至 2027-01-31",
+      "deadlineLabel": "已关停：2026-12-17 14:00 UTC 停止交易/存款（非领取截止），提现开放至 2027-01-03；未宣布代币/空投",
       "description": "Perpl 已宣布关停：交易与存款于 2026-12-17 14:00 UTC 结束，Season 2 不再上线；主应用开放提现与记录至 2027-01-03，恢复页与支持 Discord 至 2027-01-31 关闭。官方未宣布代币/空投，Season 1 积分去向待确认，请勿再刷分，有资金的尽快平仓提现，谨防假退款/假空投链接。",
       "doneCount": 0,
       "favorite": false,
@@ -6027,7 +6094,7 @@
           "text": "按官方任务说明完成参与步骤（待官方规则确认）"
         }
       ],
-      "updatedAt": 1797299739199
+      "updatedAt": 1797386167159
     },
     {
       "category": "testnet",
