@@ -1,6 +1,62 @@
 {
-  "lastRefreshedAt": "2026-12-17T02:06:07.028Z",
+  "lastRefreshedAt": "2026-12-18T01:28:37.061Z",
   "news": [
+    {
+      "createdAt": 1797557317061,
+      "id": 356,
+      "kind": "new",
+      "projectSlug": "gate-web3-christmas-welcome",
+      "text": "新收录：Gate Web3 圣诞迎新礼（Perp DEX 首单奖励），详情页已附保姆级教程与任务清单。"
+    },
+    {
+      "createdAt": 1797557317061,
+      "id": 355,
+      "kind": "new",
+      "projectSlug": "gate-web3-christmas-welcome",
+      "text": "新收录 Gate Web3 圣诞迎新礼：Perp DEX 首单≥500 USDT 得 5 USDT 体验金（名额有限），12-24 08:00 UTC 截止，非零成本、慎防合约亏损。"
+    },
+    {
+      "createdAt": 1797557317061,
+      "id": 354,
+      "kind": "update",
+      "projectSlug": "incentiv",
+      "text": "Incentiv 纠正口径：11-30 是 Epoch 0 参与截止非领取截止，Claim Center 已开放，3 个月 cliff 后线性释放。"
+    },
+    {
+      "createdAt": 1797557317061,
+      "id": 353,
+      "kind": "alert",
+      "projectSlug": "orbinum-testnet",
+      "text": "Orbinum 后量子升级窗口已到（第三方称 12-18 00:00 UTC，官方日期待核）：未提前 unshield 的 shielded ORB 不迁移。"
+    },
+    {
+      "createdAt": 1797557317061,
+      "id": 352,
+      "kind": "deadline",
+      "projectSlug": "teneo-beacon",
+      "text": "Teneo Kraken 公售今日 22:00（北京时间）截止（付费，与社区空投分开）；Beacon/Epoch 仍进行中。"
+    },
+    {
+      "createdAt": 1797557317061,
+      "id": 351,
+      "kind": "deadline",
+      "projectSlug": "jumper-jump",
+      "text": "Jumper 今日 21:00（北京时间）Blue/Red Pill 选择截止，未选默认 Red；领取在 TGE 当天，日期未公布。"
+    },
+    {
+      "createdAt": 1797557317061,
+      "id": 350,
+      "kind": "alert",
+      "projectSlug": "cashmere-csm-airdrop",
+      "text": "Cashmere CSM Checker 已开放：保留分配须在 12-19 10:00 UTC 前付不可退 fee（付款前核对官方 Mountain 页），报道称 12-21 TGE、claim 至 2027-01-20。"
+    },
+    {
+      "createdAt": 1797557317061,
+      "id": 349,
+      "kind": "ended",
+      "projectSlug": "perpl",
+      "text": "Perpl 已停运：12-17 14:00 UTC 交易关闭，App 内提现至 2027-01-03、recovery 页至 01-31，未宣布空投，有余额尽快提现。"
+    },
     {
       "createdAt": 1797473167028,
       "id": 348,
@@ -364,235 +420,16 @@
       "kind": "new",
       "projectSlug": "binance-alpha-ariaai-round-2",
       "text": "新收录：Binance Alpha AriaAI（ARIA）第二轮空投，详情页已附保姆级教程与任务清单。"
-    },
-    {
-      "createdAt": 1797038742232,
-      "id": 296,
-      "kind": "new",
-      "projectSlug": "binance-alpha-ariaai-round-2",
-      "text": "新收录：Binance Alpha AriaAI 第二轮空投，245 分门槛领 172 ARIA，24 小时确认窗口（约至 12-12 11:00 UTC）。"
-    },
-    {
-      "createdAt": 1797038742232,
-      "id": 295,
-      "kind": "update",
-      "projectSlug": "midnight-night-glacier",
-      "text": "Midnight NIGHT 解冻期已结束，现处 90 天宽限期，确切关闭日待官方确认，请尽早领取。"
-    },
-    {
-      "createdAt": 1797038742232,
-      "id": 294,
-      "kind": "update",
-      "projectSlug": "tzero",
-      "text": "Tzero Season 1 已转主网铭文活动，mint 需付 ZRO，不再是零成本玩法。"
-    },
-    {
-      "createdAt": 1797038742232,
-      "id": 293,
-      "kind": "alert",
-      "projectSlug": "axis-robotics",
-      "text": "Coinbase 宣布 2027-01-04 约 14:00 ET 暂停 AXIS 交易；不影响 Hub 每周六结算领取，持仓注意流动性。"
-    },
-    {
-      "createdAt": 1797038742232,
-      "id": 292,
-      "kind": "update",
-      "projectSlug": "vibe-vibe",
-      "text": "vibe/vibe 测试网已结束，转为 Battlegrounds Season 2（至 2027-01-17），入口已更换。"
-    },
-    {
-      "createdAt": 1797038742232,
-      "id": 291,
-      "kind": "ended",
-      "projectSlug": "incentiv",
-      "text": "Incentiv Epoch 0 已结束，分配仅可查看：3 个月 cliff + 12 个月线性 vesting，当前不可提领。"
-    },
-    {
-      "createdAt": 1797038742232,
-      "id": 290,
-      "kind": "ended",
-      "projectSlug": "vearl-testnet",
-      "text": "Vearl Testnet 1 官网确认已于 2026-11-20 结束，Testnet 2 开发中、日期待公布。"
-    },
-    {
-      "createdAt": 1797038742232,
-      "id": 289,
-      "kind": "update",
-      "projectSlug": "predict-fun",
-      "text": "Predict.fun 已 TGE，Season 1 空投领取开放：35% 即时解锁或 100% 分 12 个月 vesting，硬截止待官方确认，逾期作废。"
     }
   ],
   "projects": [
-    {
-      "category": "points",
-      "chain": "Incentiv",
-      "confirmed": false,
-      "cost": "gas_only",
-      "deadlineAt": 1796032800000,
-      "deadlineLabel": "Claim Center 已于 2026-12-03 10:00 UTC 开放，可查 Epoch 0 分配；3 个月 cliff + 12 个月线性 vesting，不能立即全额提取；下一 epoch 待公布",
-      "description": "Epoch 0 已结束，分配自 2026-12-03 起可在 Portal Claim Center 查看，但释放为结束起 3 个月 cliff + 12 个月线性 vesting，当前不可提领，不再标为可领取。",
-      "doneCount": 0,
-      "favorite": false,
-      "featured": false,
-      "id": 16,
-      "name": "Incentiv",
-      "officialUrl": "https://portal.incentiv.io/",
-      "potential": 2,
-      "prepItems": [
-        "可支付少量主网 gas 的钱包（金额待确认）",
-        "Incentiv Portal 账号"
-      ],
-      "rewardNote": "官方文档只确认赛季末最终 XP（含 Tier 倍率）用于计算奖励份额（Diamond 前 1% 为 2.0×、Gold 前 5% 为 1.5×、Silver 前 20% 为 1.3×、Bronze 1.0×）；8500 万 CENT 总池、1000 XP 门槛、3 个月 cliff+12 个月线性解锁均为第三方转述，未在官方文档页直接读到原文。",
-      "riskItems": [
-        "截止日、1000 XP 门槛、8500 万 CENT、3 个月 cliff+12 个月线性解锁均为第三方转述官方公告，本次未在官方文档页直接读到原文",
-        "是主网真 gas 成本，不是纯测试网零成本；刷量可能 gas 花费大于奖励",
-        "CENT 已上线交易、价格波动大，奖励份额未定",
-        "领取流程未公布，警惕假冒领取站"
-      ],
-      "slug": "incentiv",
-      "sourceName": "Incentiv 官方文档《Season Rewards Guide》（2026-11-05 更新）",
-      "sourceUrl": "https://incentiv.io/docs/GetStarted/Rewards/xp-tiers.html",
-      "status": "claimable",
-      "steps": [
-        {
-          "body": "打开 https://portal.incentiv.io/，按页面指引创建/连接智能钱包。",
-          "caution": "只认 incentiv.io / portal.incentiv.io 域名，勿点社群转发的所谓领取链接；不要提供助记词。",
-          "id": 66,
-          "title": "进官方 Portal 注册"
-        },
-        {
-          "body": "按官方 Season Rewards Guide，XP 来自链上操作、徽章、Mystery Box、推荐；官方建议每日 20+ 笔交易可冲击更高 XP 档位。",
-          "caution": "具体每类操作给多少 XP、哪些操作计分，官方该页未列明细，待确认，不要按第三方清单照抄数字。",
-          "id": 67,
-          "title": "做链上操作攒 XP"
-        },
-        {
-          "body": "排行榜是动态的，赛季末按排名定倍率（Diamond 2.0× / Gold 1.5× / Silver 1.3×）。",
-          "caution": "最后几天不活跃会被别人反超，倍率会掉。",
-          "id": 68,
-          "title": "保住 Tier 排名"
-        },
-        {
-          "body": "推荐可加 XP；每攒够一定操作可开 Mystery Box。",
-          "caution": "用 XP 买盒子是否划算官方未给结论，待确认，不要为开盒子多花 gas。",
-          "id": 69,
-          "title": "（可选）推荐与 Mystery Box"
-        },
-        {
-          "body": "奖励分配与领取流程官方尚未公布，等待官方公告。",
-          "caution": "在官方公布领取页之前，任何提前出现的“CENT 领取”链接均为可疑链接。",
-          "id": 70,
-          "title": "等 Epoch 0 结束后的官方领取通知"
-        }
-      ],
-      "symbol": null,
-      "taskCount": 4,
-      "tasks": [
-        {
-          "detail": "portal.incentiv.io，按官方指引完成",
-          "done": false,
-          "id": 59,
-          "text": "Portal 注册并建钱包"
-        },
-        {
-          "detail": "官方建议 20+ 笔/天冲击高档位；具体计分规则待确认",
-          "done": false,
-          "id": 60,
-          "text": "每日链上操作攒 XP"
-        },
-        {
-          "detail": "目标至少 Silver 前 20%，争取 1.3×",
-          "done": false,
-          "id": 61,
-          "text": "维持排行榜 Tier"
-        },
-        {
-          "detail": "推荐奖励计入总 XP，具体比例待确认",
-          "done": false,
-          "id": 62,
-          "text": "推荐新用户"
-        }
-      ],
-      "updatedAt": 1797473167028
-    },
-    {
-      "category": "points",
-      "chain": null,
-      "confirmed": false,
-      "cost": "free",
-      "deadlineAt": 1797516000000,
-      "deadlineLabel": "2026-12-17 14:00 UTC 交易与存款结束（今日关停中）；主 app 提现至 2027-01-03、recovery 页至 2027-01-31；无代币/空投领取，claim 链接谨防诈骗",
-      "description": "Perpl 已宣布关停：交易与存款于 2026-12-17 14:00 UTC 结束，Season 2 不再上线；主应用开放提现与记录至 2027-01-03，恢复页与支持 Discord 至 2027-01-31 关闭。官方未宣布代币/空投，Season 1 积分去向待确认，请勿再刷分，有资金的尽快平仓提现，谨防假退款/假空投链接。",
-      "doneCount": 0,
-      "favorite": false,
-      "featured": true,
-      "id": 3,
-      "name": "Perpl",
-      "officialUrl": "https://app.perpl.xyz",
-      "potential": 3,
-      "prepItems": [
-        "撸空投专用小号钱包，大额资产不要放在同一个钱包里"
-      ],
-      "rewardNote": "无官方代币/空投；积分是否兑现待官方确认，按无价值处理",
-      "riskItems": [
-        "细节待核实：不要根据二手攻略充值或授权，先看官方规则",
-        "日期口径来自链研站收录，实际截止时点以官方公告为准"
-      ],
-      "slug": "perpl",
-      "sourceName": "链研站 · 零撸空投雷达收录",
-      "sourceUrl": "https://lianyanzhan.com/",
-      "status": "active",
-      "steps": [
-        {
-          "body": "本项目本站目前只核到了截止日期（2026-11-19，来自链研站收录），活动轮次、玩法和官方入口都还在核实中。第一步不是做任务，而是去项目官方 X / 官网确认：活动是否还在、截止到几点、任务是什么。",
-          "caution": "网上流传的「Perpl 攻略」如果要求你先充值或给陌生合约无限授权，不要照做。",
-          "id": 11,
-          "title": "先核实，再动手"
-        },
-        {
-          "body": "新建或使用已有的空投专用小号钱包参与，助记词离线抄写保存。这个钱包不放主力资产。",
-          "caution": null,
-          "id": 12,
-          "title": "准备专用钱包"
-        },
-        {
-          "body": "以官方页面当时的任务说明为准逐项完成（具体任务待确认）。每完成一项回本站详情页勾掉对应清单，保持进度可见。",
-          "caution": null,
-          "id": 13,
-          "title": "按官方说明完成任务"
-        },
-        {
-          "body": "11-19 是日期口径，实际关闭时点待确认。建议 11-18 晚就复查一遍完成状态，别卡在最后几小时。",
-          "caution": null,
-          "id": 14,
-          "title": "截止前复查"
-        }
-      ],
-      "symbol": null,
-      "taskCount": 2,
-      "tasks": [
-        {
-          "detail": "规则未核实前不做任何充值/授权",
-          "done": false,
-          "id": 10,
-          "text": "回官方渠道核对活动状态与截止时间"
-        },
-        {
-          "detail": null,
-          "done": false,
-          "id": 11,
-          "text": "按官方任务说明完成参与步骤（待官方规则确认）"
-        }
-      ],
-      "updatedAt": 1797473167028
-    },
     {
       "category": "claim",
       "chain": null,
       "confirmed": true,
       "cost": "free",
       "deadlineAt": 1797598800000,
-      "deadlineLabel": "2026-12-18 13:00 UTC 为 Blue/Red Pill 选择截止（非领币），未选默认 Red Pill；代币须 TGE 当日另行领取，TGE 日期待公布",
+      "deadlineLabel": "2026-12-18 13:00 UTC 为 Blue/Red Pill 分配方式选择截止（北京时间 21:00），未选默认 Red Pill；代币领取在 TGE 当天另行开放，TGE 日期待官方公布",
       "description": "JUMP 老用户分配选择进行中：2026-12-01 快照时 Loyalty Pass 17 级及以上共 7,748 个钱包分享 50,000,000 JUMP（总量 5%）。须在 2026-12-18 13:00 UTC 前在官方 checker 选择 Blue Pill（TGE 部分解锁、余下 4 个月解锁）或 Red Pill（TGE 全解锁），未选择默认 Red Pill；代币须在 TGE 当天另行通过新领取页领取，TGE 日期待官方确认。",
       "doneCount": 0,
       "favorite": false,
@@ -616,7 +453,7 @@
       "slug": "jumper-jump",
       "sourceName": "Jumper 官方 Learn 文章",
       "sourceUrl": "https://jumper.xyz/learn/jump-allocation-logic-and-eligibility",
-      "status": "claimable",
+      "status": "active",
       "steps": [
         {
           "body": "手动输入或从 Jumper 官网/官方 X 进入 checker.jumper.xyz，核对域名拼写无误后再连接钱包。",
@@ -671,7 +508,94 @@
           "text": "关注官方渠道等 TGE 领取页公布后再领币"
         }
       ],
-      "updatedAt": 1797473167028
+      "updatedAt": 1797557317061
+    },
+    {
+      "category": "claim",
+      "chain": "待确认",
+      "confirmed": false,
+      "cost": "free",
+      "deadlineAt": 1797674400000,
+      "deadlineLabel": "Checker 已于 2026-12-17 10:00 UTC 开放；保留分配的 proof-of-commitment fee 须在 2026-12-19 10:00 UTC 前支付（不可退，报道口径 0.002 美元/CSM，ETH/USD G 支付，付款前以官方 Mountain 页为准）；报道称 TGE/交易 2026-12-21 10:00 UTC、claim 12-21 14:00 UTC 至 2027-01-20 14:00 UTC",
+      "description": "Cashmere 官方文档（2026-12-16 更新）确认 CSM 空投共 33,300,000 CSM（占上限 5%），多阶段发放，第一阶段 TGE 当天开启需自行领取。据二手来源资格查询器 2026-12-17 开放，官方文档未写查询器日期，待官方确认。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 66,
+      "name": "Cashmere CSM 空投",
+      "officialUrl": "https://docs.cashmere.exchange/mountain/tokenomics",
+      "potential": null,
+      "prepItems": [
+        "曾参与 Cashmere 测试网/主网/积分/NFT 的钱包地址清单",
+        "官方 X 关注"
+      ],
+      "rewardNote": "空投池 33,300,000 CSM 多阶段发放；个人份额按类别与持有量加权，以查询器结果为准、待确认。",
+      "riskItems": [
+        "查询器日期与入口仅二手来源、官方未确认",
+        "TGE 日期未定，领取窗口待确认",
+        "没参与过早期活动的钱包大概率无资格",
+        "假查询器/钓鱼领取站风险高",
+        "CSM 尚未交易，价格与流动性未知"
+      ],
+      "slug": "cashmere-csm-airdrop",
+      "sourceName": "CashmereLabs 官方文档 Tokenomics（2026-12-16 更新）",
+      "sourceUrl": "https://docs.cashmere.exchange/mountain/tokenomics",
+      "status": "tge_soon",
+      "steps": [
+        {
+          "body": "整理用过 Cashmere 的所有钱包：官方列出的第一阶段对象包括 Barn Raising 参与者、Goat Street activators 与 holders、早期用户（测试网/主网/捐赠/积分/排行榜）、Ethereum 与 Optimism 早期 NFT 持有人。",
+          "caution": "已在二级市场上架出售的 NFT 会被排除资格。",
+          "id": 309,
+          "title": "整理钱包"
+        },
+        {
+          "body": "查询器链接待确认，只认 @CashmereLabs 官方 X 或官方应用内链接。",
+          "caution": "绝不要点私信/回复里的查询链接，假查询器是常见骗局；不要用搜索引擎里来路不明的 checker 站。",
+          "id": 310,
+          "title": "等官方入口"
+        },
+        {
+          "body": "入口公布后逐个钱包查资格。",
+          "caution": "若页面要求转账、授权大额额度或输入助记词，立即关闭，那是钓鱼。",
+          "id": 311,
+          "title": "查询资格"
+        },
+        {
+          "body": "第一阶段在 TGE 当天开启，需自行领取、不会自动打进钱包；入口、链、gas、截止日均待确认，以官方公告为准。",
+          "caution": "官方称 TGE 后首小时有启动税，领取后别在首小时盲目交易。",
+          "id": 312,
+          "title": "TGE 当天领取"
+        }
+      ],
+      "symbol": null,
+      "taskCount": 4,
+      "tasks": [
+        {
+          "detail": null,
+          "done": false,
+          "id": 268,
+          "text": "整理历史参与钱包清单"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 269,
+          "text": "关注 @CashmereLabs 等查询器官方链接"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 270,
+          "text": "逐钱包查资格"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 271,
+          "text": "TGE 当天按官方入口领取（待公告）"
+        }
+      ],
+      "updatedAt": 1797557317061
     },
     {
       "category": "testnet",
@@ -765,6 +689,87 @@
         }
       ],
       "updatedAt": 1796779636042
+    },
+    {
+      "category": "quest",
+      "chain": "待确认（官方公告只写 Gate Perp DEX，未注明具体链）",
+      "confirmed": true,
+      "cost": "mixed",
+      "deadlineAt": 1798099200000,
+      "deadlineLabel": "2026-12-24 08:00 UTC 截止（官方公告口径）",
+      "description": "Gate 官方 2026-12-17 开启的 Perp DEX 新用户首单活动：总奖池 5,000 USDT、单人最高 30 USDT 永续合约体验金，先到先得。非零成本、非代币空投，需真实资金完成首笔永续交易，务必评估爆仓/亏损风险。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 67,
+      "name": "Gate Web3 圣诞迎新礼（Perp DEX 首单奖励）",
+      "officialUrl": "https://WWW.GATE.IO/announcements/article/103369",
+      "potential": null,
+      "prepItems": [
+        "从未在 Gate Perp DEX 交易过永续合约的新钱包/账户（老用户不符合）",
+        "首单所需资金（保证金+手续费，具体待确认）",
+        "只从官方公告跳转活动页，核对域名后再连钱包"
+      ],
+      "rewardNote": "首单≥500 USDT 得 5 USDT（100 名额）；累计≥10,000 USDT 得 10 USDT（150 名额）；累计≥50,000 USDT 得 30 USDT（100 名额）；各档不叠加只发最高档，体验金形式，活动结束后 14 个工作日内发放；可提现规则待确认",
+      "riskItems": [
+        "永续合约有爆仓与亏损风险，为 5 USDT 体验金硬凑 500 USDT 交易量可能亏得更多",
+        "奖励是体验金不是现金，提现规则待确认",
+        "每档名额仅 100–150 个，12-17 已开启，低档名额可能已满",
+        "多账号、刷量、自成交会被取消资格"
+      ],
+      "slug": "gate-web3-christmas-welcome",
+      "sourceName": "Gate 官方公告（Gate Announcements）",
+      "sourceUrl": "https://WWW.GATE.IO/announcements/article/103369",
+      "status": "active",
+      "steps": [
+        {
+          "body": "准备一个从未在 Gate Perp DEX 交易过永续合约的钱包/账户，并准备首单资金与对应链 gas；链与具体金额待确认。",
+          "caution": "子账户、机构、做市、代理账户不符合资格。",
+          "id": 313,
+          "title": "准备新账户与资金"
+        },
+        {
+          "body": "打开 Gate 官方公告（sourceUrl），从公告进入活动页，连接钱包并先报名注册。活动页逐字链接待确认，勿用搜索/私信里的仿冒链接。",
+          "caution": "报名前产生的交易量不计入，必须先报名再交易。",
+          "id": 314,
+          "title": "从官方公告进入并先报名"
+        },
+        {
+          "body": "在 Gate Perp DEX 交易任意永续合约对，首单交易额≥500 USDT 达最低档；API 交易量不计。",
+          "caution": "永续有爆仓与亏损风险，切勿为凑量放大杠杆；为 5 USDT 体验金硬凑量可能亏得更多。",
+          "id": 315,
+          "title": "完成首笔永续交易"
+        },
+        {
+          "body": "达到档位后等待核验，名额按完成任务时间先到先得；活动结束后 14 个工作日内查体验金到账。",
+          "caution": "与同期其他 Gate Web3 活动奖励不叠加，只发最高一项；低档名额可能已满，参与前先确认剩余名额（待确认）。",
+          "id": 316,
+          "title": "等待核验发放"
+        }
+      ],
+      "symbol": null,
+      "taskCount": 3,
+      "tasks": [
+        {
+          "detail": "报名前交易量不计",
+          "done": false,
+          "id": 272,
+          "text": "连接钱包并在活动页报名"
+        },
+        {
+          "detail": "最低档 5 USDT 体验金，100 名额先到先得",
+          "done": false,
+          "id": 273,
+          "text": "完成首笔永续交易且交易额≥500 USDT"
+        },
+        {
+          "detail": "奖励不叠加、名额更少，性价比自行评估",
+          "done": false,
+          "id": 274,
+          "text": "（可选）累计交易量冲 10,000 / 50,000 USDT 档"
+        }
+      ],
+      "updatedAt": 1797557317061
     },
     {
       "category": "quest",
@@ -2370,6 +2375,98 @@
         }
       ],
       "updatedAt": 1797299739199
+    },
+    {
+      "category": "points",
+      "chain": "Incentiv",
+      "confirmed": false,
+      "cost": "gas_only",
+      "deadlineAt": null,
+      "deadlineLabel": "Epoch 0 已于 2026-11-30 10:00 UTC 结束（参与截止，非领取截止）；Claim Center 已开放查看分配，3 个月 cliff 后 12 个月线性释放，领取截止日待官方确认",
+      "description": "Epoch 0 已结束，分配自 2026-12-03 起可在 Portal Claim Center 查看，但释放为结束起 3 个月 cliff + 12 个月线性 vesting，当前不可提领，不再标为可领取。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 16,
+      "name": "Incentiv",
+      "officialUrl": "https://portal.incentiv.io/",
+      "potential": 2,
+      "prepItems": [
+        "可支付少量主网 gas 的钱包（金额待确认）",
+        "Incentiv Portal 账号"
+      ],
+      "rewardNote": "官方文档只确认赛季末最终 XP（含 Tier 倍率）用于计算奖励份额（Diamond 前 1% 为 2.0×、Gold 前 5% 为 1.5×、Silver 前 20% 为 1.3×、Bronze 1.0×）；8500 万 CENT 总池、1000 XP 门槛、3 个月 cliff+12 个月线性解锁均为第三方转述，未在官方文档页直接读到原文。",
+      "riskItems": [
+        "截止日、1000 XP 门槛、8500 万 CENT、3 个月 cliff+12 个月线性解锁均为第三方转述官方公告，本次未在官方文档页直接读到原文",
+        "是主网真 gas 成本，不是纯测试网零成本；刷量可能 gas 花费大于奖励",
+        "CENT 已上线交易、价格波动大，奖励份额未定",
+        "领取流程未公布，警惕假冒领取站"
+      ],
+      "slug": "incentiv",
+      "sourceName": "Incentiv 官方文档《Season Rewards Guide》（2026-11-05 更新）",
+      "sourceUrl": "https://incentiv.io/docs/GetStarted/Rewards/xp-tiers.html",
+      "status": "claimable",
+      "steps": [
+        {
+          "body": "打开 https://portal.incentiv.io/，按页面指引创建/连接智能钱包。",
+          "caution": "只认 incentiv.io / portal.incentiv.io 域名，勿点社群转发的所谓领取链接；不要提供助记词。",
+          "id": 66,
+          "title": "进官方 Portal 注册"
+        },
+        {
+          "body": "按官方 Season Rewards Guide，XP 来自链上操作、徽章、Mystery Box、推荐；官方建议每日 20+ 笔交易可冲击更高 XP 档位。",
+          "caution": "具体每类操作给多少 XP、哪些操作计分，官方该页未列明细，待确认，不要按第三方清单照抄数字。",
+          "id": 67,
+          "title": "做链上操作攒 XP"
+        },
+        {
+          "body": "排行榜是动态的，赛季末按排名定倍率（Diamond 2.0× / Gold 1.5× / Silver 1.3×）。",
+          "caution": "最后几天不活跃会被别人反超，倍率会掉。",
+          "id": 68,
+          "title": "保住 Tier 排名"
+        },
+        {
+          "body": "推荐可加 XP；每攒够一定操作可开 Mystery Box。",
+          "caution": "用 XP 买盒子是否划算官方未给结论，待确认，不要为开盒子多花 gas。",
+          "id": 69,
+          "title": "（可选）推荐与 Mystery Box"
+        },
+        {
+          "body": "奖励分配与领取流程官方尚未公布，等待官方公告。",
+          "caution": "在官方公布领取页之前，任何提前出现的“CENT 领取”链接均为可疑链接。",
+          "id": 70,
+          "title": "等 Epoch 0 结束后的官方领取通知"
+        }
+      ],
+      "symbol": null,
+      "taskCount": 4,
+      "tasks": [
+        {
+          "detail": "portal.incentiv.io，按官方指引完成",
+          "done": false,
+          "id": 59,
+          "text": "Portal 注册并建钱包"
+        },
+        {
+          "detail": "官方建议 20+ 笔/天冲击高档位；具体计分规则待确认",
+          "done": false,
+          "id": 60,
+          "text": "每日链上操作攒 XP"
+        },
+        {
+          "detail": "目标至少 Silver 前 20%，争取 1.3×",
+          "done": false,
+          "id": 61,
+          "text": "维持排行榜 Tier"
+        },
+        {
+          "detail": "推荐奖励计入总 XP，具体比例待确认",
+          "done": false,
+          "id": 62,
+          "text": "推荐新用户"
+        }
+      ],
+      "updatedAt": 1797557317061
     },
     {
       "category": "testnet",
@@ -4312,7 +4409,7 @@
       "confirmed": false,
       "cost": "free",
       "deadlineAt": null,
-      "deadlineLabel": "Season 1 进行中，结束日/TGE 待确认；后量子升级须提前 unshield 全部测试 ORB 并退出私有质押，升级确切日期以官方渠道为准（第三方称 12-18，未获官方证实）",
+      "deadlineLabel": "Season 1 进行中，结束日/TGE 待确认；spec27 后量子升级窗口已到（第三方称 2026-12-18 00:00 UTC，官方确切日期待核），未提前 unshield 的 shielded ORB 不迁移、旧 private staking shares 退役；新池重开后地址为 orbpq1…",
       "description": "测试网 Season 1 进行中（20,000,000 ORB 池、主网前 14 天快照结束计分）。2026-12-07 官方宣布因 BN254 警告做后量子迁移（STARK/ML-KEM），路线图待公布，主网/TGE 日期仍未定。",
       "doneCount": 0,
       "favorite": false,
@@ -4396,7 +4493,7 @@
           "text": "可选：参与 Trusted Setup Ceremony 等生态贡献"
         }
       ],
-      "updatedAt": 1797473167028
+      "updatedAt": 1797557317061
     },
     {
       "category": "quest",
@@ -4823,7 +4920,7 @@
       "confirmed": false,
       "cost": "free",
       "deadlineAt": null,
-      "deadlineLabel": "未公布结束日（官方称 temporary test network，可重置）",
+      "deadlineLabel": "2026-12-16 已上线并向所有人开放；未公布结束日（官方称 temporary test network，可重置）；faucet 每地址每 24 小时 100 SEI，官方未公布空投",
       "description": "Sei 官方 2026-12-16 上线 Giga 公开测试网 giga-testnet-1，任何人可连钱包参与。官方未承诺空投，属零成本测试网交互、留痕待后续。",
       "doneCount": 0,
       "favorite": false,
@@ -4907,94 +5004,7 @@
           "text": "次日再领一次水（可选）"
         }
       ],
-      "updatedAt": 1797473167028
-    },
-    {
-      "category": "claim",
-      "chain": "待确认",
-      "confirmed": false,
-      "cost": "free",
-      "deadlineAt": null,
-      "deadlineLabel": "查询器开放日待官方确认；第一阶段领取在 TGE 当天开启，TGE 与领取截止日待确认",
-      "description": "Cashmere 官方文档（2026-12-16 更新）确认 CSM 空投共 33,300,000 CSM（占上限 5%），多阶段发放，第一阶段 TGE 当天开启需自行领取。据二手来源资格查询器 2026-12-17 开放，官方文档未写查询器日期，待官方确认。",
-      "doneCount": 0,
-      "favorite": false,
-      "featured": false,
-      "id": 66,
-      "name": "Cashmere CSM 空投",
-      "officialUrl": "https://docs.cashmere.exchange/mountain/tokenomics",
-      "potential": null,
-      "prepItems": [
-        "曾参与 Cashmere 测试网/主网/积分/NFT 的钱包地址清单",
-        "官方 X 关注"
-      ],
-      "rewardNote": "空投池 33,300,000 CSM 多阶段发放；个人份额按类别与持有量加权，以查询器结果为准、待确认。",
-      "riskItems": [
-        "查询器日期与入口仅二手来源、官方未确认",
-        "TGE 日期未定，领取窗口待确认",
-        "没参与过早期活动的钱包大概率无资格",
-        "假查询器/钓鱼领取站风险高",
-        "CSM 尚未交易，价格与流动性未知"
-      ],
-      "slug": "cashmere-csm-airdrop",
-      "sourceName": "CashmereLabs 官方文档 Tokenomics（2026-12-16 更新）",
-      "sourceUrl": "https://docs.cashmere.exchange/mountain/tokenomics",
-      "status": "active",
-      "steps": [
-        {
-          "body": "整理用过 Cashmere 的所有钱包：官方列出的第一阶段对象包括 Barn Raising 参与者、Goat Street activators 与 holders、早期用户（测试网/主网/捐赠/积分/排行榜）、Ethereum 与 Optimism 早期 NFT 持有人。",
-          "caution": "已在二级市场上架出售的 NFT 会被排除资格。",
-          "id": 309,
-          "title": "整理钱包"
-        },
-        {
-          "body": "查询器链接待确认，只认 @CashmereLabs 官方 X 或官方应用内链接。",
-          "caution": "绝不要点私信/回复里的查询链接，假查询器是常见骗局；不要用搜索引擎里来路不明的 checker 站。",
-          "id": 310,
-          "title": "等官方入口"
-        },
-        {
-          "body": "入口公布后逐个钱包查资格。",
-          "caution": "若页面要求转账、授权大额额度或输入助记词，立即关闭，那是钓鱼。",
-          "id": 311,
-          "title": "查询资格"
-        },
-        {
-          "body": "第一阶段在 TGE 当天开启，需自行领取、不会自动打进钱包；入口、链、gas、截止日均待确认，以官方公告为准。",
-          "caution": "官方称 TGE 后首小时有启动税，领取后别在首小时盲目交易。",
-          "id": 312,
-          "title": "TGE 当天领取"
-        }
-      ],
-      "symbol": null,
-      "taskCount": 4,
-      "tasks": [
-        {
-          "detail": null,
-          "done": false,
-          "id": 268,
-          "text": "整理历史参与钱包清单"
-        },
-        {
-          "detail": null,
-          "done": false,
-          "id": 269,
-          "text": "关注 @CashmereLabs 等查询器官方链接"
-        },
-        {
-          "detail": null,
-          "done": false,
-          "id": 270,
-          "text": "逐钱包查资格"
-        },
-        {
-          "detail": null,
-          "done": false,
-          "id": 271,
-          "text": "TGE 当天按官方入口领取（待公告）"
-        }
-      ],
-      "updatedAt": 1797473167028
+      "updatedAt": 1797557317061
     },
     {
       "category": "quest",
@@ -5113,7 +5123,7 @@
       "confirmed": true,
       "cost": "mixed",
       "deadlineAt": 1795017600000,
-      "deadlineLabel": "Genesis 已结束；Epoch 0 启动推迟、新日期未定，积分须到 Epoch 1 才可领",
+      "deadlineLabel": "Genesis 已于 2026-11-18 16:00 UTC 结束；Epoch 0 启动已推迟、新日期待公布，Genesis Points 与预售空投领取推迟至 Epoch 1",
       "description": "Genesis 流动性积分已结束。官方文档现称 Epoch 0 启动推迟、新日期未定；Genesis 积分与预售空投要到 Epoch 1 才可领取，目前还不能领。",
       "doneCount": 0,
       "favorite": false,
@@ -5199,7 +5209,7 @@
           "text": "11-26 08:00（北京时间）结束后在 Epoch 1 领取兑换"
         }
       ],
-      "updatedAt": 1796866081601
+      "updatedAt": 1797557317061
     },
     {
       "category": "points",
@@ -6028,7 +6038,7 @@
       "confirmed": false,
       "cost": "free",
       "deadlineAt": 1796947140000,
-      "deadlineLabel": "Drop 01 已于 2026-12-10 结束；原计划 12-13 公布名单、12-14 发放，未核到官方名单/到账确认",
+      "deadlineLabel": "2026-12-10 23:59 UTC 已结束；原定获奖名单公布/发放日已过，未核实到官方名单或已发放，未见 Drop 02",
       "description": "PLX Network 手机云挖矿应用的首场积分排行榜活动 Drop 01：11 月 10 日–12 月 10 日，30 万 PLX 分给排行榜前 1500 名，须满 15 个活跃日和 3000 分；12 月 13 日公布获奖者，12 月 14 日起发放。",
       "doneCount": 0,
       "favorite": false,
@@ -6125,7 +6135,7 @@
           "text": "12 月 10 日前确认排行榜名次"
         }
       ],
-      "updatedAt": 1797473167028
+      "updatedAt": 1797557317061
     },
     {
       "category": "claim",
@@ -6201,7 +6211,7 @@
       "confirmed": true,
       "cost": "free",
       "deadlineAt": 1797267600000,
-      "deadlineLabel": "Season 2 已于 2026-12-14 结束，最终结果待公布，奖金预计约 7 天内发放；主网预计 2027 年初",
+      "deadlineLabel": "2026-12-14 17:00 UTC 已结束；等最终结果与发奖（转述称约 7 天内发放，非官方明示日期），未见 Season 3",
       "description": "Cardinal（Derive 生态 Yield Perps）在 Arbitrum Sepolia 的测试网交易竞赛 Season 2：Round 2 于 2026-12-07 17:00 UTC 开启、12-14 17:00 UTC 结束，余额每轮重置、新加入者同起点。两轮总奖池 30,000 DRV（排行榜+单笔最盈利交易+bug 赏金），免费测试资金参与，零成本。",
       "doneCount": 0,
       "favorite": false,
@@ -6273,7 +6283,78 @@
           "text": "（可选）12-15 17:00 UTC 前提交有效 bug 报告"
         }
       ],
-      "updatedAt": 1797473167028
+      "updatedAt": 1797557317061
+    },
+    {
+      "category": "points",
+      "chain": null,
+      "confirmed": false,
+      "cost": "free",
+      "deadlineAt": 1797516000000,
+      "deadlineLabel": "已停运：2026-12-17 14:00 UTC 交易与存款关闭；App 内提现至 2027-01-03，recovery 页至 2027-01-31；未宣布代币/空投",
+      "description": "Perpl 已宣布关停：交易与存款于 2026-12-17 14:00 UTC 结束，Season 2 不再上线；主应用开放提现与记录至 2027-01-03，恢复页与支持 Discord 至 2027-01-31 关闭。官方未宣布代币/空投，Season 1 积分去向待确认，请勿再刷分，有资金的尽快平仓提现，谨防假退款/假空投链接。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": true,
+      "id": 3,
+      "name": "Perpl",
+      "officialUrl": "https://app.perpl.xyz",
+      "potential": 3,
+      "prepItems": [
+        "撸空投专用小号钱包，大额资产不要放在同一个钱包里"
+      ],
+      "rewardNote": "无官方代币/空投；积分是否兑现待官方确认，按无价值处理",
+      "riskItems": [
+        "细节待核实：不要根据二手攻略充值或授权，先看官方规则",
+        "日期口径来自链研站收录，实际截止时点以官方公告为准"
+      ],
+      "slug": "perpl",
+      "sourceName": "链研站 · 零撸空投雷达收录",
+      "sourceUrl": "https://lianyanzhan.com/",
+      "status": "ended",
+      "steps": [
+        {
+          "body": "本项目本站目前只核到了截止日期（2026-11-19，来自链研站收录），活动轮次、玩法和官方入口都还在核实中。第一步不是做任务，而是去项目官方 X / 官网确认：活动是否还在、截止到几点、任务是什么。",
+          "caution": "网上流传的「Perpl 攻略」如果要求你先充值或给陌生合约无限授权，不要照做。",
+          "id": 11,
+          "title": "先核实，再动手"
+        },
+        {
+          "body": "新建或使用已有的空投专用小号钱包参与，助记词离线抄写保存。这个钱包不放主力资产。",
+          "caution": null,
+          "id": 12,
+          "title": "准备专用钱包"
+        },
+        {
+          "body": "以官方页面当时的任务说明为准逐项完成（具体任务待确认）。每完成一项回本站详情页勾掉对应清单，保持进度可见。",
+          "caution": null,
+          "id": 13,
+          "title": "按官方说明完成任务"
+        },
+        {
+          "body": "11-19 是日期口径，实际关闭时点待确认。建议 11-18 晚就复查一遍完成状态，别卡在最后几小时。",
+          "caution": null,
+          "id": 14,
+          "title": "截止前复查"
+        }
+      ],
+      "symbol": null,
+      "taskCount": 2,
+      "tasks": [
+        {
+          "detail": "规则未核实前不做任何充值/授权",
+          "done": false,
+          "id": 10,
+          "text": "回官方渠道核对活动状态与截止时间"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 11,
+          "text": "按官方任务说明完成参与步骤（待官方规则确认）"
+        }
+      ],
+      "updatedAt": 1797557317061
     },
     {
       "category": "testnet",
