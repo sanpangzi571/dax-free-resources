@@ -1,6 +1,90 @@
 {
-  "lastRefreshedAt": "2026-12-22T01:26:38.684Z",
+  "lastRefreshedAt": "2026-12-23T01:27:04.189Z",
   "news": [
+    {
+      "createdAt": 1797989224189,
+      "id": 412,
+      "kind": "new",
+      "projectSlug": "binance-alpha-unibase-round-3",
+      "text": "新收录：Binance Alpha Unibase（UB）第三轮空投，详情页已附保姆级教程与任务清单。"
+    },
+    {
+      "createdAt": 1797989224189,
+      "id": 411,
+      "kind": "new",
+      "projectSlug": "variational-var-genesis",
+      "text": "新收录：Variational（VAR）创世空投登记，详情页已附保姆级教程与任务清单。"
+    },
+    {
+      "createdAt": 1797989224189,
+      "id": 410,
+      "kind": "new",
+      "projectSlug": "gaea-airdrop",
+      "text": "新收录：GAEA 空投（SOUL Points），详情页已附保姆级教程与任务清单。"
+    },
+    {
+      "createdAt": 1797989224189,
+      "id": 409,
+      "kind": "deadline",
+      "projectSlug": "ondo-perps-points",
+      "text": "Ondo Perps Season 1 领取 12-28 13:30 UTC 关闭，奖励 2027-01-07 发放，未领作废。"
+    },
+    {
+      "createdAt": 1797989224189,
+      "id": 408,
+      "kind": "alert",
+      "projectSlug": "elyon-chain",
+      "text": "Elyon 原定 12-17 TGE 已过 6 天，仍未核到上币/领取公告，官方未宣布延期，谨慎。"
+    },
+    {
+      "createdAt": 1797989224189,
+      "id": 407,
+      "kind": "new",
+      "projectSlug": "binance-alpha-unibase-round-3",
+      "text": "Binance Alpha UB 第三轮已开领：382 UB/人，今日 10:00 UTC 前确认，门槛每 5 分钟降 5 分。"
+    },
+    {
+      "createdAt": 1797989224189,
+      "id": 406,
+      "kind": "new",
+      "projectSlug": "variational-var-genesis",
+      "text": "新收录 Variational VAR：32% 供应量按积分空投，Omni 内登记至 2027-02-27；中国大陆/台湾受限。"
+    },
+    {
+      "createdAt": 1797989224189,
+      "id": 405,
+      "kind": "new",
+      "projectSlug": "gaea-airdrop",
+      "text": "新收录 GAEA：快照领取截止 12-24 23:00 GMT+4，空投 12-25、TGE 12-28；高风险，只零成本查资格。"
+    },
+    {
+      "createdAt": 1797989224189,
+      "id": 404,
+      "kind": "deadline",
+      "projectSlug": "kaisar-season-0",
+      "text": "Kaisar 老 Provider 积分 10% vKAI 迁移奖励 12-24（UTC）截止，老用户别错过。"
+    },
+    {
+      "createdAt": 1797989224189,
+      "id": 403,
+      "kind": "deadline",
+      "projectSlug": "gama-first-firing",
+      "text": "GAMA First Firing 明日 12-24 04:56 UTC 结束，Heat 记得在截止前抽完。"
+    },
+    {
+      "createdAt": 1797989224189,
+      "id": 402,
+      "kind": "deadline",
+      "projectSlug": "42-space-points",
+      "text": "42.space 本周积分周期今日 16:00 UTC 关闭（每周三滚动，非最终快照）。"
+    },
+    {
+      "createdAt": 1797989224189,
+      "id": 401,
+      "kind": "ended",
+      "projectSlug": "datcore-dat-airdrop",
+      "text": "DATCORE 前 200 钱包报名已于 12-22 17:07 UTC 关闭，关注/转发保留到 2027 年 2–3 月发放。"
+    },
     {
       "createdAt": 1797902798684,
       "id": 400,
@@ -336,178 +420,69 @@
       "kind": "alert",
       "projectSlug": "orbinum-testnet",
       "text": "Orbinum 后量子升级窗口已到（第三方称 12-18 00:00 UTC，官方日期待核）：未提前 unshield 的 shielded ORB 不迁移。"
-    },
-    {
-      "createdAt": 1797557317061,
-      "id": 352,
-      "kind": "deadline",
-      "projectSlug": "teneo-beacon",
-      "text": "Teneo Kraken 公售今日 22:00（北京时间）截止（付费，与社区空投分开）；Beacon/Epoch 仍进行中。"
-    },
-    {
-      "createdAt": 1797557317061,
-      "id": 351,
-      "kind": "deadline",
-      "projectSlug": "jumper-jump",
-      "text": "Jumper 今日 21:00（北京时间）Blue/Red Pill 选择截止，未选默认 Red；领取在 TGE 当天，日期未公布。"
-    },
-    {
-      "createdAt": 1797557317061,
-      "id": 350,
-      "kind": "alert",
-      "projectSlug": "cashmere-csm-airdrop",
-      "text": "Cashmere CSM Checker 已开放：保留分配须在 12-19 10:00 UTC 前付不可退 fee（付款前核对官方 Mountain 页），报道称 12-21 TGE、claim 至 2027-01-20。"
-    },
-    {
-      "createdAt": 1797557317061,
-      "id": 349,
-      "kind": "ended",
-      "projectSlug": "perpl",
-      "text": "Perpl 已停运：12-17 14:00 UTC 交易关闭，App 内提现至 2027-01-03、recovery 页至 01-31，未宣布空投，有余额尽快提现。"
-    },
-    {
-      "createdAt": 1797473167028,
-      "id": 348,
-      "kind": "new",
-      "projectSlug": "cashmere-csm-airdrop",
-      "text": "新收录：Cashmere CSM 空投，详情页已附保姆级教程与任务清单。"
-    },
-    {
-      "createdAt": 1797473167028,
-      "id": 347,
-      "kind": "new",
-      "projectSlug": "sei-giga-testnet",
-      "text": "新收录：Sei Giga 测试网，详情页已附保姆级教程与任务清单。"
-    },
-    {
-      "createdAt": 1797473167028,
-      "id": 346,
-      "kind": "update",
-      "projectSlug": "kucoin-genlayer-learn-earn",
-      "text": "KuCoin GenLayer Learn & Earn 今日 08:00 UTC 开启，学习页待上线。"
-    },
-    {
-      "createdAt": 1797473167028,
-      "id": 345,
-      "kind": "alert",
-      "projectSlug": "multipli-testnet",
-      "text": "Multipli 测试网仍计分无官方支撑，销售已结束，等 TGE 分发勿盲刷。"
-    },
-    {
-      "createdAt": 1797473167028,
-      "id": 344,
-      "kind": "update",
-      "projectSlug": "vibe-vibe",
-      "text": "vibe/vibe Season 2 免费计分规则生效，Season 1 已开钱包提交。"
-    },
-    {
-      "createdAt": 1797473167028,
-      "id": 343,
-      "kind": "deadline",
-      "projectSlug": "ondo-perps-points",
-      "text": "Ondo Perps Season 1 领取至 12-28 13:30 UTC，未领作废。"
-    },
-    {
-      "createdAt": 1797473167028,
-      "id": 342,
-      "kind": "deadline",
-      "projectSlug": "extended-xten",
-      "text": "Extended XTEN 签署至 12-31，未签份额转生态基金，只在官方 App 内操作。"
-    },
-    {
-      "createdAt": 1797473167028,
-      "id": 341,
-      "kind": "deadline",
-      "projectSlug": "42-space-points",
-      "text": "42.space Week 6 今日结算，Week 7 至 12-24，Empower 转入不可逆。"
     }
   ],
   "projects": [
     {
-      "category": "quest",
-      "chain": "Base",
+      "category": "claim",
+      "chain": "Binance Alpha",
       "confirmed": true,
-      "cost": "free",
-      "deadlineAt": 1797959220000,
-      "deadlineLabel": "2026-12-22 17:07 UTC 截止（北京时间 12-23 01:07），满 200 个合格钱包提前关闭",
-      "description": "AssetDeploy 的 Base 链 AI Agent 代币 DATCORE：前 200 个合格钱包各得 500,000 DAT（总池至多 1 亿 DAT，占总量 10%）。只需 X 社交任务+提交公开 Base 地址，无需连接钱包、签名或付款。名额按提交顺序、提交不保证合格；发放分两批：1–100 名 2027-02-14、101–200 名 2027-03-01（日本时间）。",
+      "cost": "mixed",
+      "deadlineAt": 1798020000000,
+      "deadlineLabel": "领取确认窗口至 2026-12-23 10:00 UTC（开放后 24 小时），池子领完可能提前结束",
+      "description": "Binance Wallet 公告：Alpha 第三轮 Unibase（UB）空投 2026-12-22 10:00 UTC 开放领取，起始门槛 242 Alpha 积分、每人 382 UB、先到先得，池子未领完时门槛每 5 分钟降 5 分；领取消耗 15 Alpha 积分，须在 24 小时内在 Alpha 活动页确认，逾期作废。",
       "doneCount": 0,
       "favorite": false,
       "featured": false,
-      "id": 71,
-      "name": "DATCORE（DAT）前 200 钱包空投",
-      "officialUrl": "https://assetdeploy.xyz/airdrop/",
-      "potential": 2,
+      "id": 75,
+      "name": "Binance Alpha Unibase（UB）第三轮空投",
+      "officialUrl": null,
+      "potential": 3,
       "prepItems": [
-        "X 账号（能关注、转发、回复）",
-        "一个自己掌控的 Base 公开接收地址（只需地址，不要私钥/助记词）"
+        "已完成 KYC 的 Binance 账号与 Binance Wallet",
+        "查看自己 Alpha 积分余额是否达到当前门槛"
       ],
-      "rewardNote": "每合格钱包 500,000 DAT；DAT 实际价值待确认，不保证收益",
+      "rewardNote": "每人 382 UB，消耗 15 Alpha 积分；起始门槛 242 分、每 5 分钟降 5 分（池子有余时）",
       "riskItems": [
-        "只有前 200 个合格钱包有奖，提交不保证合格或获奖，名额可能已满",
-        "DAT 价值与流动性待确认，500,000 枚不等于有实际收益",
-        "发放要等到 2027-02-14 / 03-01，期间取关或删转发可能失格",
-        "只认官方页与 @DATCORE2026，仿冒表单常见"
+        "先到先得，池子可能已领完",
+        "Alpha 资产波动大、不保证上所",
+        "只在官方 App 内操作，站外链接多为钓鱼"
       ],
-      "slug": "datcore-dat-airdrop",
-      "sourceName": "AssetDeploy 官方空投页",
-      "sourceUrl": "https://assetdeploy.xyz/airdrop/",
-      "status": "active",
+      "slug": "binance-alpha-unibase-round-3",
+      "sourceName": "Odaily（引 Binance Wallet 官方公告）",
+      "sourceUrl": "https://m.odaily.com.cn/en/newsflash/549859",
+      "status": "claimable",
       "steps": [
         {
-          "body": "打开官方页 assetdeploy.xyz/airdrop，看报名是否仍开放。官方规则：报名至 2026-12-22 17:07 UTC，或满 200 个合格钱包提前关闭，哪个先到算哪个。",
-          "caution": "名额可能已满，页面关闭就别再找第三方表单，谨防仿冒。",
-          "id": 329,
-          "title": "先确认报名还开着"
+          "body": "只在官方 Binance App 的 Alpha Events/活动页找 Unibase 第三轮活动，核对当前积分门槛与剩余池子。",
+          "caution": "不要点 X 评论区/私信的领取链接，Alpha 领取只在 App 内。",
+          "id": 344,
+          "title": "在 Binance App 内打开 Alpha 活动页"
         },
         {
-          "body": "在 X 关注 @DATCORE2026，转发其官方空投公告；关注与转发须保持到 DAT 发放为止。",
-          "caution": "提前取关或删转发可能失去资格。",
-          "id": 330,
-          "title": "关注并转发官方公告"
-        },
-        {
-          "body": "在同一条官方公告下回复，并标记一位朋友；复制你这条回复的链接备用。",
-          "caution": "回复链接填错会导致审核不到，提交前自己点开核对。",
-          "id": 331,
-          "title": "回复公告并@一位朋友"
-        },
-        {
-          "body": "回官方页表单，填公开 Base 接收地址 + 你的回复链接后提交。一钱包一报名，按提交顺序排名。",
-          "caution": "全程无需连接钱包、签名或付款；任何要私钥/助记词/转账的都是诈骗。",
-          "id": 332,
-          "title": "提交表单"
+          "body": "达到门槛后点领取并确认（消耗 15 Alpha 积分），须在 2026-12-23 10:00 UTC 前完成确认。",
+          "caution": "先到先得，门槛下降不保证池子还有货；积分花掉不退。",
+          "id": 345,
+          "title": "确认领取"
         }
       ],
-      "symbol": "DAT",
-      "taskCount": 4,
+      "symbol": "UB",
+      "taskCount": 2,
       "tasks": [
         {
-          "detail": "官方要求",
+          "detail": "起始 242 分，每 5 分钟降 5 分",
           "done": false,
-          "id": 290,
-          "text": "关注 @DATCORE2026 并保持到发放"
+          "id": 302,
+          "text": "查 Alpha 积分与当前门槛"
         },
         {
-          "detail": null,
+          "detail": "消耗 15 积分，12-23 10:00 UTC 前确认",
           "done": false,
-          "id": 291,
-          "text": "转发官方公告并保持到发放"
-        },
-        {
-          "detail": null,
-          "done": false,
-          "id": 292,
-          "text": "回复公告并@一位朋友，保存回复链接"
-        },
-        {
-          "detail": "12-22 17:07 UTC 前，满 200 提前关",
-          "done": false,
-          "id": 293,
-          "text": "在官方表单提交 Base 地址+回复链接"
+          "id": 303,
+          "text": "在 App 内确认领取 382 UB"
         }
       ],
-      "updatedAt": 1797902798684
+      "updatedAt": 1797989224189
     },
     {
       "category": "points",
@@ -515,7 +490,7 @@
       "confirmed": false,
       "cost": "mixed",
       "deadlineAt": 1798041600000,
-      "deadlineLabel": "本轮周积分 2026-12-23 16:00 UTC 截止（12-17 起每周三 16:00 UTC 关账，非最终快照；代币/兑换率未公布）",
+      "deadlineLabel": "本周积分周期 2026-12-23 16:00 UTC 关闭（此后每周三 16:00 UTC 滚动，非最终快照，最终快照/代币仍未公布）；Token Race 假期特别版已回归",
       "description": "BNB Chain 事件市场 42 的周积分计划：按交易量与持有至结算计分。12-17 起周周期改为每周三 16:00 UTC 关闭，本轮至 12-23 16:00 UTC；官方未公布代币、TGE、最终快照或积分兑换率，空投仍属推测。交易需真实资金，非零成本。",
       "doneCount": 0,
       "favorite": false,
@@ -598,7 +573,7 @@
           "text": "每周查看积分与排行榜"
         }
       ],
-      "updatedAt": 1797902798684
+      "updatedAt": 1797989224189
     },
     {
       "category": "testnet",
@@ -773,6 +748,75 @@
         }
       ],
       "updatedAt": 1797816384275
+    },
+    {
+      "category": "claim",
+      "chain": "Base（待确认）",
+      "confirmed": false,
+      "cost": "mixed",
+      "deadlineAt": 1798138800000,
+      "deadlineLabel": "快照空投领取截止 2026-12-24 23:00 GMT+4（19:00 UTC）；代币空投 12-25 15:30 UTC 开始，TGE 12-28（GMT+4 19:30）",
+      "description": "GAEA 官方公布：快照空投资格查询已开放，领取截止延长至 2026-12-24 23:00（GMT+4）；官方代币空投 2026-12-25 19:30（GMT+4）开始，TGE 定于 2026-12-28 19:30（GMT+4）。个人分配、积分兑换率未公布；第三方核查提示分数与付费 Godhood ID 卡挂钩、无卡倍率可能为 0，高风险，只建议零成本查资格、不要为分数付费。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 73,
+      "name": "GAEA 空投（SOUL Points）",
+      "officialUrl": "https://airdrop.aigaea.net/",
+      "potential": 2,
+      "prepItems": [
+        "准备一个无大额资产的 EVM 钱包（只查资格用）",
+        "只认官方入口 airdrop.aigaea.net 与官方 X @GAEA_Core，不点私信/评论区链接",
+        "不要安装来源不明的 Airdrop App 安装包（第三方核查称安卓包来自新注册域名）"
+      ],
+      "rewardNote": "官方称新用户签到可得 300–3,000 美元等值 GAEA（未证实、勿当真）；总供应 10 亿、社区池比例以官方文档为准，个人额度待确认",
+      "riskItems": [
+        "高风险：第三方核查称分数与付费 Godhood ID 卡挂钩、无卡倍率可能为 0",
+        "TGE 日期此前已推迟过，12-28 仍可能变动；上所未具名",
+        "App 安装包来源可疑，安卓版官方曾暂停；不要侧载不明安装包",
+        "个人分配与积分兑换率未公布，官方 300–3,000 美元宣传未证实"
+      ],
+      "slug": "gaea-airdrop",
+      "sourceName": "GAEA 官方 X @GAEA_Core",
+      "sourceUrl": "https://x.com/GAEA_Core/status/2132509530361627011/photo/1?a=_xe7BSDo72Bzm7s2g10&s=19",
+      "status": "tge_soon",
+      "steps": [
+        {
+          "body": "手动输入官方入口 airdrop.aigaea.net，连接钱包查看快照资格与分数；具体页面按钮以站内显示为准，待确认。",
+          "caution": "只签名登录类消息；任何要求转账、授权大额额度或输入助记词的都是钓鱼，立即退出。",
+          "id": 338,
+          "title": "打开官方空投页查资格"
+        },
+        {
+          "body": "如有快照资格，按站内流程在 2026-12-24 23:00（GMT+4）前确认；逾期快照记录可能作废。领取到账方式/合约地址待官方公布，待确认。",
+          "caution": "官方尚未公布代币合约地址，12-25 前任何 GAEA 合约/领取站都不要信。",
+          "id": 339,
+          "title": "在截止前确认领取"
+        },
+        {
+          "body": "12-25 19:30（GMT+4）官方空投开始、12-28 TGE；只从官方 X 与官网拿链接核对到账。",
+          "caution": "不要为提高分数购买 Godhood ID 卡或充值，兑换率未公布，可能血本无归。",
+          "id": 340,
+          "title": "等 12-25 空投与 12-28 TGE 再核对"
+        }
+      ],
+      "symbol": "GAEA",
+      "taskCount": 2,
+      "tasks": [
+        {
+          "detail": "无资格就零成本放弃，不付费买分数",
+          "done": false,
+          "id": 298,
+          "text": "查快照空投资格并在 12-24 23:00 GMT+4 前确认"
+        },
+        {
+          "detail": "合约地址待官方公布",
+          "done": false,
+          "id": 299,
+          "text": "12-25/12-28 从官方渠道核对空投与 TGE"
+        }
+      ],
+      "updatedAt": 1797989224189
     },
     {
       "category": "quest",
@@ -2085,6 +2129,74 @@
       "updatedAt": 1797816384275
     },
     {
+      "category": "points",
+      "chain": "Arbitrum（Omni）",
+      "confirmed": true,
+      "cost": "mixed",
+      "deadlineAt": 1803686400000,
+      "deadlineLabel": "登记签署截止 2027-02-27 00:00 UTC；TGE 确切日期待公布（目标 2026 年 Q4）",
+      "description": "Variational 官方确认 VAR 供应量 32% 按 Omni 积分比例创世空投、TGE 全解锁，TGE 目标 2026 年 Q4 但确切日期未公布。登记已在 Omni 应用内开放：持有至少 1 积分的钱包须在 2027-02-27 00:00 UTC 前登记并签署空投条款，不签视为放弃；第一批截止（TGE 前）日期待公布。注意：中国大陆、台湾、美国、加拿大在受限名单内。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 74,
+      "name": "Variational（VAR）创世空投登记",
+      "officialUrl": "https://omni.variational.io",
+      "potential": 4,
+      "prepItems": [
+        "持有 Omni 积分的自托管 EVM 钱包（至少 1 积分才能签条款）",
+        "先核对自己是否在受限地区名单（中国大陆/台湾/美国/加拿大等受限）",
+        "新刷积分需真实资金交易永续合约，非零成本且有爆仓风险"
+      ],
+      "rewardNote": "32% 供应量按积分比例分配、TGE 全解锁；总供应量与单积分价值未公布",
+      "riskItems": [
+        "中国大陆、台湾、美国、加拿大等地区受限，可能要求 KYC",
+        "新赚积分需真实资金做杠杆交易，可能亏损/爆仓，非零成本",
+        "TGE 日期已从 Q3 推到 Q4，仍可能再推；积分价值不保证"
+      ],
+      "slug": "variational-var-genesis",
+      "sourceName": "Variational 官方文档",
+      "sourceUrl": "https://docs.variational.io",
+      "status": "active",
+      "steps": [
+        {
+          "body": "打开 Omni 查看积分余额，确认至少 1 积分且不在受限地区；积分每周五发放、TGE 前持续（每周 15 万分口径以官方为准）。",
+          "caution": "受限地区用户不要用 VPN 绕过，条款可能作废分配并要求 KYC。",
+          "id": 341,
+          "title": "确认积分与资格"
+        },
+        {
+          "body": "手动输入 omni.variational.io，连接持有积分的钱包，在应用内打开 VAR Airdrop Program Terms 阅读后完成登记与签名，截止 2027-02-27 00:00 UTC。",
+          "caution": "没有站外领取页；邮件/私信里的 VAR 领取链接都是钓鱼。签名应是文本消息，不要签转账/授权。",
+          "id": 342,
+          "title": "在 Omni 内登记签署"
+        },
+        {
+          "body": "第一批截止前签署的在 TGE 到账，之后签署的走后续批次；确切日期待官方公布，待确认。",
+          "caution": "不要用交易所充值地址登记，代币可能丢失。",
+          "id": 343,
+          "title": "等 TGE 第一批截止公布"
+        }
+      ],
+      "symbol": "VAR",
+      "taskCount": 2,
+      "tasks": [
+        {
+          "detail": "中国大陆/台湾受限",
+          "done": false,
+          "id": 300,
+          "text": "确认 Omni 积分 ≥1 且不在受限地区"
+        },
+        {
+          "detail": "截止 2027-02-27 00:00 UTC，越早越可能进 TGE 批次",
+          "done": false,
+          "id": 301,
+          "text": "在 Omni 应用内登记并签署 VAR 空投条款"
+        }
+      ],
+      "updatedAt": 1797989224189
+    },
+    {
       "category": "testnet",
       "chain": "SimpleChain (Chain 1913)",
       "confirmed": true,
@@ -2750,7 +2862,7 @@
       "confirmed": true,
       "cost": "free",
       "deadlineAt": null,
-      "deadlineLabel": "测试网进行中，快照暂定 2027 年 2 月底；12-21 矿工区块奖励已上线，首轮约 12-22 09:30 UTC 自动发放",
+      "deadlineLabel": "测试网进行中，快照暂定 2027 年 2 月底；矿工区块奖励 12-21 上线（75% 分给矿工），首轮原预计 12-22 09:30 UTC 自动发放，MinerBlockReward voucher 不保证兑换主网代币",
       "description": "FLOP 测试网计分进行中。12-21 00:42 UTC（区块 1,729,879）起矿工区块奖励上线：每约 33 小时（86,400 区块）一周期，75% 区块奖励按已验证推理工作量自动分配并铸造 MinerBlockReward 凭证，首轮预计 12-22 09:30 UTC；凭证主网兑换取决于空投资格与反作弊审核，不保证。验证者宽限期已于 12-18 12:00 UTC 结束，节点需 v0.1.790。",
       "doneCount": 0,
       "favorite": false,
@@ -2835,7 +2947,7 @@
           "text": "定期查看官方 FAQ 更新（分配规则、快照高度）"
         }
       ],
-      "updatedAt": 1797902798684
+      "updatedAt": 1797989224189
     },
     {
       "category": "quest",
@@ -4166,7 +4278,7 @@
       "confirmed": false,
       "cost": "free",
       "deadlineAt": null,
-      "deadlineLabel": "TGE 原定 2026-12-17 首次 CEX 上线已过；截至 12-22 仍未核到上币公告、交易对或领取开放，官方页面仍写 12-17、未宣布延期",
+      "deadlineLabel": "TGE 原定 2026-12-17 首次 CEX 上线已过；截至 2026-12-23 仍未核到上币公告、交易对或领取开放，官方页面仍写 12-17、未宣布延期，测试网 Season 1 仍显示进行中",
       "description": "Elyon 激励测试网 Season 1：空投池 80M ELN（8%）、TGE 解锁 12%。官方代币经济学页仍标注 TGE/首次上所为 2026-12-17，但截至 12-22 未查到交易所上币公告、交易对或空投领取入口，官方亦未宣布延期；PTS 兑换率与快照日未公布。谨防假领取链接。",
       "doneCount": 0,
       "favorite": false,
@@ -4294,7 +4406,7 @@
           "text": "关注 Campaigns 栏副线任务"
         }
       ],
-      "updatedAt": 1797902798684
+      "updatedAt": 1797989224189
     },
     {
       "category": "points",
@@ -6813,6 +6925,92 @@
         }
       ],
       "updatedAt": 1797816384275
+    },
+    {
+      "category": "quest",
+      "chain": "Base",
+      "confirmed": true,
+      "cost": "free",
+      "deadlineAt": 1797959220000,
+      "deadlineLabel": "报名已于 2026-12-22 17:07 UTC 关闭；前 100 名计划 2027-02-14、101–200 名 2027-03-01 发放（日本时间口径），关注/转发须保留到发放",
+      "description": "AssetDeploy 的 Base 链 AI Agent 代币 DATCORE：前 200 个合格钱包各得 500,000 DAT（总池至多 1 亿 DAT，占总量 10%）。只需 X 社交任务+提交公开 Base 地址，无需连接钱包、签名或付款。名额按提交顺序、提交不保证合格；发放分两批：1–100 名 2027-02-14、101–200 名 2027-03-01（日本时间）。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 71,
+      "name": "DATCORE（DAT）前 200 钱包空投",
+      "officialUrl": "https://assetdeploy.xyz/airdrop/",
+      "potential": 2,
+      "prepItems": [
+        "X 账号（能关注、转发、回复）",
+        "一个自己掌控的 Base 公开接收地址（只需地址，不要私钥/助记词）"
+      ],
+      "rewardNote": "每合格钱包 500,000 DAT；DAT 实际价值待确认，不保证收益",
+      "riskItems": [
+        "只有前 200 个合格钱包有奖，提交不保证合格或获奖，名额可能已满",
+        "DAT 价值与流动性待确认，500,000 枚不等于有实际收益",
+        "发放要等到 2027-02-14 / 03-01，期间取关或删转发可能失格",
+        "只认官方页与 @DATCORE2026，仿冒表单常见"
+      ],
+      "slug": "datcore-dat-airdrop",
+      "sourceName": "AssetDeploy 官方空投页",
+      "sourceUrl": "https://assetdeploy.xyz/airdrop/",
+      "status": "ended",
+      "steps": [
+        {
+          "body": "打开官方页 assetdeploy.xyz/airdrop，看报名是否仍开放。官方规则：报名至 2026-12-22 17:07 UTC，或满 200 个合格钱包提前关闭，哪个先到算哪个。",
+          "caution": "名额可能已满，页面关闭就别再找第三方表单，谨防仿冒。",
+          "id": 329,
+          "title": "先确认报名还开着"
+        },
+        {
+          "body": "在 X 关注 @DATCORE2026，转发其官方空投公告；关注与转发须保持到 DAT 发放为止。",
+          "caution": "提前取关或删转发可能失去资格。",
+          "id": 330,
+          "title": "关注并转发官方公告"
+        },
+        {
+          "body": "在同一条官方公告下回复，并标记一位朋友；复制你这条回复的链接备用。",
+          "caution": "回复链接填错会导致审核不到，提交前自己点开核对。",
+          "id": 331,
+          "title": "回复公告并@一位朋友"
+        },
+        {
+          "body": "回官方页表单，填公开 Base 接收地址 + 你的回复链接后提交。一钱包一报名，按提交顺序排名。",
+          "caution": "全程无需连接钱包、签名或付款；任何要私钥/助记词/转账的都是诈骗。",
+          "id": 332,
+          "title": "提交表单"
+        }
+      ],
+      "symbol": "DAT",
+      "taskCount": 4,
+      "tasks": [
+        {
+          "detail": "官方要求",
+          "done": false,
+          "id": 290,
+          "text": "关注 @DATCORE2026 并保持到发放"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 291,
+          "text": "转发官方公告并保持到发放"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 292,
+          "text": "回复公告并@一位朋友，保存回复链接"
+        },
+        {
+          "detail": "12-22 17:07 UTC 前，满 200 提前关",
+          "done": false,
+          "id": 293,
+          "text": "在官方表单提交 Base 地址+回复链接"
+        }
+      ],
+      "updatedAt": 1797989224189
     },
     {
       "category": "testnet",
