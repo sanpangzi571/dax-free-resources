@@ -1,6 +1,118 @@
 {
-  "lastRefreshedAt": "2026-12-23T01:27:04.189Z",
+  "lastRefreshedAt": "2026-12-24T01:27:47.468Z",
   "news": [
+    {
+      "createdAt": 1798075667468,
+      "id": 428,
+      "kind": "new",
+      "projectSlug": "vperp-testnet",
+      "text": "新收录：VPERP 公共测试网（空投待确认），详情页已附保姆级教程与任务清单。"
+    },
+    {
+      "createdAt": 1798075667468,
+      "id": 427,
+      "kind": "new",
+      "projectSlug": "kalos-airdrop-claim",
+      "text": "新收录：Kalos（KALOS）Season 1 空投领取，详情页已附保姆级教程与任务清单。"
+    },
+    {
+      "createdAt": 1798075667468,
+      "id": 426,
+      "kind": "new",
+      "projectSlug": "iceroot-testnet",
+      "text": "新收录：IceRoot 测试网（ROOT 创世参与分配），详情页已附保姆级教程与任务清单。"
+    },
+    {
+      "createdAt": 1798075667468,
+      "id": 425,
+      "kind": "new",
+      "projectSlug": "vperp-testnet",
+      "text": "新收录 VPERP 公共测试网（投机型，空投待官方确认）。"
+    },
+    {
+      "createdAt": 1798075667468,
+      "id": 424,
+      "kind": "new",
+      "projectSlug": "kalos-airdrop-claim",
+      "text": "新收录 Kalos Season 1 空投领取，仅老用户，窗口至 12-25 23:00 UTC。"
+    },
+    {
+      "createdAt": 1798075667468,
+      "id": 423,
+      "kind": "new",
+      "projectSlug": "iceroot-testnet",
+      "text": "新收录 IceRoot 测试网：参与池上调至 2,000 万 ROOT，零成本测试。"
+    },
+    {
+      "createdAt": 1798075667468,
+      "id": 422,
+      "kind": "deadline",
+      "projectSlug": "kaisar-season-0",
+      "text": "Kaisar 迁移 10% vKAI bonus 今日 12-24 UTC 内最后领取，错过只失 bonus。"
+    },
+    {
+      "createdAt": 1798075667468,
+      "id": 421,
+      "kind": "deadline",
+      "projectSlug": "sovren-operator-advent",
+      "text": "Sovren Operator Advent Season 1 今日 12-24 23:59 UTC 截止，任务须此前提交。"
+    },
+    {
+      "createdAt": 1798075667468,
+      "id": 420,
+      "kind": "deadline",
+      "projectSlug": "gate-web3-christmas-welcome",
+      "text": "Gate Web3 圣诞迎新礼今日 12-24 08:00 UTC（北京时间 16:00）截止。"
+    },
+    {
+      "createdAt": 1798075667468,
+      "id": 419,
+      "kind": "deadline",
+      "projectSlug": "gama-first-firing",
+      "text": "GAMA First Firing 今日 12-24 04:56 UTC 结束，未做 Heat 抽奖的抓紧。"
+    },
+    {
+      "createdAt": 1798075667468,
+      "id": 418,
+      "kind": "update",
+      "projectSlug": "flop-labs",
+      "text": "Flop 首轮矿工区块奖励已于 12-22 发放：6,220,800 张 voucher 覆盖 2,069 个账户。"
+    },
+    {
+      "createdAt": 1798075667468,
+      "id": 417,
+      "kind": "alert",
+      "projectSlug": "elyon-chain",
+      "text": "Elyon 上币据第三方更新推迟至 2027 年，官方页仍写 12-17 待同步，领取未开放。"
+    },
+    {
+      "createdAt": 1798075667468,
+      "id": 416,
+      "kind": "update",
+      "projectSlug": "motes-mindshare",
+      "text": "Motes 宣布 Epoch 2（12-27 至 2027-02-27），两期合计奖池扩至 1% $MOTES。"
+    },
+    {
+      "createdAt": 1798075667468,
+      "id": 415,
+      "kind": "deadline",
+      "projectSlug": "gaea-airdrop",
+      "text": "GAEA 时间修正：空投 12-25 15:30 UTC 开始，TGE 12-28 15:30 UTC，谨防钓鱼领取页。"
+    },
+    {
+      "createdAt": 1798075667468,
+      "id": 414,
+      "kind": "update",
+      "projectSlug": "42-space-points",
+      "text": "42.space 12-23 只是周积分结算非结束，新一周至 12-30 16:00 UTC，继续计分。"
+    },
+    {
+      "createdAt": 1798075667468,
+      "id": 413,
+      "kind": "ended",
+      "projectSlug": "binance-alpha-unibase-round-3",
+      "text": "Binance Alpha Unibase（UB）第三轮 24 小时确认窗已于 12-23 10:00 UTC 关闭，状态改已结束。"
+    },
     {
       "createdAt": 1797989224189,
       "id": 412,
@@ -308,273 +420,9 @@
       "kind": "update",
       "projectSlug": "causevest-testnet",
       "text": "Causevest Round 1 已结束审核中，Round 2 改为 2027-01-04 至 02-04，测试网数据将重置"
-    },
-    {
-      "createdAt": 1797729986339,
-      "id": 368,
-      "kind": "alert",
-      "projectSlug": "elyon-chain",
-      "text": "Elyon TGE 原定 12-17 已过，截至 12-20 仍未核到上币/领取，官方未宣布延期，谨慎对待仿冒领取页"
-    },
-    {
-      "createdAt": 1797729986339,
-      "id": 367,
-      "kind": "deadline",
-      "projectSlug": "cashmere-csm-airdrop",
-      "text": "Cashmere CSM 明日 TGE：12-21 10:00 UTC 开交易、14:00 UTC 开领，领取至 2027-01-20，付费窗口已关闭"
-    },
-    {
-      "createdAt": 1797643600970,
-      "id": 366,
-      "kind": "deadline",
-      "projectSlug": "kaisar-season-0",
-      "text": "Kaisar 老用户迁移 10% vKAI bonus 至 12-24 UTC 截止，未迁移的抓紧。"
-    },
-    {
-      "createdAt": 1797643600970,
-      "id": 365,
-      "kind": "deadline",
-      "projectSlug": "42-space-points",
-      "text": "42.space Token Race 本轮至 12-20，Week 7 至 12-24 00:00 UTC 结算。"
-    },
-    {
-      "createdAt": 1797643600970,
-      "id": 364,
-      "kind": "update",
-      "projectSlug": "mmix-points",
-      "text": "MMIX 每日签到已移除，现只剩每周签到 25 分与每周 X 发帖 100 分。"
-    },
-    {
-      "createdAt": 1797643600970,
-      "id": 363,
-      "kind": "update",
-      "projectSlug": "incentiv",
-      "text": "Incentiv Epoch 1 已上线、XP 从零重新计（待官网核）；Epoch 0 分配照常 cliff+线性释放。"
-    },
-    {
-      "createdAt": 1797643600970,
-      "id": 362,
-      "kind": "update",
-      "projectSlug": "flop-labs",
-      "text": "Flop Labs 验证者宽限期 12-18 结束不再延期，收益开始计入主网验证者席位排名。"
-    },
-    {
-      "createdAt": 1797643600970,
-      "id": 361,
-      "kind": "update",
-      "projectSlug": "causevest-testnet",
-      "text": "Causevest 排期重排：Phase 2 推迟到 2027-01-04，期间数据重置、旧 GUI 失效。"
-    },
-    {
-      "createdAt": 1797643600970,
-      "id": 360,
-      "kind": "update",
-      "projectSlug": "orbinum-testnet",
-      "text": "Orbinum spec27 后量子迁移已完成，新 shielded pool 重开，测试网任务在新池运行。"
-    },
-    {
-      "createdAt": 1797643600970,
-      "id": 359,
-      "kind": "alert",
-      "projectSlug": "elyon-chain",
-      "text": "Elyon 原定 12-17 TGE 已过，仍未核到上币或领取开放，官方未宣布延期，谨慎对待。"
-    },
-    {
-      "createdAt": 1797643600970,
-      "id": 358,
-      "kind": "alert",
-      "projectSlug": "cashmere-csm-airdrop",
-      "text": "Cashmere 今日 12-19 10:00 UTC 缴费截止，逾期失去 box；TGE 12-21 10:00 UTC，领取 12-21 14:00 UTC 开启。"
-    },
-    {
-      "createdAt": 1797643600970,
-      "id": 357,
-      "kind": "ended",
-      "projectSlug": "jumper-jump",
-      "text": "Jumper 红/蓝 pill 选择已于 12-18 13:00 UTC 关闭，未选默认红 pill，等 TGE 领取。"
-    },
-    {
-      "createdAt": 1797557317061,
-      "id": 356,
-      "kind": "new",
-      "projectSlug": "gate-web3-christmas-welcome",
-      "text": "新收录：Gate Web3 圣诞迎新礼（Perp DEX 首单奖励），详情页已附保姆级教程与任务清单。"
-    },
-    {
-      "createdAt": 1797557317061,
-      "id": 355,
-      "kind": "new",
-      "projectSlug": "gate-web3-christmas-welcome",
-      "text": "新收录 Gate Web3 圣诞迎新礼：Perp DEX 首单≥500 USDT 得 5 USDT 体验金（名额有限），12-24 08:00 UTC 截止，非零成本、慎防合约亏损。"
-    },
-    {
-      "createdAt": 1797557317061,
-      "id": 354,
-      "kind": "update",
-      "projectSlug": "incentiv",
-      "text": "Incentiv 纠正口径：11-30 是 Epoch 0 参与截止非领取截止，Claim Center 已开放，3 个月 cliff 后线性释放。"
-    },
-    {
-      "createdAt": 1797557317061,
-      "id": 353,
-      "kind": "alert",
-      "projectSlug": "orbinum-testnet",
-      "text": "Orbinum 后量子升级窗口已到（第三方称 12-18 00:00 UTC，官方日期待核）：未提前 unshield 的 shielded ORB 不迁移。"
     }
   ],
   "projects": [
-    {
-      "category": "claim",
-      "chain": "Binance Alpha",
-      "confirmed": true,
-      "cost": "mixed",
-      "deadlineAt": 1798020000000,
-      "deadlineLabel": "领取确认窗口至 2026-12-23 10:00 UTC（开放后 24 小时），池子领完可能提前结束",
-      "description": "Binance Wallet 公告：Alpha 第三轮 Unibase（UB）空投 2026-12-22 10:00 UTC 开放领取，起始门槛 242 Alpha 积分、每人 382 UB、先到先得，池子未领完时门槛每 5 分钟降 5 分；领取消耗 15 Alpha 积分，须在 24 小时内在 Alpha 活动页确认，逾期作废。",
-      "doneCount": 0,
-      "favorite": false,
-      "featured": false,
-      "id": 75,
-      "name": "Binance Alpha Unibase（UB）第三轮空投",
-      "officialUrl": null,
-      "potential": 3,
-      "prepItems": [
-        "已完成 KYC 的 Binance 账号与 Binance Wallet",
-        "查看自己 Alpha 积分余额是否达到当前门槛"
-      ],
-      "rewardNote": "每人 382 UB，消耗 15 Alpha 积分；起始门槛 242 分、每 5 分钟降 5 分（池子有余时）",
-      "riskItems": [
-        "先到先得，池子可能已领完",
-        "Alpha 资产波动大、不保证上所",
-        "只在官方 App 内操作，站外链接多为钓鱼"
-      ],
-      "slug": "binance-alpha-unibase-round-3",
-      "sourceName": "Odaily（引 Binance Wallet 官方公告）",
-      "sourceUrl": "https://m.odaily.com.cn/en/newsflash/549859",
-      "status": "claimable",
-      "steps": [
-        {
-          "body": "只在官方 Binance App 的 Alpha Events/活动页找 Unibase 第三轮活动，核对当前积分门槛与剩余池子。",
-          "caution": "不要点 X 评论区/私信的领取链接，Alpha 领取只在 App 内。",
-          "id": 344,
-          "title": "在 Binance App 内打开 Alpha 活动页"
-        },
-        {
-          "body": "达到门槛后点领取并确认（消耗 15 Alpha 积分），须在 2026-12-23 10:00 UTC 前完成确认。",
-          "caution": "先到先得，门槛下降不保证池子还有货；积分花掉不退。",
-          "id": 345,
-          "title": "确认领取"
-        }
-      ],
-      "symbol": "UB",
-      "taskCount": 2,
-      "tasks": [
-        {
-          "detail": "起始 242 分，每 5 分钟降 5 分",
-          "done": false,
-          "id": 302,
-          "text": "查 Alpha 积分与当前门槛"
-        },
-        {
-          "detail": "消耗 15 积分，12-23 10:00 UTC 前确认",
-          "done": false,
-          "id": 303,
-          "text": "在 App 内确认领取 382 UB"
-        }
-      ],
-      "updatedAt": 1797989224189
-    },
-    {
-      "category": "points",
-      "chain": "BNB Chain",
-      "confirmed": false,
-      "cost": "mixed",
-      "deadlineAt": 1798041600000,
-      "deadlineLabel": "本周积分周期 2026-12-23 16:00 UTC 关闭（此后每周三 16:00 UTC 滚动，非最终快照，最终快照/代币仍未公布）；Token Race 假期特别版已回归",
-      "description": "BNB Chain 事件市场 42 的周积分计划：按交易量与持有至结算计分。12-17 起周周期改为每周三 16:00 UTC 关闭，本轮至 12-23 16:00 UTC；官方未公布代币、TGE、最终快照或积分兑换率，空投仍属推测。交易需真实资金，非零成本。",
-      "doneCount": 0,
-      "favorite": false,
-      "featured": false,
-      "id": 23,
-      "name": "42.space 积分计划",
-      "officialUrl": "https://www.42.space/",
-      "potential": 2,
-      "prepItems": [
-        "EVM 钱包（支持 BNB 链）与少量 BNB 作手续费",
-        "了解事件交易规则：每个结果对应一个 ERC-20 代币，价格由联合曲线决定"
-      ],
-      "rewardNote": "每周积分池按交易量与持有至结算的仓位分配，池子规模未公布；积分用途待确认",
-      "riskItems": [
-        "官方未公布任何代币、TGE 或空投，积分不保证兑换成代币或有价值",
-        "参与需动用真实资金交易，结果代币可能归零",
-        "积分池规模与分配权重未公布，规则可能调整"
-      ],
-      "slug": "42-space-points",
-      "sourceName": "Odaily 星球日报",
-      "sourceUrl": "https://www.odaily.com.cn/en/post/5213913",
-      "status": "active",
-      "steps": [
-        {
-          "body": "打开官网 www.42.space，点击连接钱包登录。",
-          "caution": "只用官网与官方文档 docs.42.space，勿点回复或广告里的链接。",
-          "id": 100,
-          "title": "连接钱包"
-        },
-        {
-          "body": "选择事件，买入看好的结果代币；积分按周交易量分配。",
-          "caution": "交易需动用真实资金，结果代币价格波动大，只用能承受损失的资金。",
-          "id": 101,
-          "title": "交易事件结果代币"
-        },
-        {
-          "body": "将仓位持有至事件结算，积分按持有至结算的仓位另行分配。",
-          "caution": "提前卖出可能失去持有部分的积分；具体权重待确认。",
-          "id": 102,
-          "title": "持有仓位至结算"
-        },
-        {
-          "body": "积分周期为每周四 00:00 UTC 至周三 23:59 UTC，周期结束后在应用内 Points 页面与排行榜查看积分。",
-          "caution": "积分每周更新一次，非实时到账。",
-          "id": 103,
-          "title": "每周查看积分与榜单"
-        },
-        {
-          "body": "通过推荐与 Mindshare 获得额外加成，具体倍数以官方规则为准。",
-          "caution": "加成规则细节待确认，以官方文档为准。",
-          "id": 104,
-          "title": "邀请与 Mindshare 加成（可选）"
-        }
-      ],
-      "symbol": null,
-      "taskCount": 4,
-      "tasks": [
-        {
-          "detail": null,
-          "done": false,
-          "id": 89,
-          "text": "连接钱包登录 42.space"
-        },
-        {
-          "detail": null,
-          "done": false,
-          "id": 90,
-          "text": "交易事件结果代币攒交易量"
-        },
-        {
-          "detail": null,
-          "done": false,
-          "id": 91,
-          "text": "持有仓位至事件结算"
-        },
-        {
-          "detail": null,
-          "done": false,
-          "id": 92,
-          "text": "每周查看积分与排行榜"
-        }
-      ],
-      "updatedAt": 1797989224189
-    },
     {
       "category": "testnet",
       "chain": "GIWA Sepolia",
@@ -750,75 +598,6 @@
       "updatedAt": 1797816384275
     },
     {
-      "category": "claim",
-      "chain": "Base（待确认）",
-      "confirmed": false,
-      "cost": "mixed",
-      "deadlineAt": 1798138800000,
-      "deadlineLabel": "快照空投领取截止 2026-12-24 23:00 GMT+4（19:00 UTC）；代币空投 12-25 15:30 UTC 开始，TGE 12-28（GMT+4 19:30）",
-      "description": "GAEA 官方公布：快照空投资格查询已开放，领取截止延长至 2026-12-24 23:00（GMT+4）；官方代币空投 2026-12-25 19:30（GMT+4）开始，TGE 定于 2026-12-28 19:30（GMT+4）。个人分配、积分兑换率未公布；第三方核查提示分数与付费 Godhood ID 卡挂钩、无卡倍率可能为 0，高风险，只建议零成本查资格、不要为分数付费。",
-      "doneCount": 0,
-      "favorite": false,
-      "featured": false,
-      "id": 73,
-      "name": "GAEA 空投（SOUL Points）",
-      "officialUrl": "https://airdrop.aigaea.net/",
-      "potential": 2,
-      "prepItems": [
-        "准备一个无大额资产的 EVM 钱包（只查资格用）",
-        "只认官方入口 airdrop.aigaea.net 与官方 X @GAEA_Core，不点私信/评论区链接",
-        "不要安装来源不明的 Airdrop App 安装包（第三方核查称安卓包来自新注册域名）"
-      ],
-      "rewardNote": "官方称新用户签到可得 300–3,000 美元等值 GAEA（未证实、勿当真）；总供应 10 亿、社区池比例以官方文档为准，个人额度待确认",
-      "riskItems": [
-        "高风险：第三方核查称分数与付费 Godhood ID 卡挂钩、无卡倍率可能为 0",
-        "TGE 日期此前已推迟过，12-28 仍可能变动；上所未具名",
-        "App 安装包来源可疑，安卓版官方曾暂停；不要侧载不明安装包",
-        "个人分配与积分兑换率未公布，官方 300–3,000 美元宣传未证实"
-      ],
-      "slug": "gaea-airdrop",
-      "sourceName": "GAEA 官方 X @GAEA_Core",
-      "sourceUrl": "https://x.com/GAEA_Core/status/2132509530361627011/photo/1?a=_xe7BSDo72Bzm7s2g10&s=19",
-      "status": "tge_soon",
-      "steps": [
-        {
-          "body": "手动输入官方入口 airdrop.aigaea.net，连接钱包查看快照资格与分数；具体页面按钮以站内显示为准，待确认。",
-          "caution": "只签名登录类消息；任何要求转账、授权大额额度或输入助记词的都是钓鱼，立即退出。",
-          "id": 338,
-          "title": "打开官方空投页查资格"
-        },
-        {
-          "body": "如有快照资格，按站内流程在 2026-12-24 23:00（GMT+4）前确认；逾期快照记录可能作废。领取到账方式/合约地址待官方公布，待确认。",
-          "caution": "官方尚未公布代币合约地址，12-25 前任何 GAEA 合约/领取站都不要信。",
-          "id": 339,
-          "title": "在截止前确认领取"
-        },
-        {
-          "body": "12-25 19:30（GMT+4）官方空投开始、12-28 TGE；只从官方 X 与官网拿链接核对到账。",
-          "caution": "不要为提高分数购买 Godhood ID 卡或充值，兑换率未公布，可能血本无归。",
-          "id": 340,
-          "title": "等 12-25 空投与 12-28 TGE 再核对"
-        }
-      ],
-      "symbol": "GAEA",
-      "taskCount": 2,
-      "tasks": [
-        {
-          "detail": "无资格就零成本放弃，不付费买分数",
-          "done": false,
-          "id": 298,
-          "text": "查快照空投资格并在 12-24 23:00 GMT+4 前确认"
-        },
-        {
-          "detail": "合约地址待官方公布",
-          "done": false,
-          "id": 299,
-          "text": "12-25/12-28 从官方渠道核对空投与 TGE"
-        }
-      ],
-      "updatedAt": 1797989224189
-    },
-    {
       "category": "quest",
       "chain": "待确认（连接钱包仅作所有权签名验证）",
       "confirmed": true,
@@ -911,6 +690,154 @@
         }
       ],
       "updatedAt": 1797816384275
+    },
+    {
+      "category": "claim",
+      "chain": "Base（待确认）",
+      "confirmed": false,
+      "cost": "mixed",
+      "deadlineAt": 1798212600000,
+      "deadlineLabel": "空投 2026-12-25 15:30 UTC（19:30 GMT+4）开始，TGE 2026-12-28 15:30 UTC；个人分配/兑换率待官方公布",
+      "description": "GAEA 官方公布：快照空投资格查询已开放，领取截止延长至 2026-12-24 23:00（GMT+4）；官方代币空投 2026-12-25 19:30（GMT+4）开始，TGE 定于 2026-12-28 19:30（GMT+4）。个人分配、积分兑换率未公布；第三方核查提示分数与付费 Godhood ID 卡挂钩、无卡倍率可能为 0，高风险，只建议零成本查资格、不要为分数付费。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 73,
+      "name": "GAEA 空投（SOUL Points）",
+      "officialUrl": "https://airdrop.aigaea.net/",
+      "potential": 2,
+      "prepItems": [
+        "准备一个无大额资产的 EVM 钱包（只查资格用）",
+        "只认官方入口 airdrop.aigaea.net 与官方 X @GAEA_Core，不点私信/评论区链接",
+        "不要安装来源不明的 Airdrop App 安装包（第三方核查称安卓包来自新注册域名）"
+      ],
+      "rewardNote": "官方称新用户签到可得 300–3,000 美元等值 GAEA（未证实、勿当真）；总供应 10 亿、社区池比例以官方文档为准，个人额度待确认",
+      "riskItems": [
+        "高风险：第三方核查称分数与付费 Godhood ID 卡挂钩、无卡倍率可能为 0",
+        "TGE 日期此前已推迟过，12-28 仍可能变动；上所未具名",
+        "App 安装包来源可疑，安卓版官方曾暂停；不要侧载不明安装包",
+        "个人分配与积分兑换率未公布，官方 300–3,000 美元宣传未证实"
+      ],
+      "slug": "gaea-airdrop",
+      "sourceName": "GAEA 官方 X @GAEA_Core",
+      "sourceUrl": "https://x.com/GAEA_Core/status/2132509530361627011/photo/1?a=_xe7BSDo72Bzm7s2g10&s=19",
+      "status": "tge_soon",
+      "steps": [
+        {
+          "body": "手动输入官方入口 airdrop.aigaea.net，连接钱包查看快照资格与分数；具体页面按钮以站内显示为准，待确认。",
+          "caution": "只签名登录类消息；任何要求转账、授权大额额度或输入助记词的都是钓鱼，立即退出。",
+          "id": 338,
+          "title": "打开官方空投页查资格"
+        },
+        {
+          "body": "如有快照资格，按站内流程在 2026-12-24 23:00（GMT+4）前确认；逾期快照记录可能作废。领取到账方式/合约地址待官方公布，待确认。",
+          "caution": "官方尚未公布代币合约地址，12-25 前任何 GAEA 合约/领取站都不要信。",
+          "id": 339,
+          "title": "在截止前确认领取"
+        },
+        {
+          "body": "12-25 19:30（GMT+4）官方空投开始、12-28 TGE；只从官方 X 与官网拿链接核对到账。",
+          "caution": "不要为提高分数购买 Godhood ID 卡或充值，兑换率未公布，可能血本无归。",
+          "id": 340,
+          "title": "等 12-25 空投与 12-28 TGE 再核对"
+        }
+      ],
+      "symbol": "GAEA",
+      "taskCount": 2,
+      "tasks": [
+        {
+          "detail": "无资格就零成本放弃，不付费买分数",
+          "done": false,
+          "id": 298,
+          "text": "查快照空投资格并在 12-24 23:00 GMT+4 前确认"
+        },
+        {
+          "detail": "合约地址待官方公布",
+          "done": false,
+          "id": 299,
+          "text": "12-25/12-28 从官方渠道核对空投与 TGE"
+        }
+      ],
+      "updatedAt": 1798075667468
+    },
+    {
+      "category": "claim",
+      "chain": null,
+      "confirmed": false,
+      "cost": "mixed",
+      "deadlineAt": 1798239600000,
+      "deadlineLabel": "领取窗口至 2026-12-25 23:00 UTC（48 小时）",
+      "description": "Elysium 上交易平台 Kalos 的 Season 1 空投领取，窗口 2026-12-23 23:00 UTC 至 12-25 23:00 UTC（48 小时），仅限 Season 1 主网积分用户，新人拿不到这轮。三选一不可更改：①10% 立即+90% 分 45 天释放 ②25% 立即+75% 销毁 ③100% 立即但须付代币价值一半的 HYPE。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 77,
+      "name": "Kalos（KALOS）Season 1 空投领取",
+      "officialUrl": null,
+      "potential": null,
+      "prepItems": [
+        "Season 1 参与过的钱包",
+        "Elysium 网络少量 HYPE 作 gas（金额待确认）"
+      ],
+      "rewardNote": "按 Season 1 积分分配，近 14 天无交易的钱包据报道被排除；选项①②零付款（仅 gas），选项③需付一半价值 HYPE",
+      "riskItems": [
+        "窗口仅 48 小时，逾期后果未公布",
+        "KALOS 流动性极薄，选项③付费后价格下跌即亏损",
+        "领取链接钓鱼高发，只手动输入官网"
+      ],
+      "slug": "kalos-airdrop-claim",
+      "sourceName": "Airdrops.io（12-23 更新，援引官方 @kalosfun 公告）",
+      "sourceUrl": "https://airdrops.io/kalos/",
+      "status": "claimable",
+      "steps": [
+        {
+          "body": "用 Season 1 参与过的钱包；新人现在参与拿不到这轮。",
+          "caution": null,
+          "id": 351,
+          "title": "准备：确认资格钱包"
+        },
+        {
+          "body": "手动输入 kalos.fun/rewards（完整链接待确认，勿点私信链接），用 Season 1 钱包查询分配，或用 Check another wallet 只查不连。",
+          "caution": "领取期钓鱼高发，官方不会索要助记词。",
+          "id": 352,
+          "title": "手动进官网查分配"
+        },
+        {
+          "body": "①10% 立即+90% 分 45 天释放（全额保留、零付款，默认优先）；②25% 立即+75% 销毁；③100% 立即但付一半价值 HYPE。选定不可更改。",
+          "caution": null,
+          "id": 353,
+          "title": "比较三选项再选"
+        },
+        {
+          "body": "确保 Elysium 有少量 HYPE 作 gas，连接同一钱包确认领取；代币合约 0xE792555c82f3992D33311C6F81aC27d6F0B44384 据 Airdrops.io，待官方复核。",
+          "caution": null,
+          "id": 354,
+          "title": "备 gas 并确认领取"
+        }
+      ],
+      "symbol": null,
+      "taskCount": 3,
+      "tasks": [
+        {
+          "detail": null,
+          "done": false,
+          "id": 309,
+          "text": "查 Season 1 分配"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 310,
+          "text": "比较三选项（不可更改）"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 311,
+          "text": "48 小时内完成领取"
+        }
+      ],
+      "updatedAt": 1798075667468
     },
     {
       "category": "quest",
@@ -1010,111 +937,6 @@
         }
       ],
       "updatedAt": 1796175187931
-    },
-    {
-      "category": "quest",
-      "chain": "Robinhood Chain",
-      "confirmed": false,
-      "cost": "free",
-      "deadlineAt": 1798315200000,
-      "deadlineLabel": "截止口径冲突待官方板复核：原记录 2026-12-26 20:00 UTC；另有社区转述称 12-21 结束（非官方确认）。Epoch 2 据报 2026-12-27 至 2027-02-27",
-      "description": "Motes Mindshare 创作者活动截止日出现冲突口径：一源称原轮次 12-26 20:00 UTC 关闭、Top 500 分 0.5%，Epoch 2 为 12-27 至 2027-02-27、两期合计池 1%；另一源转述社区账号称 12-21 结束、新增 25,000 USDT 池（Top 1,000、最低分 2,000）。后者非官方确认，先按可能今日截止优先处理，并以官方板 studio.hazels.io/pulse/motes 为准。",
-      "doneCount": 0,
-      "favorite": false,
-      "featured": false,
-      "id": 46,
-      "name": "Motes Mindshare 创作者活动",
-      "officialUrl": "https://studio.hazels.io/pulse/motes",
-      "potential": 2,
-      "prepItems": [
-        "一个 X 账号（年满 18 岁）",
-        "无需钱包、无需资金"
-      ],
-      "rewardNote": "前 500 名分 500 万 MOTES；500 名内具体分配方式官方尚未公布，代币无上线日期",
-      "riskItems": [
-        "仅前 500 名有奖励，500 名内分配方式未公布，代币无上线日期",
-        "官方数字自相矛盾：文档称总量 20,000 个 Motes、X 帖称 Genesis 仅 1,000 个；10% 空投与 Genesis 1% 的口径也不一致，一切以官方后续定稿为准",
-        "团队匿名、无融资与审计信息；其 X 宣称的 Robinhood 集成与官网「Robinhood 与 Motes 无关联、不背书」的声明相矛盾",
-        "Genesis 白名单已于 2026-11-21 关闭，NFT 铸造与 Aura 积分测试网均未开放、日期待确认；后续如需付费铸造 NFT 或参与代币销售，须重新评估，当前只做免费创作者活动",
-        "目前没有任何 MOTES 代币合约或 NFT 合约发布，任何在售的 MOTES 代币/NFT、白名单名额均为骗局"
-      ],
-      "slug": "motes-mindshare",
-      "sourceName": "99airdrops — Motes Airdrop Guide: Mindshare Campaign Until 26 Dec",
-      "sourceUrl": "https://99airdrops.com/airdrops/motes/",
-      "status": "active",
-      "steps": [
-        {
-          "body": "打开 https://studio.hazels.io/pulse/motes（或经 meetmotes.com / 官方 X @meetmotes 置顶帖跳转）。",
-          "caution": "目前没有任何 MOTES 代币合约或 NFT 合约发布，任何在售的 MOTES 代币/NFT、白名单名额均为骗局；官方声明从不主动私信。",
-          "id": 214,
-          "title": "只用官方链接进入"
-        },
-        {
-          "body": "在活动页点 Sign in with X 登录，无需钱包即可开始。",
-          "caution": "Hazels 条款要求年满 18 岁。",
-          "id": 215,
-          "title": "用 X 登录 Hazels"
-        },
-        {
-          "body": "关注 @meetmotes，点赞并评论其置顶帖。",
-          "caution": "按页面提示逐项完成，留意任务状态是否打勾。",
-          "id": 216,
-          "title": "完成入驻任务"
-        },
-        {
-          "body": "在 X 发原创 Motes 相关内容并 @meetmotes，话题可选代理策略机制、NFT 即代理模型、集成进展或自己对 MOTES 的分析。",
-          "caution": "每天只有 1 条计入贡献分、每周最多 7 条计分；质量与真实回复重要，纯 AI 生成文案会被大幅扣分。",
-          "id": 217,
-          "title": "每天发一条原创帖"
-        },
-        {
-          "body": "用个人邀请链接拉人进 Hazels，3 个邀请 +100 分、5 个邀请再 +100 分（以活动页实时规则为准）。",
-          "caution": "邀请分以活动页显示为准，待确认最新数值。",
-          "id": 218,
-          "title": "邀请好友（可选）"
-        },
-        {
-          "body": "在活动页排行榜跟踪自己的名次，2026-12-26 20:00 UTC 截止时只有前 500 名分 500 万 MOTES。",
-          "caution": "500 名内的具体分配方式官方尚未公布（TBA），且需等代币上线后才能发放。",
-          "id": 219,
-          "title": "冲榜并在截止前核对排名"
-        }
-      ],
-      "symbol": null,
-      "taskCount": 5,
-      "tasks": [
-        {
-          "detail": null,
-          "done": false,
-          "id": 194,
-          "text": "用 X 登录 Hazels Studio 活动页"
-        },
-        {
-          "detail": null,
-          "done": false,
-          "id": 195,
-          "text": "完成入驻任务（关注 @meetmotes、置顶帖点赞评论）"
-        },
-        {
-          "detail": null,
-          "done": false,
-          "id": 196,
-          "text": "每天发 1 条原创 Motes 帖并 @meetmotes（每周最多 7 条计分）"
-        },
-        {
-          "detail": null,
-          "done": false,
-          "id": 197,
-          "text": "邀请好友（可选）"
-        },
-        {
-          "detail": null,
-          "done": false,
-          "id": 198,
-          "text": "截止前核对排行榜名次"
-        }
-      ],
-      "updatedAt": 1797816384275
     },
     {
       "category": "points",
@@ -1265,6 +1087,97 @@
         }
       ],
       "updatedAt": 1797816384275
+    },
+    {
+      "category": "points",
+      "chain": "BNB Chain",
+      "confirmed": false,
+      "cost": "mixed",
+      "deadlineAt": 1798646400000,
+      "deadlineLabel": "每周三 16:00 UTC 周积分结算，下一周 2026-12-30 16:00 UTC 关闭；最终快照/TGE 待官方确认，12-23 只是周结算非活动结束",
+      "description": "BNB Chain 事件市场 42 的周积分计划：按交易量与持有至结算计分。12-17 起周周期改为每周三 16:00 UTC 关闭，本轮至 12-23 16:00 UTC；官方未公布代币、TGE、最终快照或积分兑换率，空投仍属推测。交易需真实资金，非零成本。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 23,
+      "name": "42.space 积分计划",
+      "officialUrl": "https://www.42.space/",
+      "potential": 2,
+      "prepItems": [
+        "EVM 钱包（支持 BNB 链）与少量 BNB 作手续费",
+        "了解事件交易规则：每个结果对应一个 ERC-20 代币，价格由联合曲线决定"
+      ],
+      "rewardNote": "每周积分池按交易量与持有至结算的仓位分配，池子规模未公布；积分用途待确认",
+      "riskItems": [
+        "官方未公布任何代币、TGE 或空投，积分不保证兑换成代币或有价值",
+        "参与需动用真实资金交易，结果代币可能归零",
+        "积分池规模与分配权重未公布，规则可能调整"
+      ],
+      "slug": "42-space-points",
+      "sourceName": "Odaily 星球日报",
+      "sourceUrl": "https://www.odaily.com.cn/en/post/5213913",
+      "status": "active",
+      "steps": [
+        {
+          "body": "打开官网 www.42.space，点击连接钱包登录。",
+          "caution": "只用官网与官方文档 docs.42.space，勿点回复或广告里的链接。",
+          "id": 100,
+          "title": "连接钱包"
+        },
+        {
+          "body": "选择事件，买入看好的结果代币；积分按周交易量分配。",
+          "caution": "交易需动用真实资金，结果代币价格波动大，只用能承受损失的资金。",
+          "id": 101,
+          "title": "交易事件结果代币"
+        },
+        {
+          "body": "将仓位持有至事件结算，积分按持有至结算的仓位另行分配。",
+          "caution": "提前卖出可能失去持有部分的积分；具体权重待确认。",
+          "id": 102,
+          "title": "持有仓位至结算"
+        },
+        {
+          "body": "积分周期为每周四 00:00 UTC 至周三 23:59 UTC，周期结束后在应用内 Points 页面与排行榜查看积分。",
+          "caution": "积分每周更新一次，非实时到账。",
+          "id": 103,
+          "title": "每周查看积分与榜单"
+        },
+        {
+          "body": "通过推荐与 Mindshare 获得额外加成，具体倍数以官方规则为准。",
+          "caution": "加成规则细节待确认，以官方文档为准。",
+          "id": 104,
+          "title": "邀请与 Mindshare 加成（可选）"
+        }
+      ],
+      "symbol": null,
+      "taskCount": 4,
+      "tasks": [
+        {
+          "detail": null,
+          "done": false,
+          "id": 89,
+          "text": "连接钱包登录 42.space"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 90,
+          "text": "交易事件结果代币攒交易量"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 91,
+          "text": "持有仓位至事件结算"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 92,
+          "text": "每周查看积分与排行榜"
+        }
+      ],
+      "updatedAt": 1798075667468
     },
     {
       "category": "claim",
@@ -2129,6 +2042,111 @@
       "updatedAt": 1797816384275
     },
     {
+      "category": "quest",
+      "chain": "Robinhood Chain",
+      "confirmed": false,
+      "cost": "free",
+      "deadlineAt": 1803686400000,
+      "deadlineLabel": "Epoch 1 至 2026-12-26 20:00 UTC；Epoch 2 2026-12-27 00:00 UTC 至 2027-02-27 00:00 UTC，两期合计奖池 1% $MOTES",
+      "description": "Motes Mindshare 创作者活动截止日出现冲突口径：一源称原轮次 12-26 20:00 UTC 关闭、Top 500 分 0.5%，Epoch 2 为 12-27 至 2027-02-27、两期合计池 1%；另一源转述社区账号称 12-21 结束、新增 25,000 USDT 池（Top 1,000、最低分 2,000）。后者非官方确认，先按可能今日截止优先处理，并以官方板 studio.hazels.io/pulse/motes 为准。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 46,
+      "name": "Motes Mindshare 创作者活动",
+      "officialUrl": "https://studio.hazels.io/pulse/motes",
+      "potential": 2,
+      "prepItems": [
+        "一个 X 账号（年满 18 岁）",
+        "无需钱包、无需资金"
+      ],
+      "rewardNote": "前 500 名分 500 万 MOTES；500 名内具体分配方式官方尚未公布，代币无上线日期",
+      "riskItems": [
+        "仅前 500 名有奖励，500 名内分配方式未公布，代币无上线日期",
+        "官方数字自相矛盾：文档称总量 20,000 个 Motes、X 帖称 Genesis 仅 1,000 个；10% 空投与 Genesis 1% 的口径也不一致，一切以官方后续定稿为准",
+        "团队匿名、无融资与审计信息；其 X 宣称的 Robinhood 集成与官网「Robinhood 与 Motes 无关联、不背书」的声明相矛盾",
+        "Genesis 白名单已于 2026-11-21 关闭，NFT 铸造与 Aura 积分测试网均未开放、日期待确认；后续如需付费铸造 NFT 或参与代币销售，须重新评估，当前只做免费创作者活动",
+        "目前没有任何 MOTES 代币合约或 NFT 合约发布，任何在售的 MOTES 代币/NFT、白名单名额均为骗局"
+      ],
+      "slug": "motes-mindshare",
+      "sourceName": "99airdrops — Motes Airdrop Guide: Mindshare Campaign Until 26 Dec",
+      "sourceUrl": "https://99airdrops.com/airdrops/motes/",
+      "status": "active",
+      "steps": [
+        {
+          "body": "打开 https://studio.hazels.io/pulse/motes（或经 meetmotes.com / 官方 X @meetmotes 置顶帖跳转）。",
+          "caution": "目前没有任何 MOTES 代币合约或 NFT 合约发布，任何在售的 MOTES 代币/NFT、白名单名额均为骗局；官方声明从不主动私信。",
+          "id": 214,
+          "title": "只用官方链接进入"
+        },
+        {
+          "body": "在活动页点 Sign in with X 登录，无需钱包即可开始。",
+          "caution": "Hazels 条款要求年满 18 岁。",
+          "id": 215,
+          "title": "用 X 登录 Hazels"
+        },
+        {
+          "body": "关注 @meetmotes，点赞并评论其置顶帖。",
+          "caution": "按页面提示逐项完成，留意任务状态是否打勾。",
+          "id": 216,
+          "title": "完成入驻任务"
+        },
+        {
+          "body": "在 X 发原创 Motes 相关内容并 @meetmotes，话题可选代理策略机制、NFT 即代理模型、集成进展或自己对 MOTES 的分析。",
+          "caution": "每天只有 1 条计入贡献分、每周最多 7 条计分；质量与真实回复重要，纯 AI 生成文案会被大幅扣分。",
+          "id": 217,
+          "title": "每天发一条原创帖"
+        },
+        {
+          "body": "用个人邀请链接拉人进 Hazels，3 个邀请 +100 分、5 个邀请再 +100 分（以活动页实时规则为准）。",
+          "caution": "邀请分以活动页显示为准，待确认最新数值。",
+          "id": 218,
+          "title": "邀请好友（可选）"
+        },
+        {
+          "body": "在活动页排行榜跟踪自己的名次，2026-12-26 20:00 UTC 截止时只有前 500 名分 500 万 MOTES。",
+          "caution": "500 名内的具体分配方式官方尚未公布（TBA），且需等代币上线后才能发放。",
+          "id": 219,
+          "title": "冲榜并在截止前核对排名"
+        }
+      ],
+      "symbol": null,
+      "taskCount": 5,
+      "tasks": [
+        {
+          "detail": null,
+          "done": false,
+          "id": 194,
+          "text": "用 X 登录 Hazels Studio 活动页"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 195,
+          "text": "完成入驻任务（关注 @meetmotes、置顶帖点赞评论）"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 196,
+          "text": "每天发 1 条原创 Motes 帖并 @meetmotes（每周最多 7 条计分）"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 197,
+          "text": "邀请好友（可选）"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 198,
+          "text": "截止前核对排行榜名次"
+        }
+      ],
+      "updatedAt": 1798075667468
+    },
+    {
       "category": "points",
       "chain": "Arbitrum（Omni）",
       "confirmed": true,
@@ -2398,7 +2416,7 @@
       "confirmed": true,
       "cost": "free",
       "deadlineAt": null,
-      "deadlineLabel": "Season 3 Titan Points 进行中，结束日待官方确认；首个月度（Month 1）于 2027-01-01 00:00 UTC 关闭；STRN 已于 2026-12-09 上线；12-18 起降低 STRN vesting 积分要求（S1 YT 免要求，S2 YT 按 50%、其他行为按 80% 计）",
+      "deadlineLabel": "Season 3 Titan Points 进行中，Month 1 于 2027-01-01 00:00 UTC 关闭；X Layer Pendle PT Boost 已结束，12-18 至 12-25 周分配全给 YT 持有人",
       "description": "Season 3 Titan Points 进行中，Month 1 于 2027-01-01 00:00 UTC 关闭；STRN 已于 2026-12-09 上线，12-18 起降低 vesting 积分要求（S1 YT 免要求、S2 YT 按 50%、其他按 80%）。支线：X Layer Pendle USDat 市场 PT Boost 已结束，12-18 至 12-25 当周 $37,500 激励全部给 YT 持有人。",
       "doneCount": 0,
       "favorite": false,
@@ -2480,7 +2498,7 @@
           "text": "确认登记状态显示成功"
         }
       ],
-      "updatedAt": 1797816384275
+      "updatedAt": 1798075667468
     },
     {
       "category": "claim",
@@ -2862,7 +2880,7 @@
       "confirmed": true,
       "cost": "free",
       "deadlineAt": null,
-      "deadlineLabel": "测试网进行中，快照暂定 2027 年 2 月底；矿工区块奖励 12-21 上线（75% 分给矿工），首轮原预计 12-22 09:30 UTC 自动发放，MinerBlockReward voucher 不保证兑换主网代币",
+      "deadlineLabel": "测试网进行中，快照暂定 2027 年 2 月底；首轮矿工区块奖励已于 2026-12-22 发放（6,220,800 张 voucher/2,069 账户），下一周期约 2026-12-24 04:00 UTC 关闭，voucher 不保证兑换主网代币",
       "description": "FLOP 测试网计分进行中。12-21 00:42 UTC（区块 1,729,879）起矿工区块奖励上线：每约 33 小时（86,400 区块）一周期，75% 区块奖励按已验证推理工作量自动分配并铸造 MinerBlockReward 凭证，首轮预计 12-22 09:30 UTC；凭证主网兑换取决于空投资格与反作弊审核，不保证。验证者宽限期已于 12-18 12:00 UTC 结束，节点需 v0.1.790。",
       "doneCount": 0,
       "favorite": false,
@@ -2947,7 +2965,7 @@
           "text": "定期查看官方 FAQ 更新（分配规则、快照高度）"
         }
       ],
-      "updatedAt": 1797989224189
+      "updatedAt": 1798075667468
     },
     {
       "category": "quest",
@@ -4278,7 +4296,7 @@
       "confirmed": false,
       "cost": "free",
       "deadlineAt": null,
-      "deadlineLabel": "TGE 原定 2026-12-17 首次 CEX 上线已过；截至 2026-12-23 仍未核到上币公告、交易对或领取开放，官方页面仍写 12-17、未宣布延期，测试网 Season 1 仍显示进行中",
+      "deadlineLabel": "原定 2026-12-17 首次 CEX 上线未核到；第三方 12-23 更新称上币推迟至 2027 年、日期待公布，官方分配页仍写 12-17 待同步，领取未开放",
       "description": "Elyon 激励测试网 Season 1：空投池 80M ELN（8%）、TGE 解锁 12%。官方代币经济学页仍标注 TGE/首次上所为 2026-12-17，但截至 12-22 未查到交易所上币公告、交易对或空投领取入口，官方亦未宣布延期；PTS 兑换率与快照日未公布。谨防假领取链接。",
       "doneCount": 0,
       "favorite": false,
@@ -4406,7 +4424,7 @@
           "text": "关注 Campaigns 栏副线任务"
         }
       ],
-      "updatedAt": 1797989224189
+      "updatedAt": 1798075667468
     },
     {
       "category": "points",
@@ -5488,6 +5506,201 @@
         }
       ],
       "updatedAt": 1797902798684
+    },
+    {
+      "category": "testnet",
+      "chain": null,
+      "confirmed": false,
+      "cost": "free",
+      "deadlineAt": null,
+      "deadlineLabel": "测试网结束日/快照日待官方确认（2027-02-05 为主网目标日，非截止日）",
+      "description": "Mono Labs 后量子 L1 公共测试网，2026-12-11 上线；官方 12-23 更新：测试网与上线参与池上调至 2,000 万 ROOT（创世总量 1 亿的 20%），无 ICO/预售。主网目标 2027-02-05，测试网结束日/快照日待官方确认。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 76,
+      "name": "IceRoot 测试网（ROOT 创世参与分配）",
+      "officialUrl": "https://iceroot.com/blog/introducing-iceroot",
+      "potential": null,
+      "prepItems": [
+        "专用测试钱包（绝不导入存真钱的助记词）",
+        "Discord 账号",
+        "电脑或安卓设备"
+      ],
+      "rewardNote": "参与池 2,000 万 ROOT，个人计分规则/上限待官方公布，不保证分配",
+      "riskItems": [
+        "参与不保证分配，计分规则/个人上限/绑定方式均未公布",
+        "测试币无价值、余额不带到主网，网络可能重置",
+        "新软件未公布审计结果"
+      ],
+      "slug": "iceroot-testnet",
+      "sourceName": "IceRoot 官方博客（12-23 更新）",
+      "sourceUrl": "https://iceroot.com/blog/introducing-iceroot",
+      "status": "active",
+      "steps": [
+        {
+          "body": "从官网 Downloads 下官方钱包（桌面/浏览器扩展/Android），新建专用测试钱包。",
+          "caution": "绝不导入存真钱的助记词；下载页完整链接待确认，只从官网进入。",
+          "id": 346,
+          "title": "准备：下官方钱包"
+        },
+        {
+          "body": "切 Public Testnet（链 ID 17668，据第三方指南待官方复核），复制 tice1 开头地址。",
+          "caution": null,
+          "id": 347,
+          "title": "切测试网拿地址"
+        },
+        {
+          "body": "进官方 Discord #faucet 频道领 tROOT（第三方指南写法 testnet 10 <地址>，每月上限 100，待官方复核）。",
+          "caution": null,
+          "id": 348,
+          "title": "领测试币"
+        },
+        {
+          "body": "做转账、资产创建、swap、time lock 等测试，在浏览器 scan.iceroot.com 查确认。",
+          "caution": null,
+          "id": 349,
+          "title": "做基础交互"
+        },
+        {
+          "body": "报 bug、提反馈、文档/社区贡献、验证者参与可能记账；保留记录等官方地址绑定公告。",
+          "caution": "官方尚未开放绑定，任何现在让你领 ROOT/绑地址/先付钱的页面都是假的。",
+          "id": 350,
+          "title": "做贡献并留记录"
+        }
+      ],
+      "symbol": null,
+      "taskCount": 5,
+      "tasks": [
+        {
+          "detail": null,
+          "done": false,
+          "id": 304,
+          "text": "建专用测试钱包"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 305,
+          "text": "领 tROOT 测试币"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 306,
+          "text": "完成转账等基础交互"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 307,
+          "text": "提交 bug/反馈"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 308,
+          "text": "关注官方地址绑定公告"
+        }
+      ],
+      "updatedAt": 1798075667468
+    },
+    {
+      "category": "testnet",
+      "chain": null,
+      "confirmed": false,
+      "cost": "free",
+      "deadlineAt": null,
+      "deadlineLabel": "测试网结束日待官方确认（主网封闭 Alpha 计划 2027 年 1 月）",
+      "description": "自建 L1 永续合约 DEX 公共测试网，2026-12-18 上线，12-22 官方新闻稿宣布融资并推广测试网。官方未宣布代币或空投，仅承诺活跃测试者优先考虑 2027 年 1 月主网封闭 Alpha 白名单，属投机型。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 78,
+      "name": "VPERP 公共测试网（空投待确认）",
+      "officialUrl": null,
+      "potential": null,
+      "prepItems": [
+        "EVM 钱包（专用测试钱包更佳）",
+        "邮箱（waitlist 可选）"
+      ],
+      "rewardNote": "空投待确认：无代币/空投承诺，仅白名单优先考虑",
+      "riskItems": [
+        "无代币/空投承诺，白名单只是优先考虑不保证名额",
+        "融资与交易量数字来自项目方新闻稿，未独立核实",
+        "测试币无价值"
+      ],
+      "slug": "vperp-testnet",
+      "sourceName": "BeInCrypto（VPERP 12-22 官方新闻稿）",
+      "sourceUrl": "https://beincrypto.com/vperp-15m-funding-quantum-resistant-dex-testnet/",
+      "status": "active",
+      "steps": [
+        {
+          "body": "从 vperp.io 进站选 Try testnet（完整链接待确认，手动输入），连钱包签名。",
+          "caution": "勿用不明推荐链接；推荐码须在首笔交易前绑定，是否绑定自行决定。",
+          "id": 355,
+          "title": "准备：进测试网连钱包"
+        },
+        {
+          "body": "点水龙头图标领 1,000 tUSDC（据 Airdrops.io 指南），约 30 秒到账。",
+          "caution": null,
+          "id": 356,
+          "title": "领测试币"
+        },
+        {
+          "body": "把 tUSDC 从 Spot 转到 Perps 余额。",
+          "caution": null,
+          "id": 357,
+          "title": "划转到 Perps"
+        },
+        {
+          "body": "挂一笔远离现价的限价单再撤单（官方点名希望测试），再开/平一笔小仓位查成交与手续费记录。",
+          "caution": null,
+          "id": 358,
+          "title": "做交易测试"
+        },
+        {
+          "body": "用同一钱包登记主网 waitlist；发现 bug 用站内反馈按钮提交。",
+          "caution": null,
+          "id": 359,
+          "title": "登记 waitlist 并反馈"
+        }
+      ],
+      "symbol": null,
+      "taskCount": 5,
+      "tasks": [
+        {
+          "detail": null,
+          "done": false,
+          "id": 312,
+          "text": "领 1,000 tUSDC"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 313,
+          "text": "挂单/撤单测试"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 314,
+          "text": "开平仓测试"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 315,
+          "text": "登记主网 waitlist"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 316,
+          "text": "提交 bug 反馈"
+        }
+      ],
+      "updatedAt": 1798075667468
     },
     {
       "category": "quest",
@@ -7011,6 +7224,67 @@
         }
       ],
       "updatedAt": 1797989224189
+    },
+    {
+      "category": "claim",
+      "chain": "Binance Alpha",
+      "confirmed": true,
+      "cost": "mixed",
+      "deadlineAt": 1798020000000,
+      "deadlineLabel": "已结束：2026-12-22 10:00 UTC 开放领取，24 小时确认窗已于 2026-12-23 10:00 UTC 关闭，未确认视为放弃",
+      "description": "Binance Wallet 公告：Alpha 第三轮 Unibase（UB）空投 2026-12-22 10:00 UTC 开放领取，起始门槛 242 Alpha 积分、每人 382 UB、先到先得，池子未领完时门槛每 5 分钟降 5 分；领取消耗 15 Alpha 积分，须在 24 小时内在 Alpha 活动页确认，逾期作废。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 75,
+      "name": "Binance Alpha Unibase（UB）第三轮空投",
+      "officialUrl": null,
+      "potential": 3,
+      "prepItems": [
+        "已完成 KYC 的 Binance 账号与 Binance Wallet",
+        "查看自己 Alpha 积分余额是否达到当前门槛"
+      ],
+      "rewardNote": "每人 382 UB，消耗 15 Alpha 积分；起始门槛 242 分、每 5 分钟降 5 分（池子有余时）",
+      "riskItems": [
+        "先到先得，池子可能已领完",
+        "Alpha 资产波动大、不保证上所",
+        "只在官方 App 内操作，站外链接多为钓鱼"
+      ],
+      "slug": "binance-alpha-unibase-round-3",
+      "sourceName": "Odaily（引 Binance Wallet 官方公告）",
+      "sourceUrl": "https://m.odaily.com.cn/en/newsflash/549859",
+      "status": "ended",
+      "steps": [
+        {
+          "body": "只在官方 Binance App 的 Alpha Events/活动页找 Unibase 第三轮活动，核对当前积分门槛与剩余池子。",
+          "caution": "不要点 X 评论区/私信的领取链接，Alpha 领取只在 App 内。",
+          "id": 344,
+          "title": "在 Binance App 内打开 Alpha 活动页"
+        },
+        {
+          "body": "达到门槛后点领取并确认（消耗 15 Alpha 积分），须在 2026-12-23 10:00 UTC 前完成确认。",
+          "caution": "先到先得，门槛下降不保证池子还有货；积分花掉不退。",
+          "id": 345,
+          "title": "确认领取"
+        }
+      ],
+      "symbol": "UB",
+      "taskCount": 2,
+      "tasks": [
+        {
+          "detail": "起始 242 分，每 5 分钟降 5 分",
+          "done": false,
+          "id": 302,
+          "text": "查 Alpha 积分与当前门槛"
+        },
+        {
+          "detail": "消耗 15 积分，12-23 10:00 UTC 前确认",
+          "done": false,
+          "id": 303,
+          "text": "在 App 内确认领取 382 UB"
+        }
+      ],
+      "updatedAt": 1798075667468
     },
     {
       "category": "testnet",
