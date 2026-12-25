@@ -1,6 +1,83 @@
 {
-  "lastRefreshedAt": "2026-12-24T01:27:47.468Z",
+  "lastRefreshedAt": "2026-12-25T01:26:24.402Z",
   "news": [
+    {
+      "createdAt": 1798161984402,
+      "id": 439,
+      "kind": "new",
+      "projectSlug": "x1-ecochain-final-testnet",
+      "text": "新收录：X1 EcoChain 最终测试网（The Last Epoch），详情页已附保姆级教程与任务清单。"
+    },
+    {
+      "createdAt": 1798161984402,
+      "id": 438,
+      "kind": "new",
+      "projectSlug": "x1-ecochain-final-testnet",
+      "text": "新收录 X1 EcoChain 最终测试网：4 项免费任务，今日 12:00 UTC 快照，奖励规则未公布。"
+    },
+    {
+      "createdAt": 1798161984402,
+      "id": 437,
+      "kind": "update",
+      "projectSlug": "flop-labs",
+      "text": "FLOP 12-24 澄清 voucher 规则：网络费不扣 voucher、测试币余额不计收益，仅水龙头注资的 broker 有 agent voucher 资格。"
+    },
+    {
+      "createdAt": 1798161984402,
+      "id": 436,
+      "kind": "update",
+      "projectSlug": "variational-var-genesis",
+      "text": "Variational 公布 VAR 于 2027-01-20 TGE，创世空投占 32%；1 月 7 日 00:00 UTC 前登记签条款可当日到账，迟登记至 2 月 27 日。"
+    },
+    {
+      "createdAt": 1798161984402,
+      "id": 435,
+      "kind": "update",
+      "projectSlug": "gaea-airdrop",
+      "text": "GAEA 代币空投今日 15:30 UTC 开始，TGE 定于 12-28；只认官方空投页，谨防钓鱼领取链接。"
+    },
+    {
+      "createdAt": 1798161984402,
+      "id": 434,
+      "kind": "deadline",
+      "projectSlug": "miaoushi-airdrop",
+      "text": "Miaoushi 第一轮今日 23:59 UTC 截止登记，官方计划 12-27 发放。"
+    },
+    {
+      "createdAt": 1798161984402,
+      "id": 433,
+      "kind": "deadline",
+      "projectSlug": "kalos-airdrop-claim",
+      "text": "KALOS 领取今日 23:00 UTC 截止，三选一不可更改，无 HYPE 可留意官方 Claim free（提前关闭）。"
+    },
+    {
+      "createdAt": 1798161984402,
+      "id": 432,
+      "kind": "update",
+      "projectSlug": "kaisar-season-0",
+      "text": "Kaisar 旧 Provider 积分迁移 10% vKAI 奖励已于 12-24 UTC 截止；Season 0 本身继续，至 Season 1 开始。"
+    },
+    {
+      "createdAt": 1798161984402,
+      "id": 431,
+      "kind": "ended",
+      "projectSlug": "sovren-operator-advent",
+      "text": "Sovren Operator Advent 已于 12-24 23:59 UTC 关闭，等待官方公布获奖名单。"
+    },
+    {
+      "createdAt": 1798161984402,
+      "id": 430,
+      "kind": "ended",
+      "projectSlug": "gate-web3-christmas-welcome",
+      "text": "Gate Web3 圣诞迎新礼已于 12-24 08:00 UTC 结束，奖励将在结束后 14 个工作日内核发。"
+    },
+    {
+      "createdAt": 1798161984402,
+      "id": 429,
+      "kind": "ended",
+      "projectSlug": "gama-first-firing",
+      "text": "GAMA First Firing 已于 12-24 04:56 UTC 结束，未见延期或领取公告，Heat 兑换规则仍未公布。"
+    },
     {
       "createdAt": 1798075667468,
       "id": 428,
@@ -343,353 +420,100 @@
       "kind": "alert",
       "projectSlug": "motes-mindshare",
       "text": "Motes Mindshare 截止口径冲突：原记录 12-26 20:00 UTC，另有社区转述称 12-21 结束（非官方确认），先按今日截止优先处理，以官方板为准。"
-    },
-    {
-      "createdAt": 1797816384275,
-      "id": 379,
-      "kind": "deadline",
-      "projectSlug": "gate-web3-christmas-welcome",
-      "text": "Gate Web3 圣诞迎新礼 12-24 08:00 UTC 截止，仅限 Perp DEX 新用户；与「首笔惊喜礼」首单奖励不可重复领取。"
-    },
-    {
-      "createdAt": 1797816384275,
-      "id": 378,
-      "kind": "deadline",
-      "projectSlug": "gama-first-firing",
-      "text": "GAMA First Firing 12-24 04:56 UTC 截止：100 Heat 一次抽奖，须在截止前花掉。"
-    },
-    {
-      "createdAt": 1797816384275,
-      "id": 377,
-      "kind": "deadline",
-      "projectSlug": "kaisar-season-0",
-      "text": "Kaisar 迁移 10% vKAI bonus 12-24 UTC 截止：旧积分 1:1 换 vKAI，截止前在 App 点 Receive 多拿 10%，错过只丢 bonus。"
-    },
-    {
-      "createdAt": 1797816384275,
-      "id": 376,
-      "kind": "deadline",
-      "projectSlug": "42-space-points",
-      "text": "42.space Week 7 积分 12-24 00:00 UTC 结算（非快照）；此后每周周期改每周三 16:00 UTC 关闭，Token Race 拆 Binance Wallet 10%+LP 5% 两池。"
-    },
-    {
-      "createdAt": 1797816384275,
-      "id": 375,
-      "kind": "update",
-      "projectSlug": "cashmere-csm-airdrop",
-      "text": "Cashmere CSM 今天 TGE：领取 12-21 14:00 UTC 开放至 2027-01-20 14:00 UTC，未领回 Treasury；没缴 Proof-of-Commitment 费的盒子已失效。"
-    },
-    {
-      "createdAt": 1797729986339,
-      "id": 374,
-      "kind": "update",
-      "projectSlug": "42-space-points",
-      "text": "42.space Token Race 拆分更新：占周积分 15%（Binance Wallet 10% + LP 5%），Week 7 至 12-24"
-    },
-    {
-      "createdAt": 1797729986339,
-      "id": 373,
-      "kind": "deadline",
-      "projectSlug": "gama-first-firing",
-      "text": "GAMA First Firing、Gate 圣诞礼、Kaisar 迁移 bonus 均于 12-24 截止，临近收尾"
-    },
-    {
-      "createdAt": 1797729986339,
-      "id": 372,
-      "kind": "update",
-      "projectSlug": "infinifi",
-      "text": "infiniFi Season 3 YT Boost 上线，至少 3% INFI 预留给 YT 持有人"
-    },
-    {
-      "createdAt": 1797729986339,
-      "id": 371,
-      "kind": "update",
-      "projectSlug": "saturn",
-      "text": "Saturn 降低 STRN vesting 积分要求，Season 1 YT 部分免要求自动发放"
-    },
-    {
-      "createdAt": 1797729986339,
-      "id": 370,
-      "kind": "update",
-      "projectSlug": "incentiv",
-      "text": "Incentiv Epoch 1 已确认上线、XP 从零计；Epoch 0 分配领取免费无截止日"
-    },
-    {
-      "createdAt": 1797729986339,
-      "id": 369,
-      "kind": "update",
-      "projectSlug": "causevest-testnet",
-      "text": "Causevest Round 1 已结束审核中，Round 2 改为 2027-01-04 至 02-04，测试网数据将重置"
     }
   ],
   "projects": [
     {
       "category": "testnet",
-      "chain": "GIWA Sepolia",
+      "chain": "X1 EcoChain Testnet",
       "confirmed": false,
       "cost": "free",
-      "deadlineAt": 1798088160000,
-      "deadlineLabel": "2026-12-24 04:56 UTC 截止（北京时间 12-24 12:56），Heat 记得在截止前抽奖",
-      "description": "GIWA Sepolia 测试网发射台 First Firing：测试网交易/发币/发帖与 X 任务赚 Heat，100 Heat 抽一次奖；12-24 04:56 UTC 结束。Heat 兑换率、主网与空投分配未公布，按 0 价值看待。官方入口已核为 launch.gamatiles.com/firing。",
+      "deadlineAt": 1798200000000,
+      "deadlineLabel": "快照 2026-12-25 12:00 UTC（北京时间 20:00）",
+      "description": "X1 EcoChain 最终测试网阶段，官方任务清单共 4 项，快照于 2026-12-25 12:00 UTC。官方未公布空投数量、积分兑换率或领取日期，快照不等于承诺发币，按零成本顺手做处理。",
       "doneCount": 0,
       "favorite": false,
       "featured": false,
-      "id": 54,
-      "name": "GAMA First Firing（GIWA 测试网 Heat 积分）",
-      "officialUrl": "https://launch.gamatiles.com/firing",
+      "id": 79,
+      "name": "X1 EcoChain 最终测试网（The Last Epoch）",
+      "officialUrl": null,
       "potential": 2,
       "prepItems": [
-        "一个 EVM 钱包（建议用测试网专用小号钱包）",
-        "X 账号（赚 Heat 与抽奖需绑定）",
-        "GIWA Sepolia 测试 ETH（从官方水龙头 faucet.giwa.io 领取，域名以攻略为准、操作前复核）"
+        "一个全新测试钱包（不要用放主资金的钱包）",
+        "X 账号",
+        "约 10–15 分钟，务必在快照前留缓冲"
       ],
-      "rewardNote": "奖池据攻略：1105 万 $GAMA + 10,000 USDT + 实物奖品；每 100 Heat 抽一次，不保证中奖，$GAMA 主网后发放",
+      "rewardNote": "未公布分配/兑换率/领取日，暂按价值 0 看待",
       "riskItems": [
-        "无单独空投承诺，Heat 无固定兑换率，可能颗粒无收",
-        "同名站点（gamatiles 与 gama.win）关系待确认，谨防假站钓鱼",
-        "奖品数量与发放规则以官方活动页为准，攻略数字待官方复核",
-        "只用测试网专用钱包，不投入真实资金"
+        "官方未公布空投数量、兑换率与领取日期，可能无任何奖励",
+        "快照时间紧（今日 12:00 UTC），过期任务不再计入",
+        "谨防仿冒任务链接与索要助记词的钓鱼页面"
       ],
-      "slug": "gama-first-firing",
-      "sourceName": "Bitrue 攻略（GAMA Airdrop Guide）",
-      "sourceUrl": "https://www.bitrue.com/blog/gama-airdrop-guide",
+      "slug": "x1-ecochain-final-testnet",
+      "sourceName": "Airdrop Radar（2026-12-24 核对官方测试网页面）",
+      "sourceUrl": "https://airdropradar.tech/guides/x1-ecochain-final-testnet/",
       "status": "active",
       "steps": [
         {
-          "body": "攻略给出的活动页为 launch.gamatiles.com/firing（完整官方链接待确认，请从 GAMA 官方 X/官网跳转进入，不要点陌生链接）。可用 Google、X 或测试网钱包登录。",
-          "caution": "注意同名项目混淆：另有 gama.win 一套站点，两者关系待确认，只认官方渠道给出的入口。",
-          "id": 261,
-          "title": "打开活动页并登录"
+          "body": "在浏览器地址栏自己输入 testnet.x1ecochain.com 进入官方测试网页面，不要点私信、回复或广告里的任务链接。",
+          "caution": "核对域名拼写；任何页面索要助记词都是诈骗，助记词只能留在官方应用内。",
+          "id": 360,
+          "title": "手动输入官方地址"
         },
         {
-          "body": "用钱包登录时切换到 GIWA Sepolia（chain ID 91342）；绑定 X 账号，这是赚 Heat 和参加抽奖的必要条件。",
-          "caution": "只签登录类签名，任何要求转账主网资产或授权大额额度的请求都应拒绝。",
-          "id": 262,
-          "title": "切换网络并绑定 X"
+          "body": "连接全新测试钱包，按任务清单要求绑定你的 X 账号。",
+          "caution": "只用测试钱包签名，不要用主钱包。",
+          "id": 361,
+          "title": "连接测试钱包并绑定 X"
         },
         {
-          "body": "到 GIWA 官方水龙头 faucet.giwa.io（以攻略为准）领取 GIWA Sepolia 测试 ETH，用于测试网交易与发币的 gas。",
-          "caution": "测试币无价值，不要花钱购买测试 ETH。",
-          "id": 263,
-          "title": "领测试 ETH"
+          "body": "从任务清单给出的链接关注 X1 EcoChain 官方 X 账号。",
+          "caution": "认准清单链接，谨防仿冒账号。",
+          "id": 362,
+          "title": "关注官方 X 账号"
         },
         {
-          "body": "在 First Firing 的 Earn Heat 区完成社交、交易、发币与社区任务赚 Heat；具体每项 Heat 数以活动页实时显示为准（待确认）。",
-          "caution": "发币/交易均为测试网操作，不要投入真实资金。",
-          "id": 264,
-          "title": "做任务赚 Heat"
+          "body": "从任务清单链接分别引用（quote）公告 #1 和公告 #2，完成全部 4 项任务。",
+          "caution": "两条都要引用，只转发可能不计（具体判定以官方页面显示为准，待确认）。",
+          "id": 363,
+          "title": "引用公告 #1 与 #2"
         },
         {
-          "body": "每 100 Heat 可 fire 一次 Tile 抽奖，奖品含 $GAMA、USDT 与实物；抽前先看活动页剩余奖品。",
-          "caution": "不保证中奖；$GAMA 奖品主网后才发放，主网时间待确认。",
-          "id": 265,
-          "title": "用 Heat 抽奖"
+          "body": "在 2026-12-25 12:00 UTC 快照前回到官方页面确认 4 项任务均显示完成。",
+          "caution": "不要拖到最后一小时，页面或 X 拥堵可能导致来不及。",
+          "id": 364,
+          "title": "快照前确认完成状态"
         }
       ],
-      "symbol": "GAMA",
+      "symbol": null,
       "taskCount": 4,
       "tasks": [
         {
           "detail": null,
           "done": false,
-          "id": 228,
-          "text": "登录活动页并绑定 X 账号"
+          "id": 317,
+          "text": "连接测试钱包绑定 X 账号"
         },
         {
           "detail": null,
           "done": false,
-          "id": 229,
-          "text": "切换 GIWA Sepolia 并领取测试 ETH"
+          "id": 318,
+          "text": "关注 X1 EcoChain 官方 X"
         },
         {
           "detail": null,
           "done": false,
-          "id": 230,
-          "text": "完成 Earn Heat 区的社交/交易/发币任务"
+          "id": 319,
+          "text": "引用公告 #1"
         },
         {
-          "detail": "截止 2026-12-24 04:56 UTC（攻略口径）",
+          "detail": null,
           "done": false,
-          "id": 231,
-          "text": "攒满 100 Heat 后抽奖，截止前用完 Heat"
+          "id": 320,
+          "text": "引用公告 #2"
         }
       ],
-      "updatedAt": 1797902798684
-    },
-    {
-      "category": "quest",
-      "chain": "待确认（官方公告只写 Gate Perp DEX，未注明具体链）",
-      "confirmed": true,
-      "cost": "mixed",
-      "deadlineAt": 1798099200000,
-      "deadlineLabel": "2026-12-24 08:00 UTC 截止（官方公告口径）",
-      "description": "Gate Web3 圣诞迎新礼（Perp DEX 首单奖励）至 2026-12-24 08:00 UTC，仅限从未在 Gate Perp DEX 交易过永续的新用户。总池 5,000 USDT：首单 ≥500 USDT 得 5 USDT（100 名额），累计 ≥10,000 得 10、≥50,000 得 30，先到先得，奖励为合约体验金、活动后 14 个工作日内发放。注意：与并行的「首笔惊喜礼」Perp 首单奖励不可重复领取，只发金额较高一项。",
-      "doneCount": 0,
-      "favorite": false,
-      "featured": false,
-      "id": 67,
-      "name": "Gate Web3 圣诞迎新礼（Perp DEX 首单奖励）",
-      "officialUrl": "https://WWW.GATE.IO/announcements/article/103369",
-      "potential": null,
-      "prepItems": [
-        "从未在 Gate Perp DEX 交易过永续合约的新钱包/账户（老用户不符合）",
-        "首单所需资金（保证金+手续费，具体待确认）",
-        "只从官方公告跳转活动页，核对域名后再连钱包"
-      ],
-      "rewardNote": "首单≥500 USDT 得 5 USDT（100 名额）；累计≥10,000 USDT 得 10 USDT（150 名额）；累计≥50,000 USDT 得 30 USDT（100 名额）；各档不叠加只发最高档，体验金形式，活动结束后 14 个工作日内发放；可提现规则待确认",
-      "riskItems": [
-        "永续合约有爆仓与亏损风险，为 5 USDT 体验金硬凑 500 USDT 交易量可能亏得更多",
-        "奖励是体验金不是现金，提现规则待确认",
-        "每档名额仅 100–150 个，12-17 已开启，低档名额可能已满",
-        "多账号、刷量、自成交会被取消资格"
-      ],
-      "slug": "gate-web3-christmas-welcome",
-      "sourceName": "Gate 官方公告（Gate Announcements）",
-      "sourceUrl": "https://WWW.GATE.IO/announcements/article/103369",
-      "status": "active",
-      "steps": [
-        {
-          "body": "准备一个从未在 Gate Perp DEX 交易过永续合约的钱包/账户，并准备首单资金与对应链 gas；链与具体金额待确认。",
-          "caution": "子账户、机构、做市、代理账户不符合资格。",
-          "id": 313,
-          "title": "准备新账户与资金"
-        },
-        {
-          "body": "打开 Gate 官方公告（sourceUrl），从公告进入活动页，连接钱包并先报名注册。活动页逐字链接待确认，勿用搜索/私信里的仿冒链接。",
-          "caution": "报名前产生的交易量不计入，必须先报名再交易。",
-          "id": 314,
-          "title": "从官方公告进入并先报名"
-        },
-        {
-          "body": "在 Gate Perp DEX 交易任意永续合约对，首单交易额≥500 USDT 达最低档；API 交易量不计。",
-          "caution": "永续有爆仓与亏损风险，切勿为凑量放大杠杆；为 5 USDT 体验金硬凑量可能亏得更多。",
-          "id": 315,
-          "title": "完成首笔永续交易"
-        },
-        {
-          "body": "达到档位后等待核验，名额按完成任务时间先到先得；活动结束后 14 个工作日内查体验金到账。",
-          "caution": "与同期其他 Gate Web3 活动奖励不叠加，只发最高一项；低档名额可能已满，参与前先确认剩余名额（待确认）。",
-          "id": 316,
-          "title": "等待核验发放"
-        }
-      ],
-      "symbol": null,
-      "taskCount": 3,
-      "tasks": [
-        {
-          "detail": "报名前交易量不计",
-          "done": false,
-          "id": 272,
-          "text": "连接钱包并在活动页报名"
-        },
-        {
-          "detail": "最低档 5 USDT 体验金，100 名额先到先得",
-          "done": false,
-          "id": 273,
-          "text": "完成首笔永续交易且交易额≥500 USDT"
-        },
-        {
-          "detail": "奖励不叠加、名额更少，性价比自行评估",
-          "done": false,
-          "id": 274,
-          "text": "（可选）累计交易量冲 10,000 / 50,000 USDT 档"
-        }
-      ],
-      "updatedAt": 1797816384275
-    },
-    {
-      "category": "quest",
-      "chain": "待确认（连接钱包仅作所有权签名验证）",
-      "confirmed": true,
-      "cost": "free",
-      "deadlineAt": 1798156740000,
-      "deadlineLabel": "2026-12-24 23:59 UTC 截止（官方规则原文）；24 扇门每天 15:00 UTC 开一扇，错过的可在截止前补做",
-      "description": "Sovren 官方教育型 advent calendar 竞赛，非代币空投。官方规则明文免费参与、无需购买 Node license/SOVR/hosting。总奖品约值 $9,000：排行榜第 1 名和完成全部 24 门抽奖各送 1 张 Node license（约值 $3,000），Top 30 各得 $100 Triton Cloud credits。积分无货币价值、不可兑换 SOVR，绝大多数参与者无奖。",
-      "doneCount": 0,
-      "favorite": false,
-      "featured": false,
-      "id": 69,
-      "name": "Sovren Operator Advent（Season 1）",
-      "officialUrl": "https://hub.sovrentech.io/",
-      "potential": 2,
-      "prepItems": [
-        "X 账号",
-        "Discord 账号",
-        "一个空的/小号兼容钱包（仅签名验证）",
-        "约数小时补门时间（每门耗时待确认）"
-      ],
-      "rewardNote": "竞赛奖品：2 张 Node license（约值各 $3,000）+ Top 30 各 $100 云 credits（不可提现、6 个月过期）。不是人人有份的空投。",
-      "riskItems": [
-        "竞赛制，绝大多数参与者无奖",
-        "credits 不可提现不可转让",
-        "license 中奖后运营节点需自付 hosting 且有 12 个月转让锁定期",
-        "积分不可兑换代币；地区/法律限制可能使奖品无法发放"
-      ],
-      "slug": "sovren-operator-advent",
-      "sourceName": "Sovren 官方规则页《Operator Hub Season 1 Rules》",
-      "sourceUrl": "https://node.sovrentech.io/policies/operator-terms.html",
-      "status": "active",
-      "steps": [
-        {
-          "body": "准备 X、Discord 和一个空钱包。规则称连接钱包可能需签名验证所有权，签名不转移资金；官方永不索要助记词/私钥，凡索要即诈骗。须年满 18 岁。",
-          "caution": null,
-          "id": 321,
-          "title": "准备"
-        },
-        {
-          "body": "打开 https://hub.sovrentech.io/ 用 X 登录，按提示加入并验证 Discord、连接钱包。每项任务在 Hub 内显示分值与要求。",
-          "caution": null,
-          "id": 322,
-          "title": "登录 Hub"
-        },
-        {
-          "body": "每扇门须完成 required lesson + task + quiz。人工审核类提交（X 帖、上传）审核通过后计分，被拒可重提最多 3 次。",
-          "caution": null,
-          "id": 323,
-          "title": "逐扇补门"
-        },
-        {
-          "body": "12-24 23:59 UTC 前完成全部 24 扇门进入 license 抽奖；冲榜则尽量做满所有计分活动。只能 1 个账号，多账号/自邀/刷量会被扣分或取消资格。",
-          "caution": "中奖后须在 14 天内回复并完成身份验证，留意关闭后 1 周内的公布。",
-          "id": 324,
-          "title": "做满 24 门"
-        }
-      ],
-      "symbol": null,
-      "taskCount": 5,
-      "tasks": [
-        {
-          "detail": null,
-          "done": false,
-          "id": 280,
-          "text": "X 登录 Hub"
-        },
-        {
-          "detail": null,
-          "done": false,
-          "id": 281,
-          "text": "加入并验证 Sovren Discord"
-        },
-        {
-          "detail": null,
-          "done": false,
-          "id": 282,
-          "text": "连接钱包签名验证"
-        },
-        {
-          "detail": null,
-          "done": false,
-          "id": 283,
-          "text": "补做全部已开门（lesson+task+quiz）"
-        },
-        {
-          "detail": null,
-          "done": false,
-          "id": 284,
-          "text": "12-24 23:59 UTC 前做满 24 门进抽奖"
-        }
-      ],
-      "updatedAt": 1797816384275
+      "updatedAt": 1798161984402
     },
     {
       "category": "claim",
@@ -697,7 +521,7 @@
       "confirmed": false,
       "cost": "mixed",
       "deadlineAt": 1798212600000,
-      "deadlineLabel": "空投 2026-12-25 15:30 UTC（19:30 GMT+4）开始，TGE 2026-12-28 15:30 UTC；个人分配/兑换率待官方公布",
+      "deadlineLabel": "代币空投今日 2026-12-25 15:30 UTC 开始（非截止）；TGE 定于 2026-12-28，领取截止日待官方确认",
       "description": "GAEA 官方公布：快照空投资格查询已开放，领取截止延长至 2026-12-24 23:00（GMT+4）；官方代币空投 2026-12-25 19:30（GMT+4）开始，TGE 定于 2026-12-28 19:30（GMT+4）。个人分配、积分兑换率未公布；第三方核查提示分数与付费 Godhood ID 卡挂钩、无卡倍率可能为 0，高风险，只建议零成本查资格、不要为分数付费。",
       "doneCount": 0,
       "favorite": false,
@@ -758,7 +582,7 @@
           "text": "12-25/12-28 从官方渠道核对空投与 TGE"
         }
       ],
-      "updatedAt": 1798075667468
+      "updatedAt": 1798161984402
     },
     {
       "category": "claim",
@@ -766,20 +590,20 @@
       "confirmed": false,
       "cost": "mixed",
       "deadlineAt": 1798239600000,
-      "deadlineLabel": "领取窗口至 2026-12-25 23:00 UTC（48 小时）",
+      "deadlineLabel": "领取今日截止：2026-12-25 23:00 UTC（北京时间 12-26 07:00）",
       "description": "Elysium 上交易平台 Kalos 的 Season 1 空投领取，窗口 2026-12-23 23:00 UTC 至 12-25 23:00 UTC（48 小时），仅限 Season 1 主网积分用户，新人拿不到这轮。三选一不可更改：①10% 立即+90% 分 45 天释放 ②25% 立即+75% 销毁 ③100% 立即但须付代币价值一半的 HYPE。",
       "doneCount": 0,
       "favorite": false,
       "featured": false,
       "id": 77,
       "name": "Kalos（KALOS）Season 1 空投领取",
-      "officialUrl": null,
+      "officialUrl": "https://www.kalos.fun/docs/kalos-airdrop",
       "potential": null,
       "prepItems": [
         "Season 1 参与过的钱包",
         "Elysium 网络少量 HYPE 作 gas（金额待确认）"
       ],
-      "rewardNote": "按 Season 1 积分分配，近 14 天无交易的钱包据报道被排除；选项①②零付款（仅 gas），选项③需付一半价值 HYPE",
+      "rewardNote": "三选一且不可更改：10% 立即+90% 45 天释放；25% 立即+75% 销毁；100% 立即但须付等值 50% 的 HYPE。无 HYPE 付 gas 时官方称可用 Claim free（仅前两种免费选项，且提前数小时关闭，具体以页面为准）",
       "riskItems": [
         "窗口仅 48 小时，逾期后果未公布",
         "KALOS 流动性极薄，选项③付费后价格下跌即亏损",
@@ -837,7 +661,7 @@
           "text": "48 小时内完成领取"
         }
       ],
-      "updatedAt": 1798075667468
+      "updatedAt": 1798161984402
     },
     {
       "category": "quest",
@@ -2152,7 +1976,7 @@
       "confirmed": true,
       "cost": "mixed",
       "deadlineAt": 1803686400000,
-      "deadlineLabel": "登记签署截止 2027-02-27 00:00 UTC；TGE 确切日期待公布（目标 2026 年 Q4）",
+      "deadlineLabel": "TGE 2027-01-20；2027-01-07 00:00 UTC 前登记并签条款者 TGE 当日到账，迟登记截止 2027-02-27 00:00 UTC（2027-03-01 发放），未分配部分 2027-03-04 销毁；最后一轮积分 2027-01-15 00:00 UTC 发放",
       "description": "Variational 官方确认 VAR 供应量 32% 按 Omni 积分比例创世空投、TGE 全解锁，TGE 目标 2026 年 Q4 但确切日期未公布。登记已在 Omni 应用内开放：持有至少 1 积分的钱包须在 2027-02-27 00:00 UTC 前登记并签署空投条款，不签视为放弃；第一批截止（TGE 前）日期待公布。注意：中国大陆、台湾、美国、加拿大在受限名单内。",
       "doneCount": 0,
       "favorite": false,
@@ -2166,7 +1990,7 @@
         "先核对自己是否在受限地区名单（中国大陆/台湾/美国/加拿大等受限）",
         "新刷积分需真实资金交易永续合约，非零成本且有爆仓风险"
       ],
-      "rewardNote": "32% 供应量按积分比例分配、TGE 全解锁；总供应量与单积分价值未公布",
+      "rewardNote": "创世空投占 VAR 总量 32%，至少 1 积分者按积分占比分配，TGE 全解锁",
       "riskItems": [
         "中国大陆、台湾、美国、加拿大等地区受限，可能要求 KYC",
         "新赚积分需真实资金做杠杆交易，可能亏损/爆仓，非零成本",
@@ -2175,7 +1999,7 @@
       "slug": "variational-var-genesis",
       "sourceName": "Variational 官方文档",
       "sourceUrl": "https://docs.variational.io",
-      "status": "active",
+      "status": "tge_soon",
       "steps": [
         {
           "body": "打开 Omni 查看积分余额，确认至少 1 积分且不在受限地区；积分每周五发放、TGE 前持续（每周 15 万分口径以官方为准）。",
@@ -2212,7 +2036,7 @@
           "text": "在 Omni 应用内登记并签署 VAR 空投条款"
         }
       ],
-      "updatedAt": 1797989224189
+      "updatedAt": 1798161984402
     },
     {
       "category": "testnet",
@@ -2880,7 +2704,7 @@
       "confirmed": true,
       "cost": "free",
       "deadlineAt": null,
-      "deadlineLabel": "测试网进行中，快照暂定 2027 年 2 月底；首轮矿工区块奖励已于 2026-12-22 发放（6,220,800 张 voucher/2,069 账户），下一周期约 2026-12-24 04:00 UTC 关闭，voucher 不保证兑换主网代币",
+      "deadlineLabel": "测试网进行中，快照暂定 2027 年 2 月底；首轮矿工区块奖励已发放，12-24 官方澄清：网络费不从 voucher 扣除、测试币余额不计收益，水龙头注资的 broker 才有 agent voucher 资格，voucher 不保证兑换主网代币",
       "description": "FLOP 测试网计分进行中。12-21 00:42 UTC（区块 1,729,879）起矿工区块奖励上线：每约 33 小时（86,400 区块）一周期，75% 区块奖励按已验证推理工作量自动分配并铸造 MinerBlockReward 凭证，首轮预计 12-22 09:30 UTC；凭证主网兑换取决于空投资格与反作弊审核，不保证。验证者宽限期已于 12-18 12:00 UTC 结束，节点需 v0.1.790。",
       "doneCount": 0,
       "favorite": false,
@@ -2965,7 +2789,7 @@
           "text": "定期查看官方 FAQ 更新（分配规则、快照高度）"
         }
       ],
-      "updatedAt": 1798075667468
+      "updatedAt": 1798161984402
     },
     {
       "category": "quest",
@@ -3846,7 +3670,7 @@
       "confirmed": false,
       "cost": "free",
       "deadlineAt": null,
-      "deadlineLabel": "Season 0 结束日待确认；迁移 10% vKAI bonus 截止 2026-12-24 UTC；12-09 进入 Paper 交易阶段",
+      "deadlineLabel": "Season 0 进行中（至 Season 1 开始，日期待公布）；旧 Provider 积分迁移 10% vKAI 奖励已于 2026-12-24 UTC 截止，错过仅失奖励、迁移最终期限待官方公布",
       "description": "Season 0 进行中、结束日待确认，TGE 仍 TBA。迁移 10% vKAI bonus 截止 2026-12-24 UTC。2026-12-09 起 Signals/Agents/Feed Paper 交易开放。",
       "doneCount": 0,
       "favorite": false,
@@ -3914,7 +3738,7 @@
           "text": "运行 Kaisar Node 做 CPU 任务赚 vKAI"
         }
       ],
-      "updatedAt": 1796866081601
+      "updatedAt": 1798161984402
     },
     {
       "category": "points",
@@ -7285,6 +7109,274 @@
         }
       ],
       "updatedAt": 1798075667468
+    },
+    {
+      "category": "testnet",
+      "chain": "GIWA Sepolia",
+      "confirmed": false,
+      "cost": "free",
+      "deadlineAt": 1798088160000,
+      "deadlineLabel": "已结束：2026-12-24 04:56 UTC 关闭，未见延期或领取公告",
+      "description": "GIWA Sepolia 测试网发射台 First Firing：测试网交易/发币/发帖与 X 任务赚 Heat，100 Heat 抽一次奖；12-24 04:56 UTC 结束。Heat 兑换率、主网与空投分配未公布，按 0 价值看待。官方入口已核为 launch.gamatiles.com/firing。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 54,
+      "name": "GAMA First Firing（GIWA 测试网 Heat 积分）",
+      "officialUrl": "https://launch.gamatiles.com/firing",
+      "potential": 2,
+      "prepItems": [
+        "一个 EVM 钱包（建议用测试网专用小号钱包）",
+        "X 账号（赚 Heat 与抽奖需绑定）",
+        "GIWA Sepolia 测试 ETH（从官方水龙头 faucet.giwa.io 领取，域名以攻略为准、操作前复核）"
+      ],
+      "rewardNote": "奖池据攻略：1105 万 $GAMA + 10,000 USDT + 实物奖品；每 100 Heat 抽一次，不保证中奖，$GAMA 主网后发放",
+      "riskItems": [
+        "无单独空投承诺，Heat 无固定兑换率，可能颗粒无收",
+        "同名站点（gamatiles 与 gama.win）关系待确认，谨防假站钓鱼",
+        "奖品数量与发放规则以官方活动页为准，攻略数字待官方复核",
+        "只用测试网专用钱包，不投入真实资金"
+      ],
+      "slug": "gama-first-firing",
+      "sourceName": "Bitrue 攻略（GAMA Airdrop Guide）",
+      "sourceUrl": "https://www.bitrue.com/blog/gama-airdrop-guide",
+      "status": "ended",
+      "steps": [
+        {
+          "body": "攻略给出的活动页为 launch.gamatiles.com/firing（完整官方链接待确认，请从 GAMA 官方 X/官网跳转进入，不要点陌生链接）。可用 Google、X 或测试网钱包登录。",
+          "caution": "注意同名项目混淆：另有 gama.win 一套站点，两者关系待确认，只认官方渠道给出的入口。",
+          "id": 261,
+          "title": "打开活动页并登录"
+        },
+        {
+          "body": "用钱包登录时切换到 GIWA Sepolia（chain ID 91342）；绑定 X 账号，这是赚 Heat 和参加抽奖的必要条件。",
+          "caution": "只签登录类签名，任何要求转账主网资产或授权大额额度的请求都应拒绝。",
+          "id": 262,
+          "title": "切换网络并绑定 X"
+        },
+        {
+          "body": "到 GIWA 官方水龙头 faucet.giwa.io（以攻略为准）领取 GIWA Sepolia 测试 ETH，用于测试网交易与发币的 gas。",
+          "caution": "测试币无价值，不要花钱购买测试 ETH。",
+          "id": 263,
+          "title": "领测试 ETH"
+        },
+        {
+          "body": "在 First Firing 的 Earn Heat 区完成社交、交易、发币与社区任务赚 Heat；具体每项 Heat 数以活动页实时显示为准（待确认）。",
+          "caution": "发币/交易均为测试网操作，不要投入真实资金。",
+          "id": 264,
+          "title": "做任务赚 Heat"
+        },
+        {
+          "body": "每 100 Heat 可 fire 一次 Tile 抽奖，奖品含 $GAMA、USDT 与实物；抽前先看活动页剩余奖品。",
+          "caution": "不保证中奖；$GAMA 奖品主网后才发放，主网时间待确认。",
+          "id": 265,
+          "title": "用 Heat 抽奖"
+        }
+      ],
+      "symbol": "GAMA",
+      "taskCount": 4,
+      "tasks": [
+        {
+          "detail": null,
+          "done": false,
+          "id": 228,
+          "text": "登录活动页并绑定 X 账号"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 229,
+          "text": "切换 GIWA Sepolia 并领取测试 ETH"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 230,
+          "text": "完成 Earn Heat 区的社交/交易/发币任务"
+        },
+        {
+          "detail": "截止 2026-12-24 04:56 UTC（攻略口径）",
+          "done": false,
+          "id": 231,
+          "text": "攒满 100 Heat 后抽奖，截止前用完 Heat"
+        }
+      ],
+      "updatedAt": 1798161984402
+    },
+    {
+      "category": "quest",
+      "chain": "待确认（官方公告只写 Gate Perp DEX，未注明具体链）",
+      "confirmed": true,
+      "cost": "mixed",
+      "deadlineAt": 1798099200000,
+      "deadlineLabel": "已结束：活动期至 2026-12-24 08:00 UTC，奖励于结束后 14 个工作日内核发",
+      "description": "Gate Web3 圣诞迎新礼（Perp DEX 首单奖励）至 2026-12-24 08:00 UTC，仅限从未在 Gate Perp DEX 交易过永续的新用户。总池 5,000 USDT：首单 ≥500 USDT 得 5 USDT（100 名额），累计 ≥10,000 得 10、≥50,000 得 30，先到先得，奖励为合约体验金、活动后 14 个工作日内发放。注意：与并行的「首笔惊喜礼」Perp 首单奖励不可重复领取，只发金额较高一项。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 67,
+      "name": "Gate Web3 圣诞迎新礼（Perp DEX 首单奖励）",
+      "officialUrl": "https://WWW.GATE.IO/announcements/article/103369",
+      "potential": null,
+      "prepItems": [
+        "从未在 Gate Perp DEX 交易过永续合约的新钱包/账户（老用户不符合）",
+        "首单所需资金（保证金+手续费，具体待确认）",
+        "只从官方公告跳转活动页，核对域名后再连钱包"
+      ],
+      "rewardNote": "首单≥500 USDT 得 5 USDT（100 名额）；累计≥10,000 USDT 得 10 USDT（150 名额）；累计≥50,000 USDT 得 30 USDT（100 名额）；各档不叠加只发最高档，体验金形式，活动结束后 14 个工作日内发放；可提现规则待确认",
+      "riskItems": [
+        "永续合约有爆仓与亏损风险，为 5 USDT 体验金硬凑 500 USDT 交易量可能亏得更多",
+        "奖励是体验金不是现金，提现规则待确认",
+        "每档名额仅 100–150 个，12-17 已开启，低档名额可能已满",
+        "多账号、刷量、自成交会被取消资格"
+      ],
+      "slug": "gate-web3-christmas-welcome",
+      "sourceName": "Gate 官方公告（Gate Announcements）",
+      "sourceUrl": "https://WWW.GATE.IO/announcements/article/103369",
+      "status": "ended",
+      "steps": [
+        {
+          "body": "准备一个从未在 Gate Perp DEX 交易过永续合约的钱包/账户，并准备首单资金与对应链 gas；链与具体金额待确认。",
+          "caution": "子账户、机构、做市、代理账户不符合资格。",
+          "id": 313,
+          "title": "准备新账户与资金"
+        },
+        {
+          "body": "打开 Gate 官方公告（sourceUrl），从公告进入活动页，连接钱包并先报名注册。活动页逐字链接待确认，勿用搜索/私信里的仿冒链接。",
+          "caution": "报名前产生的交易量不计入，必须先报名再交易。",
+          "id": 314,
+          "title": "从官方公告进入并先报名"
+        },
+        {
+          "body": "在 Gate Perp DEX 交易任意永续合约对，首单交易额≥500 USDT 达最低档；API 交易量不计。",
+          "caution": "永续有爆仓与亏损风险，切勿为凑量放大杠杆；为 5 USDT 体验金硬凑量可能亏得更多。",
+          "id": 315,
+          "title": "完成首笔永续交易"
+        },
+        {
+          "body": "达到档位后等待核验，名额按完成任务时间先到先得；活动结束后 14 个工作日内查体验金到账。",
+          "caution": "与同期其他 Gate Web3 活动奖励不叠加，只发最高一项；低档名额可能已满，参与前先确认剩余名额（待确认）。",
+          "id": 316,
+          "title": "等待核验发放"
+        }
+      ],
+      "symbol": null,
+      "taskCount": 3,
+      "tasks": [
+        {
+          "detail": "报名前交易量不计",
+          "done": false,
+          "id": 272,
+          "text": "连接钱包并在活动页报名"
+        },
+        {
+          "detail": "最低档 5 USDT 体验金，100 名额先到先得",
+          "done": false,
+          "id": 273,
+          "text": "完成首笔永续交易且交易额≥500 USDT"
+        },
+        {
+          "detail": "奖励不叠加、名额更少，性价比自行评估",
+          "done": false,
+          "id": 274,
+          "text": "（可选）累计交易量冲 10,000 / 50,000 USDT 档"
+        }
+      ],
+      "updatedAt": 1798161984402
+    },
+    {
+      "category": "quest",
+      "chain": "待确认（连接钱包仅作所有权签名验证）",
+      "confirmed": true,
+      "cost": "free",
+      "deadlineAt": 1798156740000,
+      "deadlineLabel": "已结束：2026-12-24 23:59 UTC 关闭全部 24 扇门提交",
+      "description": "Sovren 官方教育型 advent calendar 竞赛，非代币空投。官方规则明文免费参与、无需购买 Node license/SOVR/hosting。总奖品约值 $9,000：排行榜第 1 名和完成全部 24 门抽奖各送 1 张 Node license（约值 $3,000），Top 30 各得 $100 Triton Cloud credits。积分无货币价值、不可兑换 SOVR，绝大多数参与者无奖。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 69,
+      "name": "Sovren Operator Advent（Season 1）",
+      "officialUrl": "https://hub.sovrentech.io/",
+      "potential": 2,
+      "prepItems": [
+        "X 账号",
+        "Discord 账号",
+        "一个空的/小号兼容钱包（仅签名验证）",
+        "约数小时补门时间（每门耗时待确认）"
+      ],
+      "rewardNote": "竞赛奖品：2 张 Node license（约值各 $3,000）+ Top 30 各 $100 云 credits（不可提现、6 个月过期）。不是人人有份的空投。",
+      "riskItems": [
+        "竞赛制，绝大多数参与者无奖",
+        "credits 不可提现不可转让",
+        "license 中奖后运营节点需自付 hosting 且有 12 个月转让锁定期",
+        "积分不可兑换代币；地区/法律限制可能使奖品无法发放"
+      ],
+      "slug": "sovren-operator-advent",
+      "sourceName": "Sovren 官方规则页《Operator Hub Season 1 Rules》",
+      "sourceUrl": "https://node.sovrentech.io/policies/operator-terms.html",
+      "status": "ended",
+      "steps": [
+        {
+          "body": "准备 X、Discord 和一个空钱包。规则称连接钱包可能需签名验证所有权，签名不转移资金；官方永不索要助记词/私钥，凡索要即诈骗。须年满 18 岁。",
+          "caution": null,
+          "id": 321,
+          "title": "准备"
+        },
+        {
+          "body": "打开 https://hub.sovrentech.io/ 用 X 登录，按提示加入并验证 Discord、连接钱包。每项任务在 Hub 内显示分值与要求。",
+          "caution": null,
+          "id": 322,
+          "title": "登录 Hub"
+        },
+        {
+          "body": "每扇门须完成 required lesson + task + quiz。人工审核类提交（X 帖、上传）审核通过后计分，被拒可重提最多 3 次。",
+          "caution": null,
+          "id": 323,
+          "title": "逐扇补门"
+        },
+        {
+          "body": "12-24 23:59 UTC 前完成全部 24 扇门进入 license 抽奖；冲榜则尽量做满所有计分活动。只能 1 个账号，多账号/自邀/刷量会被扣分或取消资格。",
+          "caution": "中奖后须在 14 天内回复并完成身份验证，留意关闭后 1 周内的公布。",
+          "id": 324,
+          "title": "做满 24 门"
+        }
+      ],
+      "symbol": null,
+      "taskCount": 5,
+      "tasks": [
+        {
+          "detail": null,
+          "done": false,
+          "id": 280,
+          "text": "X 登录 Hub"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 281,
+          "text": "加入并验证 Sovren Discord"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 282,
+          "text": "连接钱包签名验证"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 283,
+          "text": "补做全部已开门（lesson+task+quiz）"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 284,
+          "text": "12-24 23:59 UTC 前做满 24 门进抽奖"
+        }
+      ],
+      "updatedAt": 1798161984402
     },
     {
       "category": "testnet",
