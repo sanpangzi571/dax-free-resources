@@ -1,6 +1,83 @@
 {
-  "lastRefreshedAt": "2026-12-31T01:26:25.169Z",
+  "lastRefreshedAt": "2027-01-01T01:25:51.256Z",
   "news": [
+    {
+      "createdAt": 1798766751256,
+      "id": 522,
+      "kind": "new",
+      "projectSlug": "kucoin-oceansky-ocn-learn-earn",
+      "text": "新收录：KuCoin OceanSky（OCN）Learn & Earn，详情页已附保姆级教程与任务清单。"
+    },
+    {
+      "createdAt": 1798766751256,
+      "id": 521,
+      "kind": "new",
+      "projectSlug": "binance-hold-usd1-2027-01",
+      "text": "新收录：Binance 持有 USD1 分 500 万 USD1（2027 年 1 月期），详情页已附保姆级教程与任务清单。"
+    },
+    {
+      "createdAt": 1798766751256,
+      "id": 520,
+      "kind": "new",
+      "projectSlug": "kucoin-oceansky-ocn-learn-earn",
+      "text": "新收录：KuCoin OceanSky（OCN）Learn & Earn 1-02 08:00 UTC 开课，18 万 OCN 先到先得，至 1-16。"
+    },
+    {
+      "createdAt": 1798766751256,
+      "id": 519,
+      "kind": "new",
+      "projectSlug": "binance-hold-usd1-2027-01",
+      "text": "新收录：Binance 持有 USD1 分 500 万 USD1（1-01 至 1-29 UTC），需真实资金、APR 浮动，非零成本。"
+    },
+    {
+      "createdAt": 1798766751256,
+      "id": 518,
+      "kind": "update",
+      "projectSlug": "ton-fish-feed",
+      "text": "TON FISH FEED Season 1 关闭结算中，Season 2 已开启，1 月内签到窗口至 1-30。"
+    },
+    {
+      "createdAt": 1798766751256,
+      "id": 517,
+      "kind": "update",
+      "projectSlug": "orbinum-testnet",
+      "text": "Orbinum Genesis 池关闭，1 月起转月度池（每月最高 150 万 ORB），1 月池至 1-31 23:59 UTC，新人从零也能参与。"
+    },
+    {
+      "createdAt": 1798766751256,
+      "id": 516,
+      "kind": "ended",
+      "projectSlug": "kucoin-genlayer-learn-earn",
+      "text": "KuCoin GenLayer Learn & Earn 已于 12-31 08:00 UTC 结束。"
+    },
+    {
+      "createdAt": 1798766751256,
+      "id": 515,
+      "kind": "ended",
+      "projectSlug": "hpp-booost-airdrop",
+      "text": "HPP Booost 空投领取 12-31 09:00 UTC 关闭；HPP 主网计划 2-28 停运迁移 Base。"
+    },
+    {
+      "createdAt": 1798766751256,
+      "id": 514,
+      "kind": "ended",
+      "projectSlug": "katana-legacy-kat-claim",
+      "text": "Katana Legacy KAT 领取 12-31 23:59 UTC 关闭，未领部分不可再领。"
+    },
+    {
+      "createdAt": 1798766751256,
+      "id": 513,
+      "kind": "ended",
+      "projectSlug": "extended-xten",
+      "text": "Extended XTEN 条款签署窗口 12-31 23:59 UTC 关闭，未签署份额转入 Ecosystem Fund。"
+    },
+    {
+      "createdAt": 1798766751256,
+      "id": 512,
+      "kind": "ended",
+      "projectSlug": "standx",
+      "text": "StandX DUSD 领取已于 12-31 08:00 UTC 关闭，未领作废；已领者 1-31 前提现/赎回，谨防补领钓鱼站。"
+    },
     {
       "createdAt": 1798680385169,
       "id": 511,
@@ -343,666 +420,9 @@
       "kind": "new",
       "projectSlug": "ravenet-ai-testnet",
       "text": "新收录：RAVENET AI 测试网积分（Early Alpha），详情页已附保姆级教程与任务清单。"
-    },
-    {
-      "createdAt": 1798334919031,
-      "id": 462,
-      "kind": "new",
-      "projectSlug": "kucoin-newera-learn-earn",
-      "text": "补收录 KuCoin NewEra Learn & Earn，12-29 08:00 UTC 开始，奖池 500,000 NEA 先到先得"
-    },
-    {
-      "createdAt": 1798334919031,
-      "id": 461,
-      "kind": "new",
-      "projectSlug": "injective-treasure-hunt-2026",
-      "text": "补收录 Injective 多链寻宝抽奖，免费入口零成本，2027-01-05 04:59 UTC 截止"
-    },
-    {
-      "createdAt": 1798334919031,
-      "id": 460,
-      "kind": "new",
-      "projectSlug": "ravenet-ai-testnet",
-      "text": "新收录 RAVENET AI 测试网积分（Early Alpha），积分兑换 $RAVEN 待官方确认"
-    },
-    {
-      "createdAt": 1798334919031,
-      "id": 459,
-      "kind": "update",
-      "projectSlug": "flop-labs",
-      "text": "Flop 测试网 12-26 新增 Apple Silicon Mac 挖矿支持，快照仍暂定 2027 年 2 月底"
-    },
-    {
-      "createdAt": 1798334919031,
-      "id": 458,
-      "kind": "update",
-      "projectSlug": "elyon-chain",
-      "text": "Elyon 白皮书称 TGE 目标 2027 年 1 月底，领取仍未开放"
-    },
-    {
-      "createdAt": 1798334919031,
-      "id": 457,
-      "kind": "update",
-      "projectSlug": "causevest-testnet",
-      "text": "Causevest 当前处于两轮空窗期，Phase 2 于 2027-01-04 开始，旧 GUI 失效需下新版"
-    },
-    {
-      "createdAt": 1798334919031,
-      "id": 456,
-      "kind": "update",
-      "projectSlug": "motes-mindshare",
-      "text": "Motes Epoch 2 今日 00:00 UTC 开启，至 2027-02-27，前 500 分享 0.5%"
-    },
-    {
-      "createdAt": 1798334919031,
-      "id": 455,
-      "kind": "update",
-      "projectSlug": "variational-var-genesis",
-      "text": "Variational 定 VAR TGE 于 2027-01-20，首轮登记 01-07 00:00 UTC 截止，最终截止 02-27"
-    },
-    {
-      "createdAt": 1798334919031,
-      "id": 454,
-      "kind": "deadline",
-      "projectSlug": "kucoin-openhelix-learn-earn",
-      "text": "KuCoin Openhelix Learn & Earn 至 12-29 08:00 UTC，先到先得"
-    },
-    {
-      "createdAt": 1798334919031,
-      "id": 453,
-      "kind": "deadline",
-      "projectSlug": "ton-fish-feed",
-      "text": "TON FISH FEED Season 1 截止修正为 12-31 00:00 UTC，须提前选定 $FISH 派发钱包，未选无派发"
-    },
-    {
-      "createdAt": 1798334919031,
-      "id": 452,
-      "kind": "alert",
-      "projectSlug": "gaea-airdrop",
-      "text": "GAEA 原定 12-25 开启领取，但截至 12-26 未核到官方开启通知，领取状态待确认，勿信第三方链接"
     }
   ],
   "projects": [
-    {
-      "category": "claim",
-      "chain": null,
-      "confirmed": true,
-      "cost": "free",
-      "deadlineAt": 1798704000000,
-      "deadlineLabel": "DUSD 领取至 2026-12-31 08:00 UTC，未领作废；后续 DUSD 赎回/提现至 2027-01-31 关闭",
-      "description": "StandX 已取消代币发行，改为一次性发放 DUSD 稳定币空投，无锁仓；领取窗口 11 月 2 日至 12 月 31 日 08:00 UTC。注意：平台逐步关停，持仓 2027 年 1 月 15 日平仓，DUSD 赎回与提现 2027 年 1 月 31 日截止，领到后尽早赎回。",
-      "doneCount": 0,
-      "favorite": true,
-      "featured": false,
-      "id": 9,
-      "name": "StandX",
-      "officialUrl": "https://standx.com/airdrop",
-      "potential": 4,
-      "prepItems": [
-        "参与过 StandX 的原钱包"
-      ],
-      "rewardNote": "一次性 DUSD 稳定币分配，无锁仓；个人金额以领取页查询为准。",
-      "riskItems": [
-        "未领份额逾期作废，没有补领通道",
-        "领取入口只认官方链接，警惕仿冒领取页骗授权"
-      ],
-      "slug": "standx",
-      "sourceName": "Bittime 2026 年 11 月空投日历",
-      "sourceUrl": "https://www.bittime.com/en/blog/airdrop-november-2026",
-      "status": "claimable",
-      "steps": [
-        {
-          "body": "用参与 StandX 时的钱包从官方渠道进入领取页（本站暂未核到直达链接，标注待确认），先看分配给你的 DUSD 数量。",
-          "caution": null,
-          "id": 36,
-          "title": "查额度"
-        },
-        {
-          "body": "按页面提示领取。本次是一次性稳定币分配、没有锁仓，领取动作本身不应要求你先存入任何资金。",
-          "caution": "凡是「先充值才能领」的页面都是仿冒站，立即关掉。",
-          "id": 37,
-          "title": "领取"
-        },
-        {
-          "body": "领取后在钱包 / 平台账户里核对 DUSD 余额。窗口到 2026-12-31 16:00（北京时间）关闭，未领作废。",
-          "caution": null,
-          "id": 38,
-          "title": "核对到账"
-        }
-      ],
-      "symbol": "DUSD",
-      "taskCount": 3,
-      "tasks": [
-        {
-          "detail": null,
-          "done": false,
-          "id": 28,
-          "text": "用原钱包查 DUSD 分配额度"
-        },
-        {
-          "detail": null,
-          "done": false,
-          "id": 29,
-          "text": "在 12-31 16:00 前完成领取"
-        },
-        {
-          "detail": null,
-          "done": false,
-          "id": 30,
-          "text": "核对 DUSD 到账"
-        }
-      ],
-      "updatedAt": 1797729986339
-    },
-    {
-      "category": "quest",
-      "chain": null,
-      "confirmed": false,
-      "cost": "free",
-      "deadlineAt": 1798704000000,
-      "deadlineLabel": "至 2026-12-31 08:00 UTC；Learn & Earn 学习页已上线，可直接学习答题（先到先得）；注意 GemPool 为另一活动至 12-22，勿混淆",
-      "description": "KuCoin GenLayer（GEN）Learn & Earn 进行中，截止 2026-12-31 08:00 UTC。学习页已开放（此前公告为 coming soon），课程奖励 34~200 GEN，先到先得。",
-      "doneCount": 0,
-      "favorite": false,
-      "featured": false,
-      "id": 64,
-      "name": "KuCoin GenLayer（GEN）Learn & Earn",
-      "officialUrl": "https://www.kucoin.com/announcement/en-genlayer-gen-listing-campaign-1672000-gen-giveaway",
-      "potential": null,
-      "prepItems": [
-        "KuCoin 账户（做市商/机构账户不 eligible）",
-        "活动开始后查看学习页具体任务（待确认）"
-      ],
-      "rewardNote": "Learn & Earn 课程奖励 34~200 GEN，先到先得。",
-      "riskItems": [
-        "先到先得，单人份额可能很小",
-        "GEN 新上线波动大，奖励价值不确定",
-        "地区限制以 KuCoin 规则为准"
-      ],
-      "slug": "kucoin-genlayer-learn-earn",
-      "sourceName": "KuCoin 官方公告",
-      "sourceUrl": "https://www.kucoin.com/announcement/en-genlayer-gen-listing-campaign-1672000-gen-giveaway",
-      "status": "active",
-      "steps": [
-        {
-          "body": "从官方公告链接进入，确认活动期为 2026-12-17 08:00 至 2026-12-31 08:00 UTC、奖池 152,000 GEN。",
-          "caution": "只认 KuCoin 官方公告链接，勿点私信/回复中的仿冒链接。",
-          "id": 301,
-          "title": "打开官方公告确认活动"
-        },
-        {
-          "body": "活动期内在 KuCoin 完成学习内容、答题及公告指定的任务；指定任务细节待学习页上线后确认。",
-          "caution": "学习页确切上线时点待确认，任务是否附带交易要求待确认，不要为刷奖励做不必要的交易。",
-          "id": 302,
-          "title": "完成学习与答题任务"
-        },
-        {
-          "body": "奖励先到先得分享，具体发放时间与单人份额以 KuCoin 公告/页面为准（待确认）。",
-          "caution": "先到先得，单人份额可能很小。",
-          "id": 303,
-          "title": "等待先到先得发放"
-        }
-      ],
-      "symbol": "GEN",
-      "taskCount": 2,
-      "tasks": [
-        {
-          "detail": "指定任务细节待学习页上线确认",
-          "done": false,
-          "id": 262,
-          "text": "完成 Learn & Earn 学习内容与答题"
-        },
-        {
-          "detail": null,
-          "done": false,
-          "id": 263,
-          "text": "在 2026-12-31 08:00 UTC 前完成全部任务"
-        }
-      ],
-      "updatedAt": 1797816384275
-    },
-    {
-      "category": "claim",
-      "chain": "HPP Mainnet",
-      "confirmed": true,
-      "cost": "gas_only",
-      "deadlineAt": 1798707600000,
-      "deadlineLabel": "2026-12-31 09:00 UTC 关闭（门户口径，官方博客确认 12-31 关闭且不延期，具体时刻以门户为准）",
-      "description": "HPP Booost 空投领取进行中，12-31 关闭不延期；另 HPP Mainnet 计划 2027-02-28 关闭并迁移 Base，与本次领取分开处理。",
-      "doneCount": 0,
-      "favorite": false,
-      "featured": false,
-      "id": 85,
-      "name": "HPP Booost 空投领取",
-      "officialUrl": "https://portal.hpp.io/airdrop/hpp-booost-1/",
-      "potential": 2,
-      "prepItems": [
-        "Booost时期使用的钱包（或App内钱包备份）",
-        "HPP Mainnet上少量ETH付gas（可用官方Portal跨链桥转入）"
-      ],
-      "rewardNote": "Booost Airdrop #1，额度以门户查询为准；未领退回DAO金库",
-      "riskItems": [
-        "仅老用户可领，新用户无资格",
-        "领取需HPP链ETH gas",
-        "App关闭后团队无法恢复钱包"
-      ],
-      "slug": "hpp-booost-airdrop",
-      "sourceName": "HPP官方博客 Booost Service Closure Notice",
-      "sourceUrl": "https://blog.hpp.io/booost-service-closure-notice/",
-      "status": "claimable",
-      "steps": [
-        {
-          "body": "手动输入官方博客给出的 portal.hpp.io/airdrop/hpp-booost-1/，不要点私信/回复里的链接。",
-          "caution": "官方称绝不私信索要助记词；出现AERGO v2类站点为诈骗",
-          "id": 385,
-          "title": "打开官方领取页"
-        },
-        {
-          "body": "连接快照时使用的钱包，查看是否有可领HPP；无额度即不符合资格，不要向任何人付款解锁。",
-          "caution": "资格口径为8月快照BYL积分/NFT，待门户显示为准",
-          "id": 386,
-          "title": "连接Booost钱包查额度"
-        },
-        {
-          "body": "领取在HPP Mainnet进行，需少量ETH付gas；不足时用官方Portal桥转入后提交领取，确认到账。",
-          "caution": "12-31后不可领且不延期",
-          "id": 387,
-          "title": "备gas并领取"
-        },
-        {
-          "body": "2027-01-15 App关闭前，用App内备份功能导出助记词/私钥并离线保存，再导入其他钱包验证。",
-          "caution": "助记词只写纸上，绝不发给任何人或填入网页",
-          "id": 388,
-          "title": "备份App内钱包"
-        }
-      ],
-      "symbol": "HPP",
-      "taskCount": 2,
-      "tasks": [
-        {
-          "detail": null,
-          "done": false,
-          "id": 336,
-          "text": "12-31前在HPP Portal领取Booost空投"
-        },
-        {
-          "detail": null,
-          "done": false,
-          "id": 337,
-          "text": "2027-01-15前备份Booost App内钱包"
-        }
-      ],
-      "updatedAt": 1798507904261
-    },
-    {
-      "category": "claim",
-      "chain": "Arc",
-      "confirmed": true,
-      "cost": "free",
-      "deadlineAt": 1798761540000,
-      "deadlineLabel": "签署截止 2026-12-31 23:59 UTC，未签署份额转入 Ecosystem Fund；只能在官方 App 内签署、无独立领取站，谨防假冒站",
-      "description": "XTEN TGE 定于 2026-11-30，现货 15:00 UTC 开盘；首批分发 11 月 29 日启动，11 月 29 日 08:30 UTC 前签署进首批；签署窗口至 12 月 31 日。",
-      "doneCount": 0,
-      "favorite": false,
-      "featured": false,
-      "id": 18,
-      "name": "Extended（XTEN）",
-      "officialUrl": "https://extended.exchange",
-      "potential": 4,
-      "prepItems": [
-        "此前参与 Extended Xpoints 积分计划的账号（11 月 6 日 00:00 UTC 快照时积分余额为正）",
-        "登录 Extended App 的账号与钱包",
-        "曾用 Starknet 账号者需准备一个自托管 EVM 钱包作为接收地址（具体指定流程待确认）"
-      ],
-      "rewardNote": "3 亿 XTEN（30% 创世供应），1 Xpoint ≈ 4.2857 XTEN，TGE 全额解锁",
-      "riskItems": [
-        "积分计划已于 11 月 2 日结束，新用户无法再赚 Xpoints；只有快照时有积分余额的账号可参与",
-        "TGE 日期未公布，XTEN 价格与上线时间均待确认",
-        "只在 extended.exchange 官方 App 内签署，任何收费或索要助记词的均为诈骗"
-      ],
-      "slug": "extended-xten",
-      "sourceName": "Airdrops.io",
-      "sourceUrl": "http://airdrops.io/extended/",
-      "status": "claimable",
-      "steps": [
-        {
-          "body": "在浏览器打开 extended.exchange，登录此前参与 Xpoints 计划的账号。只通过官方 App 操作，不要点击回复、私信或广告里的链接。",
-          "caution": "Extended 不会主动私信索要助记词或收费。",
-          "id": 75,
-          "title": "打开官方 Extended App"
-        },
-        {
-          "body": "App 内会提示接受 XTEN Community Distribution Terms（社区分配条款），按提示签署。签署免费、无需 gas，窗口为 11 月 11 日至 12 月 31 日 23:59 UTC。",
-          "caution": "12 月 31 日 23:59 UTC 前未签署，份额将划归生态基金。",
-          "id": 76,
-          "title": "签署社区分配条款"
-        },
-        {
-          "body": "签署条款后即可在 App 内查看自己的 XTEN 分配（约 1 Xpoint = 4.2857 XTEN）。",
-          "caution": "分配以 11 月 6 日 00:00 UTC 快照为准。",
-          "id": 77,
-          "title": "查看 XTEN 分配"
-        },
-        {
-          "body": "XTEN 的 TGE 日期尚未公布，官方称将另行公告；签署条款后按官方后续通知领取。TGE 时间、领取流程待确认。",
-          "caution": "在官方公布前，任何声称可提前领取 XTEN 的页面均为假冒。",
-          "id": 78,
-          "title": "等待 TGE 公告"
-        }
-      ],
-      "symbol": "XTEN",
-      "taskCount": 4,
-      "tasks": [
-        {
-          "detail": "11 月 11 日至 12 月 31 日 23:59 UTC，免费签署",
-          "done": false,
-          "id": 67,
-          "text": "在 Extended App 内签署社区分配条款"
-        },
-        {
-          "detail": "约 1 Xpoint = 4.2857 XTEN",
-          "done": false,
-          "id": 68,
-          "text": "签署后查看 XTEN 分配"
-        },
-        {
-          "detail": "按 App 内提示操作",
-          "done": false,
-          "id": 69,
-          "text": "Starknet 账号用户指定自托管 EVM 接收钱包"
-        },
-        {
-          "detail": "TGE 日期待公布",
-          "done": false,
-          "id": 70,
-          "text": "关注官方 TGE 日期公告"
-        }
-      ],
-      "updatedAt": 1797473167028
-    },
-    {
-      "category": "testnet",
-      "chain": "Orbinum Testnet",
-      "confirmed": false,
-      "cost": "free",
-      "deadlineAt": 1798761540000,
-      "deadlineLabel": "Genesis pool 计分截至 2026-12-31 23:59 UTC；Season 1 未结束，2027-01-01 起转月度池，Season 1 结束月待公布",
-      "description": "Orbinum Season 1 进行中：Genesis pool 最高 9,500,000 ORB，12-31 23:59 UTC 关闭，关闭时须账户完全验证且总积分≥150；之后每月最高 1,500,000 ORB 至 Season 1 结束。主网/TGE 日期未公布。",
-      "doneCount": 0,
-      "favorite": false,
-      "featured": false,
-      "id": 53,
-      "name": "Orbinum Network 测试网",
-      "officialUrl": "https://app.orbinum.network/",
-      "potential": 3,
-      "prepItems": [
-        "全新 EVM 钱包（MetaMask / SubWallet / Talisman）",
-        "X、Discord、Telegram 账号",
-        "只用测试钱包，不动主资产"
-      ],
-      "rewardNote": "2000 万 $ORB（总量 2%），按 ORB Credits 分配；TGE 时间与兑换规则待确认",
-      "riskItems": [
-        "官方公布 2000 万 ORB 分配，但 TGE 时间与代币价值未确认，积分不保证空投",
-        "只用官方域名，勿点私信、回复或广告里的领取链接",
-        "测试币无价值，勿购买所谓 test ORB"
-      ],
-      "slug": "orbinum-testnet",
-      "sourceName": "Publish0x / An Ojol's Web3 Journal",
-      "sourceUrl": "https://www.publish0x.com/street-warrior-web3/an-ojol-s-web3-journal-part33-farming-20m-dollar-orb-a-begin-xledqqk",
-      "status": "active",
-      "steps": [
-        {
-          "body": "准备一个全新 EVM 钱包（MetaMask、SubWallet 或 Talisman 均可），另备 X、Discord、Telegram 账号用于绑定。",
-          "caution": "只用全新测试钱包参与，勿用存放主资产的钱包。",
-          "id": 256,
-          "title": "准备钱包与社交账号"
-        },
-        {
-          "body": "打开 app.orbinum.network 官方社区仪表盘，连接钱包，并绑定 X、Discord、Telegram 账号（来源称绑定可得 20 ORB Credits 迎新奖励，是否仍有效待确认）。",
-          "caution": "只从官方域名进入，勿点私信、回复或广告里的所谓领取链接。",
-          "id": 257,
-          "title": "打开官方社区仪表盘并连接钱包"
-        },
-        {
-          "body": "按钱包提示自动添加网络，或手动添加：网络名 Orbinum Testnet，Chain ID 2700，RPC https://rpc-1.testnet.orbinum.io，货币符号 ORB。",
-          "caution": "核对 Chain ID 与 RPC 与官方仪表盘显示一致再确认。",
-          "id": 258,
-          "title": "添加 Orbinum 测试网"
-        },
-        {
-          "body": "在官方测试网应用内领取免费 test ORB（来源称每 24 小时可领一次，具体额度与规则以官方页面为准，待确认）。",
-          "caution": "测试 ORB 无价值，任何人兜售 test ORB 均为骗局。",
-          "id": 259,
-          "title": "领水龙头测试 ORB"
-        },
-        {
-          "body": "按官方仪表盘的任务清单持续做测试网交互积累 ORB Credits；可参与的 Trusted Setup Ceremony 等生态贡献为可选项，具体任务与分值以官方仪表盘为准（待确认）。",
-          "caution": "积分不保证空投，勿为刷分支付任何费用。",
-          "id": 260,
-          "title": "做测试网交互攒 ORB Credits"
-        }
-      ],
-      "symbol": null,
-      "taskCount": 4,
-      "tasks": [
-        {
-          "detail": "来源称绑定可得 20 ORB Credits，是否仍有效待确认",
-          "done": false,
-          "id": 224,
-          "text": "连接钱包并绑定 X / Discord / Telegram"
-        },
-        {
-          "detail": "来源称每 24 小时可领一次，具体规则待确认",
-          "done": false,
-          "id": 225,
-          "text": "领取测试 ORB 水龙头"
-        },
-        {
-          "detail": "任务清单以官方仪表盘为准",
-          "done": false,
-          "id": 226,
-          "text": "按官方仪表盘做测试网交互，积累 ORB Credits"
-        },
-        {
-          "detail": "待确认",
-          "done": false,
-          "id": 227,
-          "text": "可选：参与 Trusted Setup Ceremony 等生态贡献"
-        }
-      ],
-      "updatedAt": 1798507904261
-    },
-    {
-      "category": "claim",
-      "chain": "Katana",
-      "confirmed": true,
-      "cost": "gas_only",
-      "deadlineAt": 1798761540000,
-      "deadlineLabel": "2026-12-31 23:59 UTC 截止，逾期未领的早期奖励不可再领",
-      "description": "Katana Foundation 提醒：早期活动未领取的 KAT 须在 2026-12-31 23:59 UTC 前领取，逾期不可再领。覆盖预存款、Kaito Yappers、创始 KAT 质押/预质押、手动 vKAT 质押退出费分配四类早期参与者；已在钱包的 KAT 与 avKAT 不受影响。仅老用户可领，新用户无资格。",
-      "doneCount": 0,
-      "favorite": false,
-      "featured": false,
-      "id": 91,
-      "name": "Katana Legacy KAT 早期奖励领取",
-      "officialUrl": "https://katana.network/blog/legacy-kat-reward-campaigns",
-      "potential": 2,
-      "prepItems": [
-        "当初参与早期活动的原钱包",
-        "钱包内备少量 ETH 付 Katana 网络 gas（具体数额待确认）"
-      ],
-      "rewardNote": "领取的是早期活动已累积未领的 KAT，金额因人而异，官方未公布统一数额。",
-      "riskItems": [
-        "仅早期参与者可领，新用户无资格，不要为此买 KAT",
-        "逾期未领不可再领且未公布延期",
-        "谨防仿冒领取站与私信诈骗，绝不输入助记词/私钥"
-      ],
-      "slug": "katana-legacy-kat-claim",
-      "sourceName": "Katana Foundation 官方博客",
-      "sourceUrl": "https://katana.network/blog/legacy-kat-reward-campaigns",
-      "status": "claimable",
-      "steps": [
-        {
-          "body": "预存款、Kaito Yappers、创始 KAT 质押/预质押、手动 vKAT 退出费分配，任一类且从未领取才有份；新用户不用参与。",
-          "caution": "奖励绑定原活动钱包地址，换钱包查不到",
-          "id": 412,
-          "title": "确认自己属于四类早期参与者"
-        },
-        {
-          "body": "打开 Katana Foundation 官方博客文章，按文中指引进入 Katana App，连接原钱包。",
-          "caution": "只认 katana.network 域名，勿点回复/私信里的领取链接，官方不会索要助记词",
-          "id": 413,
-          "title": "从官方博客进入 App"
-        },
-        {
-          "body": "连接后查看可领 KAT，在 2026-12-31 23:59 UTC 前提交领取交易并确认上链。",
-          "caution": "预留 gas；卡在截止前最后一刻有失败风险，尽量提前",
-          "id": 414,
-          "title": "查询并领取"
-        },
-        {
-          "body": "LP 质押激励已于 2026-11-17 代币经济更新后停止，如仍有质押 LP，可解除质押并领取未领奖励；avKAT 不受本次截止影响。",
-          "caution": "解除质押前确认页面显示的金额与状态",
-          "id": 415,
-          "title": "顺手处理 LP 质押"
-        }
-      ],
-      "symbol": "KAT",
-      "taskCount": 3,
-      "tasks": [
-        {
-          "detail": null,
-          "done": false,
-          "id": 354,
-          "text": "用原活动钱包连接 Katana 官方 App 查询未领 KAT"
-        },
-        {
-          "detail": null,
-          "done": false,
-          "id": 355,
-          "text": "在 2026-12-31 23:59 UTC 前完成领取交易"
-        },
-        {
-          "detail": null,
-          "done": false,
-          "id": 356,
-          "text": "如有已质押 LP，留意 LP 质押激励已停，可考虑解除质押并领未领奖励"
-        }
-      ],
-      "updatedAt": 1798680385169
-    },
-    {
-      "category": "points",
-      "chain": "TON",
-      "confirmed": false,
-      "cost": "free",
-      "deadlineAt": 1798761600000,
-      "deadlineLabel": "Season 1 延至 2027-01-01 00:00 UTC；12-31 全天双倍积分；派发钱包选择截止是否同步延期待确认，建议 12-31 前选好",
-      "description": "TON FISH FEED Season 1 结束延期 1 天至 2027-01-01 00:00 UTC，12-31 双倍积分。",
-      "doneCount": 0,
-      "favorite": false,
-      "featured": false,
-      "id": 50,
-      "name": "TON FISH FEED",
-      "officialUrl": "https://t.me/FEEDonTONbot",
-      "potential": 3,
-      "prepItems": [
-        "Telegram 账号",
-        "TON 钱包（Tonkeeper 或 Telegram 内 TON Space）",
-        "官方 X @tonfish_tg 用于跟进 Code 与规则变化"
-      ],
-      "rewardNote": "奖池约 85.5 万亿 $FISH（官方公告口径，约占总量 21%）；仅前 10,000 名有奖，第 1,001–10,000 名约 33 亿 $FISH/人、Bittime 估算约 $10，第 1 名 4 万亿 $FISH（估算 $1,000+）。积分与 $FISH 的最终兑换比例、发放方式待官方确认。",
-      "riskItems": [
-        "仅前 10,000 名有奖，1,001–10,000 名人均估算仅约 $10，投入时间前先衡量",
-        "积分→$FISH 兑换比例、发放方式未公布，奖金不是 guaranteed",
-        "$FISH 市值仅约 40–50 万美元、较历史高点跌约 99%，奖池美元估值波动极大",
-        "Telegram 上仿冒 @FEEDonTONbot 的钓鱼机器人多，只认官方 handle",
-        "奖池美元数字各来源不一（$129K / $160K–$255K），以官方 85.5 万亿 $FISH 的币量口径为准"
-      ],
-      "slug": "ton-fish-feed",
-      "sourceName": "TON FISH 官方 Telegram 机器人 @FEEDonTONbot（11 月 28 日上线公告）",
-      "sourceUrl": "https://t.me/FEEDonTONbot",
-      "status": "active",
-      "steps": [
-        {
-          "body": "准备一个 Telegram 账号；再准备支持 TON 的钱包，推荐 Tonkeeper 或 Telegram 内置 TON Space，作为领奖地址。",
-          "caution": "全程免费，不需要买币；只用小号/新钱包参与，别连主钱包。",
-          "id": 237,
-          "title": "准备 Telegram 账号 + TON 钱包"
-        },
-        {
-          "body": "在 Telegram 搜索并打开 @FEEDonTONbot，点 Start / Feed 启动 FEED Mini App。",
-          "caution": "务必核对 handle exactly 是 @FEEDonTONbot，仿冒机器人很多；不要点任何人私聊发来的所谓 FEED 链接。",
-          "id": 238,
-          "title": "打开官方机器人并核对 handle"
-        },
-        {
-          "body": "按应用内指引创建 GRAM Citizen Card，这是你的参赛身份。",
-          "caution": "卡片信息以应用内实际显示为准，创建过程如需付费请立即停下核对（官方口径为免费参与）。",
-          "id": 239,
-          "title": "创建 Citizen Card（市民卡）"
-        },
-        {
-          "body": "在应用钱包设置里连接 TON 钱包，此地址将作为奖品接收地址。",
-          "caution": "只做连接+签名验证身份的操作；签名时看清内容，凡是要求转账或授权代币支出的签名一律拒绝。",
-          "id": 240,
-          "title": "连接 TON 钱包"
-        },
-        {
-          "body": "每天打开应用领签到奖励，用完每日转盘（spin）次数，完成主页上的社交任务与每日任务攒分。",
-          "caution": "漏签会断连击；只做应用内显示的任务，别信群里流传的“刷分脚本”。",
-          "id": 241,
-          "title": "每天签到 + 转盘 + 做任务"
-        },
-        {
-          "body": "在 FEED 菜单选 Codes，输入 Golden Code 或 Personal Daily Code（每人每天最多兑换 1 个 Golden Code，每个码限前 100 人；Personal Daily Code 每天最多 11 次转盘）。",
-          "caution": "码的有效性以应用内兑换结果为准，网上流传的旧码多已失效；12 月 2 日 16:00 WIB（北京时间 17:00）官方 X Space「BACK TO THE VIBE」将公布一个 Secret Code（20 次转盘），以官方 X @tonfish_tg 当场公布为准。",
-          "id": 242,
-          "title": "兑换 Codes 拿额外转盘"
-        },
-        {
-          "body": "保持每日活跃冲进前 10,000 名；活动 12 月 31 日结束，奖励计划同日开始发放。",
-          "caution": "最终名次、发放方式与到账时间以官方后续公告为准，目前只确认了“前 10,000 名有奖”和“12 月 31 日发奖”，其余细节待确认。",
-          "id": 243,
-          "title": "冲榜并等结算"
-        }
-      ],
-      "symbol": null,
-      "taskCount": 5,
-      "tasks": [
-        {
-          "detail": "在 @FEEDonTONbot 内完成，钱包地址即领奖地址",
-          "done": false,
-          "id": 211,
-          "text": "创建 Citizen Card 并连接 TON 钱包"
-        },
-        {
-          "detail": "每天上线一次，用完当日转盘次数，不断签",
-          "done": false,
-          "id": 212,
-          "text": "每日签到 + 转盘"
-        },
-        {
-          "detail": "以应用内任务列表为准，优先做高分任务",
-          "done": false,
-          "id": 213,
-          "text": "完成每日任务与社交任务"
-        },
-        {
-          "detail": "Codes 菜单输入，关注官方 X @tonfish_tg 获取最新码；12 月 2 日 17:00（北京时间）X Space 有 Secret Code",
-          "done": false,
-          "id": 214,
-          "text": "兑换每日 Code 拿额外转盘"
-        },
-        {
-          "detail": "分享个人邀请链接，好友活跃可加分",
-          "done": false,
-          "id": 215,
-          "text": "邀请好友攒分"
-        }
-      ],
-      "updatedAt": 1798507904261
-    },
     {
       "category": "quest",
       "chain": "Gate 交易所",
@@ -1646,6 +1066,92 @@
       "updatedAt": 1798507904261
     },
     {
+      "category": "quest",
+      "chain": "KuCoin / Base",
+      "confirmed": true,
+      "cost": "free",
+      "deadlineAt": 1800086400000,
+      "deadlineLabel": "2027-01-02 08:00 至 2027-01-16 08:00 UTC（北京时间 1 月 2 日 16:00 至 1 月 16 日 16:00）；1 月 1 日尚未开课",
+      "description": "KuCoin 上线 OceanSky（OCN）的 Learn & Earn：完成学习内容、答题与指定任务，先到先得分享 180,000 OCN。官方公告写明学习页 coming soon，1 月 2 日开课后以页面实际任务为准。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 93,
+      "name": "KuCoin OceanSky（OCN）Learn & Earn",
+      "officialUrl": "https://www.kucoin.com/announcement/en-oceansky-ocn-listing-campaign-900000-ocn-giveaway",
+      "potential": null,
+      "prepItems": [
+        "KuCoin 账户并完成身份认证（Learn & Earn 通常要求 KYC，以页面为准）",
+        "1 月 2 日 08:00 UTC 开课后再进入学习页，提前打开可能看不到课程",
+        "先到先得，准备开课当天尽早完成"
+      ],
+      "rewardNote": "Learn & Earn 奖池 180,000 OCN，先到先得；KuCoin 学习页预告单人 20~120 OCN，以开课后页面为准",
+      "riskItems": [
+        "先到先得，180,000 OCN 池可能在截止前发完",
+        "学习页与任务细节尚未公布（coming soon），规则以开课后页面为准",
+        "OCN 为新上线代币价格波动大，奖励实际价值不确定；地区可用性以 KuCoin 规则为准"
+      ],
+      "slug": "kucoin-oceansky-ocn-learn-earn",
+      "sourceName": "KuCoin 官方公告（Oceansky OCN 上线活动）",
+      "sourceUrl": "https://www.kucoin.com/announcement/en-oceansky-ocn-listing-campaign-900000-ocn-giveaway",
+      "status": "active",
+      "steps": [
+        {
+          "body": "活动期为 2027-01-02 08:00 至 2027-01-16 08:00 UTC；公告时学习页为 coming soon，1 月 1 日不要在非官方链接里找入口。",
+          "caution": "只从 KuCoin 官网公告/Learn & Earn 页面进入，谨防仿冒答题领奖链接",
+          "id": 420,
+          "title": "等 1 月 2 日开课"
+        },
+        {
+          "body": "在学习页读完 OceanSky（OCN）介绍内容并完成 quiz；具体题目与及格要求待开课后页面确认。",
+          "caution": "题目细节官方尚未公布，本文不预编答案；答错能否重答以页面规则为准",
+          "id": 421,
+          "title": "完成学习内容与答题"
+        },
+        {
+          "body": "按页面列出的 designated tasks 逐项完成并确认每项状态变为已完成；任务清单待开课后确认。",
+          "caution": "若任务含交易/充值类要求，先评估成本再决定，不要为小额奖励盲目交易",
+          "id": 422,
+          "title": "完成指定任务"
+        },
+        {
+          "body": "奖励先到先得分享 180,000 OCN，发放时间与到账账户以 KuCoin 页面/公告为准，完成后截图留存任务完成状态。",
+          "caution": "先到先得池可能提前发完，拖到截止日可能无奖",
+          "id": 423,
+          "title": "确认奖励到账"
+        }
+      ],
+      "symbol": "OCN",
+      "taskCount": 4,
+      "tasks": [
+        {
+          "detail": "只走 KuCoin 官网入口",
+          "done": false,
+          "id": 360,
+          "text": "1 月 2 日 08:00 UTC 后进入 Learn & Earn 课程"
+        },
+        {
+          "detail": "题目待开课后确认",
+          "done": false,
+          "id": 361,
+          "text": "完成学习内容 + quiz"
+        },
+        {
+          "detail": "含交易类任务先评估成本",
+          "done": false,
+          "id": 362,
+          "text": "完成页面指定任务并确认状态"
+        },
+        {
+          "detail": "先到先得，越早越好",
+          "done": false,
+          "id": 363,
+          "text": "在 1 月 16 日 08:00 UTC 前完成全部步骤"
+        }
+      ],
+      "updatedAt": 1798766751256
+    },
+    {
       "category": "testnet",
       "chain": "Robinhood Chain 测试网",
       "confirmed": false,
@@ -2007,6 +1513,178 @@
     },
     {
       "category": "quest",
+      "chain": "Binance",
+      "confirmed": true,
+      "cost": "mixed",
+      "deadlineAt": 1801180800000,
+      "deadlineLabel": "2027-01-01 00:00 至 2027-01-29 00:00 UTC；每周五 18:00 UTC 前发放",
+      "description": "Binance 续期持有空投：活动期内在现货、资金、杠杆、U 本位合约或 Earn 活期中保持至少 0.01 USD1 净余额，分享 500 万 USD1 奖池。非零成本：奖励随持有余额与每周浮动有效 APR 计算，小额余额收益可能四舍五入至 0.01 以下。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 92,
+      "name": "Binance 持有 USD1 分 500 万 USD1（2027 年 1 月期）",
+      "officialUrl": "https://www.binance.bh/en/support/announcement/detail/633feeaf2f9e4df490be2b70e581bd3c",
+      "potential": null,
+      "prepItems": [
+        "已完成 KYC 且所在地区在活动资格范围内（美国、英国、加拿大、日本及多国被排除，以公告名单为准）",
+        "Binance 账户内至少 0.01 USD1；想拿到可见收益需准备真实资金，非零撸",
+        "确认 USD1 放在合格账户类别：现货/资金/杠杆（全仓、逐仓、统一账户）/U 本位合约（含多资产模式）/Earn 活期"
+      ],
+      "rewardNote": "总奖池 5,000,000 USD1；周奖励=7 日平均合格余额×发放日有效 APR×7/365，无单人上限，向下取整到 2 位小数，APR 浮动不保证",
+      "riskItems": [
+        "非零成本：收益与占用资金成正比，APR 浮动不保证，公告示例 APR 不是承诺",
+        "多国/地区被排除，地区不符参与可能无奖励",
+        "USD1 为第三方稳定币，存在脱锚与发行方风险；资金放在交易所另有平台风险"
+      ],
+      "slug": "binance-hold-usd1-2027-01",
+      "sourceName": "Binance 官方公告（2026-12-30）",
+      "sourceUrl": "https://www.binance.bh/en/support/announcement/detail/633feeaf2f9e4df490be2b70e581bd3c",
+      "status": "active",
+      "steps": [
+        {
+          "body": "打开官方公告核对排除地区名单与账户要求；Broker 账户不参与。地区不在资格内就不要为此买入 USD1。",
+          "caution": "公告为一般营销通知，部分地区不可用；以公告原文名单为准",
+          "id": 416,
+          "title": "先核对资格与地区"
+        },
+        {
+          "body": "在合格账户类别中持有并维持至少 0.01 USD1 净余额，活动期 2027-01-01 00:00 至 2027-01-29 00:00 UTC。",
+          "caution": "每日合格余额按每小时快照的当日最低余额计，中途转出会直接拉低当日计数",
+          "id": 417,
+          "title": "持有至少 0.01 USD1"
+        },
+        {
+          "body": "不要用借入其他稳定币（USDT/USDC/U/RLUSD/FDUSD）换来的 USD1 凑余额，该部分有 70% 折算扣减；作为负债持有的 USD1 完全不计。",
+          "caution": "杠杆/借贷参与会放大风险且计数打折，不建议",
+          "id": 418,
+          "title": "避开借币折算坑"
+        },
+        {
+          "body": "奖励以 USD1 每周五 18:00 UTC 前空投到现货账户（子账户发到对应子账户现货），无单人上限、向下取整 2 位小数。",
+          "caution": "有效 APR 每周更新、非固定收益；余额太小时周奖励可能为 0.00",
+          "id": 419,
+          "title": "等每周发放并核对"
+        }
+      ],
+      "symbol": "USD1",
+      "taskCount": 3,
+      "tasks": [
+        {
+          "detail": "以官方公告排除名单为准",
+          "done": false,
+          "id": 357,
+          "text": "核对地区资格与 KYC 状态"
+        },
+        {
+          "detail": "注意每小时快照取当日最低余额",
+          "done": false,
+          "id": 358,
+          "text": "在合格账户维持 ≥0.01 USD1"
+        },
+        {
+          "detail": "18:00 UTC 前发放，向下取整 2 位小数",
+          "done": false,
+          "id": 359,
+          "text": "每周五后核对现货账户到账"
+        }
+      ],
+      "updatedAt": 1798766751256
+    },
+    {
+      "category": "testnet",
+      "chain": "Orbinum Testnet",
+      "confirmed": false,
+      "cost": "free",
+      "deadlineAt": 1801439940000,
+      "deadlineLabel": "Genesis 池已于 2026-12-31 23:59 UTC 关闭；2027 年 1 月起改为月度池（每月最高 1,500,000 ORB），1 月池至 2027-01-31 23:59 UTC，池关闭时五账号须全部绑定验证",
+      "description": "Orbinum Season 1 进行中：Genesis pool 最高 9,500,000 ORB，12-31 23:59 UTC 关闭，关闭时须账户完全验证且总积分≥150；之后每月最高 1,500,000 ORB 至 Season 1 结束。主网/TGE 日期未公布。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 53,
+      "name": "Orbinum Network 测试网",
+      "officialUrl": "https://app.orbinum.network/",
+      "potential": 3,
+      "prepItems": [
+        "全新 EVM 钱包（MetaMask / SubWallet / Talisman）",
+        "X、Discord、Telegram 账号",
+        "只用测试钱包，不动主资产"
+      ],
+      "rewardNote": "2000 万 $ORB（总量 2%），按 ORB Credits 分配；TGE 时间与兑换规则待确认",
+      "riskItems": [
+        "官方公布 2000 万 ORB 分配，但 TGE 时间与代币价值未确认，积分不保证空投",
+        "只用官方域名，勿点私信、回复或广告里的领取链接",
+        "测试币无价值，勿购买所谓 test ORB"
+      ],
+      "slug": "orbinum-testnet",
+      "sourceName": "Publish0x / An Ojol's Web3 Journal",
+      "sourceUrl": "https://www.publish0x.com/street-warrior-web3/an-ojol-s-web3-journal-part33-farming-20m-dollar-orb-a-begin-xledqqk",
+      "status": "active",
+      "steps": [
+        {
+          "body": "准备一个全新 EVM 钱包（MetaMask、SubWallet 或 Talisman 均可），另备 X、Discord、Telegram 账号用于绑定。",
+          "caution": "只用全新测试钱包参与，勿用存放主资产的钱包。",
+          "id": 256,
+          "title": "准备钱包与社交账号"
+        },
+        {
+          "body": "打开 app.orbinum.network 官方社区仪表盘，连接钱包，并绑定 X、Discord、Telegram 账号（来源称绑定可得 20 ORB Credits 迎新奖励，是否仍有效待确认）。",
+          "caution": "只从官方域名进入，勿点私信、回复或广告里的所谓领取链接。",
+          "id": 257,
+          "title": "打开官方社区仪表盘并连接钱包"
+        },
+        {
+          "body": "按钱包提示自动添加网络，或手动添加：网络名 Orbinum Testnet，Chain ID 2700，RPC https://rpc-1.testnet.orbinum.io，货币符号 ORB。",
+          "caution": "核对 Chain ID 与 RPC 与官方仪表盘显示一致再确认。",
+          "id": 258,
+          "title": "添加 Orbinum 测试网"
+        },
+        {
+          "body": "在官方测试网应用内领取免费 test ORB（来源称每 24 小时可领一次，具体额度与规则以官方页面为准，待确认）。",
+          "caution": "测试 ORB 无价值，任何人兜售 test ORB 均为骗局。",
+          "id": 259,
+          "title": "领水龙头测试 ORB"
+        },
+        {
+          "body": "按官方仪表盘的任务清单持续做测试网交互积累 ORB Credits；可参与的 Trusted Setup Ceremony 等生态贡献为可选项，具体任务与分值以官方仪表盘为准（待确认）。",
+          "caution": "积分不保证空投，勿为刷分支付任何费用。",
+          "id": 260,
+          "title": "做测试网交互攒 ORB Credits"
+        }
+      ],
+      "symbol": null,
+      "taskCount": 4,
+      "tasks": [
+        {
+          "detail": "来源称绑定可得 20 ORB Credits，是否仍有效待确认",
+          "done": false,
+          "id": 224,
+          "text": "连接钱包并绑定 X / Discord / Telegram"
+        },
+        {
+          "detail": "来源称每 24 小时可领一次，具体规则待确认",
+          "done": false,
+          "id": 225,
+          "text": "领取测试 ORB 水龙头"
+        },
+        {
+          "detail": "任务清单以官方仪表盘为准",
+          "done": false,
+          "id": 226,
+          "text": "按官方仪表盘做测试网交互，积累 ORB Credits"
+        },
+        {
+          "detail": "待确认",
+          "done": false,
+          "id": 227,
+          "text": "可选：参与 Trusted Setup Ceremony 等生态贡献"
+        }
+      ],
+      "updatedAt": 1798766751256
+    },
+    {
+      "category": "quest",
       "chain": "Robinhood Chain",
       "confirmed": false,
       "cost": "free",
@@ -2312,7 +1990,7 @@
       "confirmed": true,
       "cost": "free",
       "deadlineAt": null,
-      "deadlineLabel": "Season 3 Titan Points 进行中，Month 1 于 2027-01-01 00:00 UTC 关闭；X Layer Pendle PT Boost 已结束，12-18 至 12-25 周分配全给 YT 持有人",
+      "deadlineLabel": "Season 3 Titan Points 进行中、结束日待官方确认；STRN 归属 Month 1 月度积分窗口已于 2027-01-01 00:00 UTC 关闭，后续月份仍需逐月达标",
       "description": "Season 3 Titan Points 进行中，Month 1 于 2027-01-01 00:00 UTC 关闭；STRN 已于 2026-12-09 上线，12-18 起降低 vesting 积分要求（S1 YT 免要求、S2 YT 按 50%、其他按 80%）。支线：X Layer Pendle USDat 市场 PT Boost 已结束，12-18 至 12-25 当周 $37,500 激励全部给 YT 持有人。",
       "doneCount": 0,
       "favorite": false,
@@ -2394,7 +2072,7 @@
           "text": "确认登记状态显示成功"
         }
       ],
-      "updatedAt": 1798075667468
+      "updatedAt": 1798766751256
     },
     {
       "category": "claim",
@@ -2486,7 +2164,7 @@
       "confirmed": true,
       "cost": "mixed",
       "deadlineAt": null,
-      "deadlineLabel": "Genesis 积分结束日待官方确认；Points Team 组队窗口至 2027-01-01 00:00 UTC",
+      "deadlineLabel": "Genesis 积分进行中、结束日待官方确认；Points Team 组队窗口已于 2027-01-01 00:00 UTC 关闭，后续安排待官方确认",
       "description": "用 USDT/USDC 交易真实美股、港股、韩股与 ETF 的平台 StableStock 于 2026-11-02 上线 Genesis 积分计划：交易或持有带 Points 徽章的股票/ETF 每日得积分，前一日积分于次日 02:00 UTC 前发放到账；上线前的历史交易与持有会追溯计积分，早期用户另有 OG Boost。官方明确：积分只是参与度量，未公布代币与兑换比例。",
       "doneCount": 0,
       "favorite": false,
@@ -2565,7 +2243,7 @@
           "text": "次日 02:00 UTC 后在 Points 页核对积分到账"
         }
       ],
-      "updatedAt": 1797386167159
+      "updatedAt": 1798766751256
     },
     {
       "category": "testnet",
@@ -4610,6 +4288,118 @@
         }
       ],
       "updatedAt": 1798334919031
+    },
+    {
+      "category": "points",
+      "chain": "TON",
+      "confirmed": false,
+      "cost": "free",
+      "deadlineAt": null,
+      "deadlineLabel": "Season 1 已于 2027-01-01 00:00 UTC 关闭、排名结算与女巫审查中；Season 2 已开启并在 1 月内进行，签到窗口 1 月 1 日至 1 月 30 日（UTC），确切关闭时刻待官方确认",
+      "description": "TON FISH FEED Season 1 结束延期 1 天至 2027-01-01 00:00 UTC，12-31 双倍积分。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 50,
+      "name": "TON FISH FEED",
+      "officialUrl": "https://t.me/FEEDonTONbot",
+      "potential": 3,
+      "prepItems": [
+        "Telegram 账号",
+        "TON 钱包（Tonkeeper 或 Telegram 内 TON Space）",
+        "官方 X @tonfish_tg 用于跟进 Code 与规则变化"
+      ],
+      "rewardNote": "奖池约 85.5 万亿 $FISH（官方公告口径，约占总量 21%）；仅前 10,000 名有奖，第 1,001–10,000 名约 33 亿 $FISH/人、Bittime 估算约 $10，第 1 名 4 万亿 $FISH（估算 $1,000+）。积分与 $FISH 的最终兑换比例、发放方式待官方确认。",
+      "riskItems": [
+        "仅前 10,000 名有奖，1,001–10,000 名人均估算仅约 $10，投入时间前先衡量",
+        "积分→$FISH 兑换比例、发放方式未公布，奖金不是 guaranteed",
+        "$FISH 市值仅约 40–50 万美元、较历史高点跌约 99%，奖池美元估值波动极大",
+        "Telegram 上仿冒 @FEEDonTONbot 的钓鱼机器人多，只认官方 handle",
+        "奖池美元数字各来源不一（$129K / $160K–$255K），以官方 85.5 万亿 $FISH 的币量口径为准"
+      ],
+      "slug": "ton-fish-feed",
+      "sourceName": "TON FISH 官方 Telegram 机器人 @FEEDonTONbot（11 月 28 日上线公告）",
+      "sourceUrl": "https://t.me/FEEDonTONbot",
+      "status": "active",
+      "steps": [
+        {
+          "body": "准备一个 Telegram 账号；再准备支持 TON 的钱包，推荐 Tonkeeper 或 Telegram 内置 TON Space，作为领奖地址。",
+          "caution": "全程免费，不需要买币；只用小号/新钱包参与，别连主钱包。",
+          "id": 237,
+          "title": "准备 Telegram 账号 + TON 钱包"
+        },
+        {
+          "body": "在 Telegram 搜索并打开 @FEEDonTONbot，点 Start / Feed 启动 FEED Mini App。",
+          "caution": "务必核对 handle exactly 是 @FEEDonTONbot，仿冒机器人很多；不要点任何人私聊发来的所谓 FEED 链接。",
+          "id": 238,
+          "title": "打开官方机器人并核对 handle"
+        },
+        {
+          "body": "按应用内指引创建 GRAM Citizen Card，这是你的参赛身份。",
+          "caution": "卡片信息以应用内实际显示为准，创建过程如需付费请立即停下核对（官方口径为免费参与）。",
+          "id": 239,
+          "title": "创建 Citizen Card（市民卡）"
+        },
+        {
+          "body": "在应用钱包设置里连接 TON 钱包，此地址将作为奖品接收地址。",
+          "caution": "只做连接+签名验证身份的操作；签名时看清内容，凡是要求转账或授权代币支出的签名一律拒绝。",
+          "id": 240,
+          "title": "连接 TON 钱包"
+        },
+        {
+          "body": "每天打开应用领签到奖励，用完每日转盘（spin）次数，完成主页上的社交任务与每日任务攒分。",
+          "caution": "漏签会断连击；只做应用内显示的任务，别信群里流传的“刷分脚本”。",
+          "id": 241,
+          "title": "每天签到 + 转盘 + 做任务"
+        },
+        {
+          "body": "在 FEED 菜单选 Codes，输入 Golden Code 或 Personal Daily Code（每人每天最多兑换 1 个 Golden Code，每个码限前 100 人；Personal Daily Code 每天最多 11 次转盘）。",
+          "caution": "码的有效性以应用内兑换结果为准，网上流传的旧码多已失效；12 月 2 日 16:00 WIB（北京时间 17:00）官方 X Space「BACK TO THE VIBE」将公布一个 Secret Code（20 次转盘），以官方 X @tonfish_tg 当场公布为准。",
+          "id": 242,
+          "title": "兑换 Codes 拿额外转盘"
+        },
+        {
+          "body": "保持每日活跃冲进前 10,000 名；活动 12 月 31 日结束，奖励计划同日开始发放。",
+          "caution": "最终名次、发放方式与到账时间以官方后续公告为准，目前只确认了“前 10,000 名有奖”和“12 月 31 日发奖”，其余细节待确认。",
+          "id": 243,
+          "title": "冲榜并等结算"
+        }
+      ],
+      "symbol": null,
+      "taskCount": 5,
+      "tasks": [
+        {
+          "detail": "在 @FEEDonTONbot 内完成，钱包地址即领奖地址",
+          "done": false,
+          "id": 211,
+          "text": "创建 Citizen Card 并连接 TON 钱包"
+        },
+        {
+          "detail": "每天上线一次，用完当日转盘次数，不断签",
+          "done": false,
+          "id": 212,
+          "text": "每日签到 + 转盘"
+        },
+        {
+          "detail": "以应用内任务列表为准，优先做高分任务",
+          "done": false,
+          "id": 213,
+          "text": "完成每日任务与社交任务"
+        },
+        {
+          "detail": "Codes 菜单输入，关注官方 X @tonfish_tg 获取最新码；12 月 2 日 17:00（北京时间）X Space 有 Secret Code",
+          "done": false,
+          "id": 214,
+          "text": "兑换每日 Code 拿额外转盘"
+        },
+        {
+          "detail": "分享个人邀请链接，好友活跃可加分",
+          "done": false,
+          "id": 215,
+          "text": "邀请好友攒分"
+        }
+      ],
+      "updatedAt": 1798766751256
     },
     {
       "category": "claim",
@@ -8351,6 +8141,382 @@
         }
       ],
       "updatedAt": 1798680385169
+    },
+    {
+      "category": "claim",
+      "chain": null,
+      "confirmed": true,
+      "cost": "free",
+      "deadlineAt": 1798704000000,
+      "deadlineLabel": "DUSD 领取已于 2026-12-31 08:00 UTC 关闭，未领取份额作废；已领取者提现/赎回至 2027-01-31，勿再连接任何声称可补领的站点",
+      "description": "StandX 已取消代币发行，改为一次性发放 DUSD 稳定币空投，无锁仓；领取窗口 11 月 2 日至 12 月 31 日 08:00 UTC。注意：平台逐步关停，持仓 2027 年 1 月 15 日平仓，DUSD 赎回与提现 2027 年 1 月 31 日截止，领到后尽早赎回。",
+      "doneCount": 0,
+      "favorite": true,
+      "featured": false,
+      "id": 9,
+      "name": "StandX",
+      "officialUrl": "https://standx.com/airdrop",
+      "potential": 4,
+      "prepItems": [
+        "参与过 StandX 的原钱包"
+      ],
+      "rewardNote": "一次性 DUSD 稳定币分配，无锁仓；个人金额以领取页查询为准。",
+      "riskItems": [
+        "未领份额逾期作废，没有补领通道",
+        "领取入口只认官方链接，警惕仿冒领取页骗授权"
+      ],
+      "slug": "standx",
+      "sourceName": "Bittime 2026 年 11 月空投日历",
+      "sourceUrl": "https://www.bittime.com/en/blog/airdrop-november-2026",
+      "status": "ended",
+      "steps": [
+        {
+          "body": "用参与 StandX 时的钱包从官方渠道进入领取页（本站暂未核到直达链接，标注待确认），先看分配给你的 DUSD 数量。",
+          "caution": null,
+          "id": 36,
+          "title": "查额度"
+        },
+        {
+          "body": "按页面提示领取。本次是一次性稳定币分配、没有锁仓，领取动作本身不应要求你先存入任何资金。",
+          "caution": "凡是「先充值才能领」的页面都是仿冒站，立即关掉。",
+          "id": 37,
+          "title": "领取"
+        },
+        {
+          "body": "领取后在钱包 / 平台账户里核对 DUSD 余额。窗口到 2026-12-31 16:00（北京时间）关闭，未领作废。",
+          "caution": null,
+          "id": 38,
+          "title": "核对到账"
+        }
+      ],
+      "symbol": "DUSD",
+      "taskCount": 3,
+      "tasks": [
+        {
+          "detail": null,
+          "done": false,
+          "id": 28,
+          "text": "用原钱包查 DUSD 分配额度"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 29,
+          "text": "在 12-31 16:00 前完成领取"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 30,
+          "text": "核对 DUSD 到账"
+        }
+      ],
+      "updatedAt": 1798766751256
+    },
+    {
+      "category": "quest",
+      "chain": null,
+      "confirmed": false,
+      "cost": "free",
+      "deadlineAt": 1798704000000,
+      "deadlineLabel": "KuCoin GenLayer Learn & Earn 已于 2026-12-31 08:00 UTC（北京时间 16:00）结束，152,000 GEN 先到先得池关闭",
+      "description": "KuCoin GenLayer（GEN）Learn & Earn 进行中，截止 2026-12-31 08:00 UTC。学习页已开放（此前公告为 coming soon），课程奖励 34~200 GEN，先到先得。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 64,
+      "name": "KuCoin GenLayer（GEN）Learn & Earn",
+      "officialUrl": "https://www.kucoin.com/announcement/en-genlayer-gen-listing-campaign-1672000-gen-giveaway",
+      "potential": null,
+      "prepItems": [
+        "KuCoin 账户（做市商/机构账户不 eligible）",
+        "活动开始后查看学习页具体任务（待确认）"
+      ],
+      "rewardNote": "Learn & Earn 课程奖励 34~200 GEN，先到先得。",
+      "riskItems": [
+        "先到先得，单人份额可能很小",
+        "GEN 新上线波动大，奖励价值不确定",
+        "地区限制以 KuCoin 规则为准"
+      ],
+      "slug": "kucoin-genlayer-learn-earn",
+      "sourceName": "KuCoin 官方公告",
+      "sourceUrl": "https://www.kucoin.com/announcement/en-genlayer-gen-listing-campaign-1672000-gen-giveaway",
+      "status": "ended",
+      "steps": [
+        {
+          "body": "从官方公告链接进入，确认活动期为 2026-12-17 08:00 至 2026-12-31 08:00 UTC、奖池 152,000 GEN。",
+          "caution": "只认 KuCoin 官方公告链接，勿点私信/回复中的仿冒链接。",
+          "id": 301,
+          "title": "打开官方公告确认活动"
+        },
+        {
+          "body": "活动期内在 KuCoin 完成学习内容、答题及公告指定的任务；指定任务细节待学习页上线后确认。",
+          "caution": "学习页确切上线时点待确认，任务是否附带交易要求待确认，不要为刷奖励做不必要的交易。",
+          "id": 302,
+          "title": "完成学习与答题任务"
+        },
+        {
+          "body": "奖励先到先得分享，具体发放时间与单人份额以 KuCoin 公告/页面为准（待确认）。",
+          "caution": "先到先得，单人份额可能很小。",
+          "id": 303,
+          "title": "等待先到先得发放"
+        }
+      ],
+      "symbol": "GEN",
+      "taskCount": 2,
+      "tasks": [
+        {
+          "detail": "指定任务细节待学习页上线确认",
+          "done": false,
+          "id": 262,
+          "text": "完成 Learn & Earn 学习内容与答题"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 263,
+          "text": "在 2026-12-31 08:00 UTC 前完成全部任务"
+        }
+      ],
+      "updatedAt": 1798766751256
+    },
+    {
+      "category": "claim",
+      "chain": "HPP Mainnet",
+      "confirmed": true,
+      "cost": "gas_only",
+      "deadlineAt": 1798707600000,
+      "deadlineLabel": "Booost HPP 空投领取已于 2026-12-31 09:00 UTC 关闭；Booost App 计划 2027-01-15 关闭，HPP 主网计划 2027-02-28 停运迁移 Base",
+      "description": "HPP Booost 空投领取进行中，12-31 关闭不延期；另 HPP Mainnet 计划 2027-02-28 关闭并迁移 Base，与本次领取分开处理。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 85,
+      "name": "HPP Booost 空投领取",
+      "officialUrl": "https://portal.hpp.io/airdrop/hpp-booost-1/",
+      "potential": 2,
+      "prepItems": [
+        "Booost时期使用的钱包（或App内钱包备份）",
+        "HPP Mainnet上少量ETH付gas（可用官方Portal跨链桥转入）"
+      ],
+      "rewardNote": "Booost Airdrop #1，额度以门户查询为准；未领退回DAO金库",
+      "riskItems": [
+        "仅老用户可领，新用户无资格",
+        "领取需HPP链ETH gas",
+        "App关闭后团队无法恢复钱包"
+      ],
+      "slug": "hpp-booost-airdrop",
+      "sourceName": "HPP官方博客 Booost Service Closure Notice",
+      "sourceUrl": "https://blog.hpp.io/booost-service-closure-notice/",
+      "status": "ended",
+      "steps": [
+        {
+          "body": "手动输入官方博客给出的 portal.hpp.io/airdrop/hpp-booost-1/，不要点私信/回复里的链接。",
+          "caution": "官方称绝不私信索要助记词；出现AERGO v2类站点为诈骗",
+          "id": 385,
+          "title": "打开官方领取页"
+        },
+        {
+          "body": "连接快照时使用的钱包，查看是否有可领HPP；无额度即不符合资格，不要向任何人付款解锁。",
+          "caution": "资格口径为8月快照BYL积分/NFT，待门户显示为准",
+          "id": 386,
+          "title": "连接Booost钱包查额度"
+        },
+        {
+          "body": "领取在HPP Mainnet进行，需少量ETH付gas；不足时用官方Portal桥转入后提交领取，确认到账。",
+          "caution": "12-31后不可领且不延期",
+          "id": 387,
+          "title": "备gas并领取"
+        },
+        {
+          "body": "2027-01-15 App关闭前，用App内备份功能导出助记词/私钥并离线保存，再导入其他钱包验证。",
+          "caution": "助记词只写纸上，绝不发给任何人或填入网页",
+          "id": 388,
+          "title": "备份App内钱包"
+        }
+      ],
+      "symbol": "HPP",
+      "taskCount": 2,
+      "tasks": [
+        {
+          "detail": null,
+          "done": false,
+          "id": 336,
+          "text": "12-31前在HPP Portal领取Booost空投"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 337,
+          "text": "2027-01-15前备份Booost App内钱包"
+        }
+      ],
+      "updatedAt": 1798766751256
+    },
+    {
+      "category": "claim",
+      "chain": "Arc",
+      "confirmed": true,
+      "cost": "free",
+      "deadlineAt": 1798761540000,
+      "deadlineLabel": "XTEN 社区分配条款签署窗口已于 2026-12-31 23:59 UTC 关闭，未签署份额转入 Ecosystem Fund",
+      "description": "XTEN TGE 定于 2026-11-30，现货 15:00 UTC 开盘；首批分发 11 月 29 日启动，11 月 29 日 08:30 UTC 前签署进首批；签署窗口至 12 月 31 日。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 18,
+      "name": "Extended（XTEN）",
+      "officialUrl": "https://extended.exchange",
+      "potential": 4,
+      "prepItems": [
+        "此前参与 Extended Xpoints 积分计划的账号（11 月 6 日 00:00 UTC 快照时积分余额为正）",
+        "登录 Extended App 的账号与钱包",
+        "曾用 Starknet 账号者需准备一个自托管 EVM 钱包作为接收地址（具体指定流程待确认）"
+      ],
+      "rewardNote": "3 亿 XTEN（30% 创世供应），1 Xpoint ≈ 4.2857 XTEN，TGE 全额解锁",
+      "riskItems": [
+        "积分计划已于 11 月 2 日结束，新用户无法再赚 Xpoints；只有快照时有积分余额的账号可参与",
+        "TGE 日期未公布，XTEN 价格与上线时间均待确认",
+        "只在 extended.exchange 官方 App 内签署，任何收费或索要助记词的均为诈骗"
+      ],
+      "slug": "extended-xten",
+      "sourceName": "Airdrops.io",
+      "sourceUrl": "http://airdrops.io/extended/",
+      "status": "ended",
+      "steps": [
+        {
+          "body": "在浏览器打开 extended.exchange，登录此前参与 Xpoints 计划的账号。只通过官方 App 操作，不要点击回复、私信或广告里的链接。",
+          "caution": "Extended 不会主动私信索要助记词或收费。",
+          "id": 75,
+          "title": "打开官方 Extended App"
+        },
+        {
+          "body": "App 内会提示接受 XTEN Community Distribution Terms（社区分配条款），按提示签署。签署免费、无需 gas，窗口为 11 月 11 日至 12 月 31 日 23:59 UTC。",
+          "caution": "12 月 31 日 23:59 UTC 前未签署，份额将划归生态基金。",
+          "id": 76,
+          "title": "签署社区分配条款"
+        },
+        {
+          "body": "签署条款后即可在 App 内查看自己的 XTEN 分配（约 1 Xpoint = 4.2857 XTEN）。",
+          "caution": "分配以 11 月 6 日 00:00 UTC 快照为准。",
+          "id": 77,
+          "title": "查看 XTEN 分配"
+        },
+        {
+          "body": "XTEN 的 TGE 日期尚未公布，官方称将另行公告；签署条款后按官方后续通知领取。TGE 时间、领取流程待确认。",
+          "caution": "在官方公布前，任何声称可提前领取 XTEN 的页面均为假冒。",
+          "id": 78,
+          "title": "等待 TGE 公告"
+        }
+      ],
+      "symbol": "XTEN",
+      "taskCount": 4,
+      "tasks": [
+        {
+          "detail": "11 月 11 日至 12 月 31 日 23:59 UTC，免费签署",
+          "done": false,
+          "id": 67,
+          "text": "在 Extended App 内签署社区分配条款"
+        },
+        {
+          "detail": "约 1 Xpoint = 4.2857 XTEN",
+          "done": false,
+          "id": 68,
+          "text": "签署后查看 XTEN 分配"
+        },
+        {
+          "detail": "按 App 内提示操作",
+          "done": false,
+          "id": 69,
+          "text": "Starknet 账号用户指定自托管 EVM 接收钱包"
+        },
+        {
+          "detail": "TGE 日期待公布",
+          "done": false,
+          "id": 70,
+          "text": "关注官方 TGE 日期公告"
+        }
+      ],
+      "updatedAt": 1798766751256
+    },
+    {
+      "category": "claim",
+      "chain": "Katana",
+      "confirmed": true,
+      "cost": "gas_only",
+      "deadlineAt": 1798761540000,
+      "deadlineLabel": "Legacy KAT 早期奖励领取已于 2026-12-31 23:59 UTC 关闭，未领取部分不可再领；已到账 KAT 与 avKAT 不受影响",
+      "description": "Katana Foundation 提醒：早期活动未领取的 KAT 须在 2026-12-31 23:59 UTC 前领取，逾期不可再领。覆盖预存款、Kaito Yappers、创始 KAT 质押/预质押、手动 vKAT 质押退出费分配四类早期参与者；已在钱包的 KAT 与 avKAT 不受影响。仅老用户可领，新用户无资格。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 91,
+      "name": "Katana Legacy KAT 早期奖励领取",
+      "officialUrl": "https://katana.network/blog/legacy-kat-reward-campaigns",
+      "potential": 2,
+      "prepItems": [
+        "当初参与早期活动的原钱包",
+        "钱包内备少量 ETH 付 Katana 网络 gas（具体数额待确认）"
+      ],
+      "rewardNote": "领取的是早期活动已累积未领的 KAT，金额因人而异，官方未公布统一数额。",
+      "riskItems": [
+        "仅早期参与者可领，新用户无资格，不要为此买 KAT",
+        "逾期未领不可再领且未公布延期",
+        "谨防仿冒领取站与私信诈骗，绝不输入助记词/私钥"
+      ],
+      "slug": "katana-legacy-kat-claim",
+      "sourceName": "Katana Foundation 官方博客",
+      "sourceUrl": "https://katana.network/blog/legacy-kat-reward-campaigns",
+      "status": "ended",
+      "steps": [
+        {
+          "body": "预存款、Kaito Yappers、创始 KAT 质押/预质押、手动 vKAT 退出费分配，任一类且从未领取才有份；新用户不用参与。",
+          "caution": "奖励绑定原活动钱包地址，换钱包查不到",
+          "id": 412,
+          "title": "确认自己属于四类早期参与者"
+        },
+        {
+          "body": "打开 Katana Foundation 官方博客文章，按文中指引进入 Katana App，连接原钱包。",
+          "caution": "只认 katana.network 域名，勿点回复/私信里的领取链接，官方不会索要助记词",
+          "id": 413,
+          "title": "从官方博客进入 App"
+        },
+        {
+          "body": "连接后查看可领 KAT，在 2026-12-31 23:59 UTC 前提交领取交易并确认上链。",
+          "caution": "预留 gas；卡在截止前最后一刻有失败风险，尽量提前",
+          "id": 414,
+          "title": "查询并领取"
+        },
+        {
+          "body": "LP 质押激励已于 2026-11-17 代币经济更新后停止，如仍有质押 LP，可解除质押并领取未领奖励；avKAT 不受本次截止影响。",
+          "caution": "解除质押前确认页面显示的金额与状态",
+          "id": 415,
+          "title": "顺手处理 LP 质押"
+        }
+      ],
+      "symbol": "KAT",
+      "taskCount": 3,
+      "tasks": [
+        {
+          "detail": null,
+          "done": false,
+          "id": 354,
+          "text": "用原活动钱包连接 Katana 官方 App 查询未领 KAT"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 355,
+          "text": "在 2026-12-31 23:59 UTC 前完成领取交易"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 356,
+          "text": "如有已质押 LP，留意 LP 质押激励已停，可考虑解除质押并领未领奖励"
+        }
+      ],
+      "updatedAt": 1798766751256
     },
     {
       "category": "testnet",
