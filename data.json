@@ -1,6 +1,139 @@
 {
-  "lastRefreshedAt": "2027-01-01T01:25:51.256Z",
+  "lastRefreshedAt": "2027-01-02T01:28:24.199Z",
   "news": [
+    {
+      "createdAt": 1798853304199,
+      "id": 541,
+      "kind": "new",
+      "projectSlug": "meteora-ant-lp-bounty-claim",
+      "text": "新收录：Meteora ANT LP Army Bounty 领取（USDC），详情页已附保姆级教程与任务清单。"
+    },
+    {
+      "createdAt": 1798853304199,
+      "id": 540,
+      "kind": "new",
+      "projectSlug": "usd-ai-chip-season2-claim",
+      "text": "新收录：USD.AI Season 2 CHIP 领取，详情页已附保姆级教程与任务清单。"
+    },
+    {
+      "createdAt": 1798853304199,
+      "id": 539,
+      "kind": "new",
+      "projectSlug": "jupiter-asr-q3-2026",
+      "text": "新收录：Jupiter ASR Q3 2026 领取（JUP），详情页已附保姆级教程与任务清单。"
+    },
+    {
+      "createdAt": 1798853304199,
+      "id": 538,
+      "kind": "new",
+      "projectSlug": "okx-onchain-earn-usdt-spark",
+      "text": "新收录：OKX Onchain Earn USDT Spark（X Layer）奖励延期，详情页已附保姆级教程与任务清单。"
+    },
+    {
+      "createdAt": 1798853304199,
+      "id": 537,
+      "kind": "new",
+      "projectSlug": "revuto-r-mining",
+      "text": "新收录：Revuto R Mining 积分挖矿，详情页已附保姆级教程与任务清单。"
+    },
+    {
+      "createdAt": 1798853304199,
+      "id": 536,
+      "kind": "deadline",
+      "projectSlug": "variational-var-genesis",
+      "text": "Variational 首批登记 1 月 7 日 00:00 UTC 截止，TGE 定于 1 月 20 日。"
+    },
+    {
+      "createdAt": 1798853304199,
+      "id": 535,
+      "kind": "deadline",
+      "projectSlug": "kucoin-power-learn-earn",
+      "text": "KuCoin POWER Learn & Earn 1 月 5 日 08:00 UTC 截止，先到先得。"
+    },
+    {
+      "createdAt": 1798853304199,
+      "id": 534,
+      "kind": "deadline",
+      "projectSlug": "gate-convert-lucky-draw-2026-12-28",
+      "text": "Gate Convert 闪兑抽奖与 ETF 新年回归均 1 月 4 日截止，未见延期。"
+    },
+    {
+      "createdAt": 1798853304199,
+      "id": 533,
+      "kind": "alert",
+      "projectSlug": "standx",
+      "text": "StandX 领取已关闭且平台关停，剩余资金提现/赎回最后期限 1 月 31 日。"
+    },
+    {
+      "createdAt": 1798853304199,
+      "id": 532,
+      "kind": "alert",
+      "projectSlug": "teneo-beacon",
+      "text": "Teneo 官方警告假 checker，只认官方入口，勿连接陌生领取页。"
+    },
+    {
+      "createdAt": 1798853304199,
+      "id": 531,
+      "kind": "alert",
+      "projectSlug": "axis-robotics",
+      "text": "Axis 官方两份文件对 1 月 21 日解锁量口径冲突，领取前留意项目方澄清。"
+    },
+    {
+      "createdAt": 1798853304199,
+      "id": 530,
+      "kind": "update",
+      "projectSlug": "elyon-chain",
+      "text": "Elyon 官方确认 vesting 锚点固定不随 TGE 移动，首次解锁 1 月 17 日，TGE 目标 1 月底。"
+    },
+    {
+      "createdAt": 1798853304199,
+      "id": 529,
+      "kind": "update",
+      "projectSlug": "ton-fish-feed",
+      "text": "TON FISH FEED Season 2 已开启跑满 1 月，S1 排名冻结审查中，签到满 10 天可抽奖。"
+    },
+    {
+      "createdAt": 1798853304199,
+      "id": 528,
+      "kind": "update",
+      "projectSlug": "kucoin-oceansky-ocn-learn-earn",
+      "text": "KuCoin OceanSky Learn & Earn 今日 08:00 UTC 已开启，至 1 月 16 日分 18 万 OCN，先到先得。"
+    },
+    {
+      "createdAt": 1798853304199,
+      "id": 527,
+      "kind": "new",
+      "projectSlug": "meteora-ant-lp-bounty-claim",
+      "text": "新收录 Meteora ANT bounty USDC 领取至 1 月 10 日，仅历史 LP 钱包。"
+    },
+    {
+      "createdAt": 1798853304199,
+      "id": 526,
+      "kind": "new",
+      "projectSlug": "usd-ai-chip-season2-claim",
+      "text": "新收录 USD.AI Season 2 CHIP 领取至 1 月 31 日，未领作废。"
+    },
+    {
+      "createdAt": 1798853304199,
+      "id": 525,
+      "kind": "new",
+      "projectSlug": "jupiter-asr-q3-2026",
+      "text": "新收录 Jupiter ASR Q3 领取：历史质押钱包至 1 月 12 日，未领回金库。"
+    },
+    {
+      "createdAt": 1798853304199,
+      "id": 524,
+      "kind": "new",
+      "projectSlug": "okx-onchain-earn-usdt-spark",
+      "text": "新收录 OKX USDT Spark 奖励延期至 1 月 21 日，奖池 10 万 USDT，最低 1 USDT 申购。"
+    },
+    {
+      "createdAt": 1798853304199,
+      "id": 523,
+      "kind": "new",
+      "projectSlug": "revuto-r-mining",
+      "text": "新收录 Revuto R Mining：1 月 1 日开启的零成本积分挖矿，基础 1 R/小时，兑换口径待确认。"
+    },
     {
       "createdAt": 1798766751256,
       "id": 522,
@@ -287,139 +420,6 @@
       "kind": "deadline",
       "projectSlug": "kucoin-genlayer-learn-earn",
       "text": "KuCoin GenLayer Learn & Earn 12-31 08:00 UTC 截止。"
-    },
-    {
-      "createdAt": 1798507904261,
-      "id": 481,
-      "kind": "deadline",
-      "projectSlug": "extended-xten",
-      "text": "Extended 须在 12-31 23:59 UTC 前签条款领取。"
-    },
-    {
-      "createdAt": 1798507904261,
-      "id": 480,
-      "kind": "deadline",
-      "projectSlug": "standx",
-      "text": "StandX 领取 12-31 08:00 UTC 关闭，未领作废。"
-    },
-    {
-      "createdAt": 1798507904261,
-      "id": 479,
-      "kind": "deadline",
-      "projectSlug": "hpp-booost-airdrop",
-      "text": "HPP Booost 领取 12-31 09:00 UTC 关闭（门户口径）且不延期，别拖到跨年。"
-    },
-    {
-      "createdAt": 1798507904261,
-      "id": 478,
-      "kind": "deadline",
-      "projectSlug": "kucoin-openhelix-learn-earn",
-      "text": "KuCoin Openhelix Learn & Earn 今日 12-29 08:00 UTC 截止，还没答题的抓紧。"
-    },
-    {
-      "createdAt": 1798507904261,
-      "id": 477,
-      "kind": "alert",
-      "projectSlug": "gaea-airdrop",
-      "text": "GAEA 原定领取/TGE 节点已过但落地未获官方实证，已改标结束，勿再按可领取操作。"
-    },
-    {
-      "createdAt": 1798507904261,
-      "id": 476,
-      "kind": "ended",
-      "projectSlug": "ondo-perps-points",
-      "text": "Ondo Perps Points Season 1 领取窗口已于 12-28 13:30 UTC 关闭，奖励预计 2027-01-07 发放。"
-    },
-    {
-      "createdAt": 1798421181847,
-      "id": 475,
-      "kind": "new",
-      "projectSlug": "hydra-testnet",
-      "text": "新收录：Hydra 公共测试网，详情页已附保姆级教程与任务清单。"
-    },
-    {
-      "createdAt": 1798421181847,
-      "id": 474,
-      "kind": "new",
-      "projectSlug": "hpp-booost-airdrop",
-      "text": "新收录：HPP Booost 空投领取，详情页已附保姆级教程与任务清单。"
-    },
-    {
-      "createdAt": 1798421181847,
-      "id": 473,
-      "kind": "update",
-      "projectSlug": "kucoin-newera-learn-earn",
-      "text": "KuCoin NewEra Learn & Earn奖池口径更新为50万NEA，12月29日开启至1月12日"
-    },
-    {
-      "createdAt": 1798421181847,
-      "id": 472,
-      "kind": "deadline",
-      "projectSlug": "standx",
-      "text": "StandX DUSD领取与Extended XTEN签条款均12月31日截止，StandX为北京时间16:00先关"
-    },
-    {
-      "createdAt": 1798421181847,
-      "id": 471,
-      "kind": "deadline",
-      "projectSlug": "kucoin-openhelix-learn-earn",
-      "text": "KuCoin Openhelix Learn & Earn明日12月29日16:00（北京时间）截止"
-    },
-    {
-      "createdAt": 1798421181847,
-      "id": 470,
-      "kind": "new",
-      "projectSlug": "hydra-testnet",
-      "text": "新收录：Hydra公共测试网零成本可领tHYDRA练质押/部署，空投未宣布"
-    },
-    {
-      "createdAt": 1798421181847,
-      "id": 469,
-      "kind": "new",
-      "projectSlug": "hpp-booost-airdrop",
-      "text": "新收录：HPP Booost老用户空投领取12月31日截止，不延期"
-    },
-    {
-      "createdAt": 1798421181847,
-      "id": 468,
-      "kind": "update",
-      "projectSlug": "variational-var-genesis",
-      "text": "Variational定VAR于1月20日在Arc TGE，Genesis占32%；首轮登记1月7日截止，条款排除中国大陆居民"
-    },
-    {
-      "createdAt": 1798421181847,
-      "id": 467,
-      "kind": "alert",
-      "projectSlug": "gaea-airdrop",
-      "text": "GAEA资格确认窗口今日23:30（北京时间）关、TGE同刻；无付费卡倍率或为0，只认官方门户"
-    },
-    {
-      "createdAt": 1798421181847,
-      "id": 466,
-      "kind": "deadline",
-      "projectSlug": "ondo-perps-points",
-      "text": "Ondo Perps Season 1领取今日21:30（北京时间）截止，未领作废，奖励1月7日分发"
-    },
-    {
-      "createdAt": 1798334919031,
-      "id": 465,
-      "kind": "new",
-      "projectSlug": "kucoin-newera-learn-earn",
-      "text": "新收录：KuCoin NewEra（NEA）Learn & Earn，详情页已附保姆级教程与任务清单。"
-    },
-    {
-      "createdAt": 1798334919031,
-      "id": 464,
-      "kind": "new",
-      "projectSlug": "injective-treasure-hunt-2026",
-      "text": "新收录：Injective 2026 Multichain Treasure Hunt（免费抽奖入口），详情页已附保姆级教程与任务清单。"
-    },
-    {
-      "createdAt": 1798334919031,
-      "id": 463,
-      "kind": "new",
-      "projectSlug": "ravenet-ai-testnet",
-      "text": "新收录：RAVENET AI 测试网积分（Early Alpha），详情页已附保姆级教程与任务清单。"
     }
   ],
   "projects": [
@@ -762,7 +762,7 @@
       "confirmed": false,
       "cost": "mixed",
       "deadlineAt": 1799251200000,
-      "deadlineLabel": "周结算滚动进行中：上一周已于 2026-12-30 16:00 UTC 关闭，下一周暂按 2027-01-06 16:00 UTC 关闭（周三 16:00 UTC 口径）；整体结束日/代币未公布",
+      "deadlineLabel": "2027-01-06 16:00 UTC 为第 9 个积分周截止（X 账号须 15:59 UTC 前绑定），非最终快照；积分按周结算，最终快照日/TGE 待官方确认",
       "description": "42 Points 为周结算积分计划，靠 USDT 交易量及持仓至结算等计分，非零成本、无免费路线；官方尚未公布代币、兑换率与最终快照，积分可能无价值。",
       "doneCount": 0,
       "favorite": false,
@@ -845,7 +845,7 @@
           "text": "每周查看积分与排行榜"
         }
       ],
-      "updatedAt": 1798680385169
+      "updatedAt": 1798853304199
     },
     {
       "category": "points",
@@ -853,7 +853,7 @@
       "confirmed": true,
       "cost": "mixed",
       "deadlineAt": 1799280000000,
-      "deadlineLabel": "On-Chain Trader Rewards 已于 2026-12-30 结束，最后一轮积分与 USDC 于 12-30 发放；创世空投首轮登记/签署至 2027-01-07 00:00 UTC（1-20 TGE 发放），迟登记至 2027-02-27",
+      "deadlineLabel": "首批登记截止 2027-01-07 00:00 UTC（至少 1 积分、签空投条款）；最终积分发放 01-15，TGE/首批分发 01-20，最终登记截止 02-27 00:00 UTC",
       "description": "12-24/25 官方公布 VAR 代币经济与日程：总量10亿，Genesis 分配32%（3.2亿）按积分比例、TGE 全解锁，首发 Circle Arc。至少1积分账户须登记并签空投条款；首轮截止2027-01-07 00:00 UTC，TGE/首轮分发2027-01-20，最终积分分发2027-01-15，迟登截止2027-02-27 00:00 UTC（3月1日分发，未签份额可能销毁）。条款排除美国、加拿大、台湾、中国大陆等地区居民，参与前务必核对资格。",
       "doneCount": 0,
       "favorite": false,
@@ -913,7 +913,73 @@
           "text": "在 Omni 应用内登记并签署 VAR 空投条款"
         }
       ],
-      "updatedAt": 1798680385169
+      "updatedAt": 1798853304199
+    },
+    {
+      "category": "claim",
+      "chain": "Solana",
+      "confirmed": true,
+      "cost": "gas_only",
+      "deadlineAt": 1799567940000,
+      "deadlineLabel": "领取至 2027-01-10（官方未给确切时刻，按北京时间当日 23:59 折算，建议提前领）",
+      "description": "Meteora ANT LP Army Bounty：2026-11-19 至 12-03 在 DLMM/DLMM Pro 为 ANT 提供流动性的钱包，可分 25,000 USDC 奖池，领取至 2027-01-10。活动已结束，新存入不计资格。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 98,
+      "name": "Meteora ANT LP Army Bounty 领取（USDC）",
+      "officialUrl": "https://meteora.ag/campaigns",
+      "potential": 2,
+      "prepItems": [
+        "当时提供 ANT 流动性的原 Solana 钱包",
+        "少量 SOL 付领取 gas"
+      ],
+      "rewardNote": "25,000 USDC 按手续费权重分配",
+      "riskItems": [
+        "仅历史 LP 钱包有资格，新参与无效",
+        "领取窗口钓鱼站多，只认官方页"
+      ],
+      "slug": "meteora-ant-lp-bounty-claim",
+      "sourceName": "Meteora Campaigns 官方页",
+      "sourceUrl": "https://meteora.ag/campaigns",
+      "status": "claimable",
+      "steps": [
+        {
+          "body": "手动输入 Meteora 官方地址进入 Campaigns，找到 ANT LP Army Bounty。",
+          "caution": "不要点回复/私信/广告里的链接。",
+          "id": 437,
+          "title": "打开官方 Campaigns"
+        },
+        {
+          "body": "连接当时持有 ANT 仓位的 Solana 钱包查看可领 USDC。",
+          "caution": "换钱包查不到资格；绝不输入助记词。",
+          "id": 438,
+          "title": "连接原钱包"
+        },
+        {
+          "body": "确认金额后提交领取交易并核对到账。",
+          "caution": "官方未公布宽限期，按 1 月 10 日为最终期限处理。",
+          "id": 439,
+          "title": "领取"
+        }
+      ],
+      "symbol": "USDC",
+      "taskCount": 2,
+      "tasks": [
+        {
+          "detail": null,
+          "done": false,
+          "id": 374,
+          "text": "连接原 LP 钱包查看 ANT bounty 金额"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 375,
+          "text": "在 2027-01-10 前领取 USDC"
+        }
+      ],
+      "updatedAt": 1798853304199
     },
     {
       "category": "claim",
@@ -921,7 +987,7 @@
       "confirmed": true,
       "cost": "free",
       "deadlineAt": 1799571600000,
-      "deadlineLabel": "2027-01-10 09:00 UTC 为未选择者 Vest 选择死线，逾期分配作废；已选 Instant 者领取 35%，结束日待公布；Vest 首期 2027-01-11 09:00 UTC 起逐月手动领取",
+      "deadlineLabel": "Season 1 未选方案者须在 2027-01-10 09:00 UTC 前选择 Vest（12 期月付），逾期没收；Instant Claim 已于 2026-12-11 关闭",
       "description": "$PREDICT 已于 2026-12-11 TGE，Season 1 空投领取开放：可选 35% 立即解锁，或 100% 分 12 个月 vesting（选 vesting 者一个月内可改选即时解锁）。硬截止精确时分待官方确认，逾期未领作废。",
       "doneCount": 0,
       "favorite": true,
@@ -997,7 +1063,7 @@
           "text": "截图保存选择结果"
         }
       ],
-      "updatedAt": 1797473167028
+      "updatedAt": 1798853304199
     },
     {
       "category": "quest",
@@ -1066,12 +1132,79 @@
       "updatedAt": 1798507904261
     },
     {
+      "category": "claim",
+      "chain": "Solana",
+      "confirmed": true,
+      "cost": "gas_only",
+      "deadlineAt": 1799762400000,
+      "deadlineLabel": "领取至 2027-01-12（官方文档未给确切时刻，第三方称 14:00 UTC，建议 1 月 11 日前领完）",
+      "description": "Jupiter 季度 Active Staking Rewards：2026 年 7–9 月平均质押至少 50 JUP 的钱包可分 5,000 万 JUP 池，领取至 2027-01-12，未领回社区金库。奖励直接进入质押余额而非流动 JUP。历史资格制，新人现在质押补不上本轮。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 96,
+      "name": "Jupiter ASR Q3 2026 领取（JUP）",
+      "officialUrl": "https://docs.jup.ag/user-docs/more/dao/asr",
+      "potential": 3,
+      "prepItems": [
+        "2026 年 7–9 月平均质押 ≥50 JUP 的原钱包",
+        "少量 SOL 付 gas（约 0.01 SOL）"
+      ],
+      "rewardNote": "5,000 万 JUP 池按时间加权质押分配，进入质押余额",
+      "riskItems": [
+        "仅历史质押钱包有资格",
+        "领取的是质押余额，不能立即卖出",
+        "未领部分回社区金库"
+      ],
+      "slug": "jupiter-asr-q3-2026",
+      "sourceName": "Jupiter 官方文档 ASR",
+      "sourceUrl": "https://docs.jup.ag/user-docs/more/dao/asr",
+      "status": "claimable",
+      "steps": [
+        {
+          "body": "前提是 2026 年 7–9 月平均质押至少 50 JUP；现在新质押不计入本轮。",
+          "caution": "无历史资格的钱包显示为零属正常。",
+          "id": 431,
+          "title": "确认资格"
+        },
+        {
+          "body": "按官方文档指引连接当时质押的钱包到 Rewards 页，查看可领金额。",
+          "caution": "只从官方文档进入，谨防仿冒领取站；绝不输入助记词。",
+          "id": 432,
+          "title": "从官方文档进入领取"
+        },
+        {
+          "body": "点 Claim 并在钱包确认交易，奖励进入质押余额。",
+          "caution": "质押解除 7 天冷却期内不能领取，需等冷却结束或先取消解除。",
+          "id": 433,
+          "title": "领取并确认"
+        }
+      ],
+      "symbol": "JUP",
+      "taskCount": 2,
+      "tasks": [
+        {
+          "detail": null,
+          "done": false,
+          "id": 370,
+          "text": "连接原质押钱包查看 Q3 ASR 金额"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 371,
+          "text": "在 2027-01-12 前完成领取"
+        }
+      ],
+      "updatedAt": 1798853304199
+    },
+    {
       "category": "quest",
       "chain": "KuCoin / Base",
       "confirmed": true,
       "cost": "free",
       "deadlineAt": 1800086400000,
-      "deadlineLabel": "2027-01-02 08:00 至 2027-01-16 08:00 UTC（北京时间 1 月 2 日 16:00 至 1 月 16 日 16:00）；1 月 1 日尚未开课",
+      "deadlineLabel": "Learn & Earn 已于 2027-01-02 08:00 UTC 开启，至 2027-01-16 08:00 UTC，分 180,000 OCN，先到先得",
       "description": "KuCoin 上线 OceanSky（OCN）的 Learn & Earn：完成学习内容、答题与指定任务，先到先得分享 180,000 OCN。官方公告写明学习页 coming soon，1 月 2 日开课后以页面实际任务为准。",
       "doneCount": 0,
       "favorite": false,
@@ -1149,7 +1282,7 @@
           "text": "在 1 月 16 日 08:00 UTC 前完成全部步骤"
         }
       ],
-      "updatedAt": 1798766751256
+      "updatedAt": 1798853304199
     },
     {
       "category": "testnet",
@@ -1326,6 +1459,79 @@
       "updatedAt": 1797902798684
     },
     {
+      "category": "quest",
+      "chain": null,
+      "confirmed": true,
+      "cost": "mixed",
+      "deadlineAt": 1800489600000,
+      "deadlineLabel": "延期期至 2027-01-21 00:00 UTC，奖池 100,000 USDT",
+      "description": "OKX 官方 2026-12-31 公告延期 Onchain Earn USDT Spark（X Layer）奖励：2027-01-01 至 01-21 UTC，奖池 100,000 USDT，最低申购 1 USDT，奖励按申购额比例每日发放。这是 Earn 收益加成而非免费空投，适合已有闲置 USDT 顺手参与。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 95,
+      "name": "OKX Onchain Earn USDT Spark（X Layer）奖励延期",
+      "officialUrl": "https://www.okx.com/help/onchain-earns-usdt-spark-x-layer-reward-campaign-extended",
+      "potential": 2,
+      "prepItems": [
+        "已完成 KYC 的 OKX 账号",
+        "至少 1 USDT（资金占用，非消耗）"
+      ],
+      "rewardNote": "按申购额比例每日发放 USDT 奖励",
+      "riskItems": [
+        "Earn 收益加成不是免费空投，小额奖励可忽略",
+        "涉及链上协议风险",
+        "不值得为活动新充值大额"
+      ],
+      "slug": "okx-onchain-earn-usdt-spark",
+      "sourceName": "OKX 官方帮助中心公告",
+      "sourceUrl": "https://www.okx.com/help/onchain-earns-usdt-spark-x-layer-reward-campaign-extended",
+      "status": "active",
+      "steps": [
+        {
+          "body": "App：Explore → Onchain Earn；Web：Grow → Earn → Onchain Earn。",
+          "caution": "只从 OKX 官方 App/站内进入。",
+          "id": 428,
+          "title": "进入 Onchain Earn"
+        },
+        {
+          "body": "选 USDT → Spark (X Layer)，申购至少 1 USDT。",
+          "caution": "1 USDT 份额奖励可忽略；金额越大份额越大，但资金占用与链上协议风险同步放大。",
+          "id": 429,
+          "title": "申购 Spark"
+        },
+        {
+          "body": "奖励在基础收益之外按比例每日发放到资金账户。",
+          "caution": "APR 与分配口径以页面为准，部分国家/地区不可参与。",
+          "id": 430,
+          "title": "查看每日奖励"
+        }
+      ],
+      "symbol": null,
+      "taskCount": 3,
+      "tasks": [
+        {
+          "detail": null,
+          "done": false,
+          "id": 367,
+          "text": "确认 OKX 账号已 KYC"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 368,
+          "text": "申购 USDT Spark（X Layer）至少 1 USDT"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 369,
+          "text": "活动期内保持申购并查看每日奖励"
+        }
+      ],
+      "updatedAt": 1798853304199
+    },
+    {
       "category": "claim",
       "chain": "Solana",
       "confirmed": true,
@@ -1412,7 +1618,7 @@
       "confirmed": true,
       "cost": "mixed",
       "deadlineAt": 1801007940000,
-      "deadlineLabel": "2027-01-26 23:59 UTC 结束；饼干须在活动期内领取并合成，未领取不计分",
+      "deadlineLabel": "2026-12-30 06:00 UTC 至 2027-01-26 23:59 UTC，300 万 USDC 奖池；12-30 官方更新：指定交易对 TON/USDC、TON/USDT 改为 GRAM/USDC、GRAM/USDT",
       "description": "币安官方新年活动：2026-12-30 06:00 UTC 至 2027-01-26 23:59 UTC 完成任务收集字母饼干计分，按积分瓜分 3,000,000 USDC 奖池，单人上限 2,027 USDC，奖励 2027-02-12 前发至现货账户。仅查看年度回顾为免费任务，其余多为交易/理财/支付等需真实资金的任务，非纯零撸。",
       "doneCount": 0,
       "favorite": false,
@@ -1509,7 +1715,7 @@
           "text": "活动期内及时领取每块饼干，未领取不计分"
         }
       ],
-      "updatedAt": 1798680385169
+      "updatedAt": 1798853304199
     },
     {
       "category": "quest",
@@ -1590,6 +1796,73 @@
         }
       ],
       "updatedAt": 1798766751256
+    },
+    {
+      "category": "claim",
+      "chain": "Arbitrum",
+      "confirmed": true,
+      "cost": "gas_only",
+      "deadlineAt": 1801382340000,
+      "deadlineLabel": "领取至 2027-01-31（官方只给日期，按北京时间当日 23:59 折算，建议提前数日领）",
+      "description": "USD.AI Season 2 共 225M CHIP（供应量 2.25%）分配给 Season 2 积分持有者，Arbitrum 上领取、无锁仓，2027-01-31 关闭，未领作废。Season 3 积分需真实资金，非零成本。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 97,
+      "name": "USD.AI Season 2 CHIP 领取",
+      "officialUrl": "https://app.usd.ai/chip?tab=claim",
+      "potential": 3,
+      "prepItems": [
+        "赚取 Season 2 积分的原钱包",
+        "Arbitrum 上少量 ETH 付 gas"
+      ],
+      "rewardNote": "225M CHIP 按 Season 2 积分分配，无锁仓",
+      "riskItems": [
+        "仅 Season 2 积分钱包有资格",
+        "未领作废且不结转下一季",
+        "CHIP 价格波动风险"
+      ],
+      "slug": "usd-ai-chip-season2-claim",
+      "sourceName": "USD.AI 官方博客",
+      "sourceUrl": "https://usd.ai/blog/allo-game-flatiron-ends-metropolitan-begins",
+      "status": "claimable",
+      "steps": [
+        {
+          "body": "手动输入官方 App 地址进入 CHIP 领取页，连接赚积分的原钱包。",
+          "caution": "不要点私信/回复里的领取链接。",
+          "id": 434,
+          "title": "打开官方领取页"
+        },
+        {
+          "body": "确认网络为 Arbitrum、核对 CHIP 金额后提交领取。",
+          "caution": "Solana 侧积分需此前已绑定 EVM 钱包，未绑定的可能无法领取，待确认。",
+          "id": 435,
+          "title": "核对分配并领取"
+        },
+        {
+          "body": "领取后在钱包查看 CHIP 余额。",
+          "caution": "2027-01-31 后未领 CHIP 作废。",
+          "id": 436,
+          "title": "确认到账"
+        }
+      ],
+      "symbol": "CHIP",
+      "taskCount": 2,
+      "tasks": [
+        {
+          "detail": null,
+          "done": false,
+          "id": 372,
+          "text": "连接原钱包查看 Season 2 CHIP 分配"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 373,
+          "text": "在 Arbitrum 完成领取"
+        }
+      ],
+      "updatedAt": 1798853304199
     },
     {
       "category": "testnet",
@@ -1990,7 +2263,7 @@
       "confirmed": true,
       "cost": "free",
       "deadlineAt": null,
-      "deadlineLabel": "Season 3 Titan Points 进行中、结束日待官方确认；STRN 归属 Month 1 月度积分窗口已于 2027-01-01 00:00 UTC 关闭，后续月份仍需逐月达标",
+      "deadlineLabel": "Season 3 Titan Points 进行中、结束日待官方确认；STRN Month 1 窗口已于 2027-01-01 00:00 UTC 关闭，Month 2 至 2027-02-01 00:00 UTC，后续每月 1 日 00:00 UTC 关闭、直至 2027-09-01",
       "description": "Season 3 Titan Points 进行中，Month 1 于 2027-01-01 00:00 UTC 关闭；STRN 已于 2026-12-09 上线，12-18 起降低 vesting 积分要求（S1 YT 免要求、S2 YT 按 50%、其他按 80%）。支线：X Layer Pendle USDat 市场 PT Boost 已结束，12-18 至 12-25 当周 $37,500 激励全部给 YT 持有人。",
       "doneCount": 0,
       "favorite": false,
@@ -2072,7 +2345,7 @@
           "text": "确认登记状态显示成功"
         }
       ],
-      "updatedAt": 1798766751256
+      "updatedAt": 1798853304199
     },
     {
       "category": "claim",
@@ -2362,7 +2635,7 @@
       "confirmed": false,
       "cost": "gas_only",
       "deadlineAt": null,
-      "deadlineLabel": "Epoch 0 分配已开放查看，初始领取免费、无截止日，3 个月 cliff 后 12 个月线性释放；Epoch 1 已上线、XP 从零重新计（12-17 更新已核）",
+      "deadlineLabel": "Epoch 0 分配已开放查看，初始领取免费、无截止日，3 个月 cliff 后 12 个月线性释放；注意官方 Incentiv+ 页仍称未来 epoch 未公布，与 Portal 内 Epoch 1 口径待对齐",
       "description": "Epoch 0 已结束，分配自 2026-12-03 起可在 Portal Claim Center 查看，但释放为结束起 3 个月 cliff + 12 个月线性 vesting，当前不可提领，不再标为可领取。",
       "doneCount": 0,
       "favorite": false,
@@ -2446,7 +2719,7 @@
           "text": "推荐新用户"
         }
       ],
-      "updatedAt": 1797729986339
+      "updatedAt": 1798853304199
     },
     {
       "category": "testnet",
@@ -2454,7 +2727,7 @@
       "confirmed": true,
       "cost": "free",
       "deadlineAt": null,
-      "deadlineLabel": "测试网进行中，快照暂定 2027 年 2 月底；12-28 旧评级矿工须本周跑升级助手 0.2.8 重新测速",
+      "deadlineLabel": "测试网进行中，快照暂定 2027 年 2 月底；2026-12-31 官方要求验证者升级至必需节点版本 v0.1.925（逐台升级），同日发布 CLI v0.15.1",
       "description": "Flop 测试网 12-28 更新：旧方式获 GPU 容量评级的矿工须运行升级助手 0.2.8 重新测速才能继续接单；验证者 CLI 0.14.0 注册交易新增小额 tip；近 3 天活跃矿工已获测试币费用退还（无价值、无需领取）。",
       "doneCount": 0,
       "favorite": false,
@@ -2539,7 +2812,7 @@
           "text": "定期查看官方 FAQ 更新（分配规则、快照高度）"
         }
       ],
-      "updatedAt": 1798507904261
+      "updatedAt": 1798853304199
     },
     {
       "category": "quest",
@@ -2547,7 +2820,7 @@
       "confirmed": true,
       "cost": "gas_only",
       "deadlineAt": null,
-      "deadlineLabel": "Season 2 每周六 10:00 UTC 结算；TGE 早期分配领取至 2027-01-21 12:00 UTC；Coinbase 2027-01-04 14:00 ET 暂停 AXIS 交易，Hub 奖励不受影响",
+      "deadlineLabel": "Season 2 每周六 10:00 UTC 结算；TGE 早期分配领取至 2027-01-21 12:00 UTC；Coinbase 2027-01-04 约 14:00 ET 暂停 AXIS 交易、Hub 奖励不受影响；注意官方两份文件对 1 月 21 日解锁量口径冲突（约 2,180 万 vs 4,180 万 AXIS），项目方未澄清",
       "description": "Season 2 进行中，直接赚 $AXIS、每周六 10:00 UTC 结算领取，结束日待确认。TGE 早期分配（Sonar/贡献者/Binance Wallet/Discord）解锁部分可在官方门户领取至 2027-01-21。Coinbase 将于 2027-01-04 暂停 AXIS 交易，官方称不影响 Hub 奖励与每周领取。",
       "doneCount": 0,
       "favorite": false,
@@ -2634,7 +2907,7 @@
           "text": "在 airdrop.axisrobotics.ai 查 Season 1 分配"
         }
       ],
-      "updatedAt": 1797473167028
+      "updatedAt": 1798853304199
     },
     {
       "category": "testnet",
@@ -3965,7 +4238,7 @@
       "confirmed": false,
       "cost": "free",
       "deadlineAt": null,
-      "deadlineLabel": "官方白皮书 v2.0 称首次 CEX 上线/TGE 目标 2027 年 1 月底、Q1 开始空投分发；vesting 图仍以 2026-12-17 为锚点待同步，领取未开放",
+      "deadlineLabel": "官方分配页确认：TGE（首次 CEX 上线）目标 2027 年 1 月底；vesting 日历链上固定、自 2026-12-17 起算不随 TGE 移动，首次解锁 2027-01-17；空投占 8%，领取未开放，PTS 兑换率/快照日待公布",
       "description": "Elyon 激励测试网 Season 1：空投池 80M ELN（8%）、TGE 解锁 12%。官方代币经济学页仍标注 TGE/首次上所为 2026-12-17，但截至 12-22 未查到交易所上币公告、交易对或空投领取入口，官方亦未宣布延期；PTS 兑换率与快照日未公布。谨防假领取链接。",
       "doneCount": 0,
       "favorite": false,
@@ -4093,7 +4366,7 @@
           "text": "关注 Campaigns 栏副线任务"
         }
       ],
-      "updatedAt": 1798334919031
+      "updatedAt": 1798853304199
     },
     {
       "category": "points",
@@ -4295,7 +4568,7 @@
       "confirmed": false,
       "cost": "free",
       "deadlineAt": null,
-      "deadlineLabel": "Season 1 已于 2027-01-01 00:00 UTC 关闭、排名结算与女巫审查中；Season 2 已开启并在 1 月内进行，签到窗口 1 月 1 日至 1 月 30 日（UTC），确切关闭时刻待官方确认",
+      "deadlineLabel": "Season 1 已于 2027-01-01 00:00 UTC 关闭、排名冻结女巫审查中（约 7 天后发 $FISH，获奖者积分按名次扣 20%–100%）；Season 2 已开启跑满 1 月，Lucky Draw 需 1 月 1–30 日签到满 10 天、首抽 1 月 31 日，S2 确切关闭时刻待官方确认",
       "description": "TON FISH FEED Season 1 结束延期 1 天至 2027-01-01 00:00 UTC，12-31 双倍积分。",
       "doneCount": 0,
       "favorite": false,
@@ -4399,7 +4672,7 @@
           "text": "邀请好友攒分"
         }
       ],
-      "updatedAt": 1798766751256
+      "updatedAt": 1798853304199
     },
     {
       "category": "claim",
@@ -4646,7 +4919,7 @@
       "confirmed": true,
       "cost": "free",
       "deadlineAt": null,
-      "deadlineLabel": "Pre-TGE Epoch 进行中，TGE 计划 2027 年 Q1、确切日期待确认；Kraken Launch 公售已于 2026-12-18 14:00 UTC 关闭；Beacon 72 小时为累计口径（含 Epoch 1 时长），可在 TGE 前补满",
+      "deadlineLabel": "Pre-TGE Epoch 进行中，TGE 计划 2027 年 Q1、确切日期待确认；2026-12-30 官方警告冒充的假 checker，只认官方入口；Beacon 72 小时为累计口径，可在 TGE 前补满",
       "description": "Teneo 官方 2026-12-10 公告：超过 20% 的 TENEO 总供应量分配给社区奖励；2026-12-11 进行 Epoch 1 快照（具体时刻待确认），保存历史 Points 与 Fragments，随后进入 Pre-TGE Epoch，运行 Beacon 赚取的 Fragments 计入 TGE 奖励。首次社区空投的具体份额、个人额度与兑换比例均待确认。",
       "doneCount": 0,
       "favorite": false,
@@ -4738,7 +5011,7 @@
           "text": "查看 Epoch 1 快照并持续运行 Beacon"
         }
       ],
-      "updatedAt": 1797729986339
+      "updatedAt": 1798853304199
     },
     {
       "category": "testnet",
@@ -5732,6 +6005,86 @@
         }
       ],
       "updatedAt": 1798507904261
+    },
+    {
+      "category": "points",
+      "chain": null,
+      "confirmed": true,
+      "cost": "free",
+      "deadlineAt": null,
+      "deadlineLabel": "2027-01-01 已开启，计划约 24 个月，无确切截止日（结束前至少提前 3 个月通知）",
+      "description": "Revuto 官方 R 积分挖矿于 2027-01-01 12:00 UTC 开启，计划运行约 24 个月、结束前至少提前 3 个月通知。基础速度 1 R/小时，免费参与；R 目前只是 App 内积分，上市日期与兑换口径未定，官方明说应预期无利润。",
+      "doneCount": 0,
+      "favorite": false,
+      "featured": false,
+      "id": 94,
+      "name": "Revuto R Mining 积分挖矿",
+      "officialUrl": "https://crypto.revuto.com/mining/qa",
+      "potential": 2,
+      "prepItems": [
+        "一部可装 Revuto App 的手机",
+        "一个推荐码（新老账号开始挖矿都需要，来源待确认）",
+        "Basic Claim 需 KYC，一人一号"
+      ],
+      "rewardNote": "R 积分，兑换/上市口径待官方确认",
+      "riskItems": [
+        "R 只是 App 内积分，上市日期未定，官方明说应预期无利润",
+        "最终供应量与兑换口径未定",
+        "谨防仿冒领取站与私信诈骗"
+      ],
+      "slug": "revuto-r-mining",
+      "sourceName": "Revuto 官方 R Mining Q&A",
+      "sourceUrl": "https://crypto.revuto.com/mining/qa",
+      "status": "active",
+      "steps": [
+        {
+          "body": "从官方应用商店下载/更新 Revuto App 至 v5.1。",
+          "caution": "只认官方应用商店版本，勿装私信发来的安装包。",
+          "id": 424,
+          "title": "更新 App"
+        },
+        {
+          "body": "在 App 内填入推荐码，接受 R Mining 条款。",
+          "caution": "推荐码来源官方未提供统一渠道，待确认；不要为推荐码付费。",
+          "id": 425,
+          "title": "输入推荐码并接受条款"
+        },
+        {
+          "body": "点开始挖矿会话，基础速度 1 R/小时；会话结束需手动开启下一轮。",
+          "caution": "加速器涉及付费/锁仓，零成本只做基础挖矿。",
+          "id": 426,
+          "title": "开启挖矿会话"
+        },
+        {
+          "body": "Basic Claim 需 KYC，上市后 18–24 个月线性释放；确切日期待官方确认。",
+          "caution": "官方警告：任何 R 预售/空投领取网站或私信都是诈骗，只在 App 内挖。",
+          "id": 427,
+          "title": "等待领取口径"
+        }
+      ],
+      "symbol": null,
+      "taskCount": 3,
+      "tasks": [
+        {
+          "detail": null,
+          "done": false,
+          "id": 364,
+          "text": "更新 Revuto App 至 v5.1"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 365,
+          "text": "填推荐码、接受条款并开启首个挖矿会话"
+        },
+        {
+          "detail": null,
+          "done": false,
+          "id": 366,
+          "text": "会话结束后手动续开"
+        }
+      ],
+      "updatedAt": 1798853304199
     },
     {
       "category": "quest",
@@ -8148,7 +8501,7 @@
       "confirmed": true,
       "cost": "free",
       "deadlineAt": 1798704000000,
-      "deadlineLabel": "DUSD 领取已于 2026-12-31 08:00 UTC 关闭，未领取份额作废；已领取者提现/赎回至 2027-01-31，勿再连接任何声称可补领的站点",
+      "deadlineLabel": "DUSD 空投领取已于 2026-12-31 08:00 UTC 关闭、未领作废，平台关停且不发币；剩余仓位 2027-01-15 强平，提现与 DUSD 赎回申请最后期限 2027-01-31，请尽早撤资",
       "description": "StandX 已取消代币发行，改为一次性发放 DUSD 稳定币空投，无锁仓；领取窗口 11 月 2 日至 12 月 31 日 08:00 UTC。注意：平台逐步关停，持仓 2027 年 1 月 15 日平仓，DUSD 赎回与提现 2027 年 1 月 31 日截止，领到后尽早赎回。",
       "doneCount": 0,
       "favorite": true,
@@ -8211,7 +8564,7 @@
           "text": "核对 DUSD 到账"
         }
       ],
-      "updatedAt": 1798766751256
+      "updatedAt": 1798853304199
     },
     {
       "category": "quest",
